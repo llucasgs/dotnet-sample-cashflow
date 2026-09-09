@@ -539,7 +539,7 @@
     <value>Wählen Sie das Bewegungsdatum aus.</value>
   </data>
   <data name="Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label" xml:space="preserve">
-    <value>Ist Ausgang</value>
+    <value>Lagerausgang</value>
   </data>
 
   <data name="Inventory_LowStockEmail_Subject" xml:space="preserve">

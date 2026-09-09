@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="accessmodifier">
+    <value>public</value>
+  </resheader>
+
+  <!--Sample-->
+  <data name="Sample_Message_Text" xml:space="preserve"><value>নমুনা</value></data>
+  <data name="SampleEmailTemplate_Introduction_Message" xml:space="preserve"><value>হ্যালো, {0}!</value></data>
+  <data name="SampleEmailTemplate_Body_Message" xml:space="preserve"><value>এটি আপনার জন্য একটি নমুনা বার্তা।</value></data>
+  <data name="SampleEmailTemplate_Date_Message" xml:space="preserve"><value>পাঠানোর তারিখ: {0}</value></data>
+
+  <!--Validations-->
+  <data name="General_Country_DuplicateName" xml:space="preserve"><value>এই দেশের নামটি ইতিমধ্যে বিদ্যমান।</value></data>
+  <data name="General_State_DuplicateName" xml:space="preserve"><value>একই দেশের জন্য এই রাজ্য/প্রদেশের নামটি ইতিমধ্যে বিদ্যমান।</value></data>
+  <data name="General_City_DuplicateName" xml:space="preserve"><value>একই রাজ্য/প্রদেশের জন্য এই শহরের নামটি ইতিমধ্যে বিদ্যমান।</value></data>
+  <data name="General_City_Neighborhood_DuplicateName" xml:space="preserve"><value>একই শহরের জন্য এই এলাকার নামটি ইতিমধ্যে বিদ্যমান।</value></data>
+  <data name="Inventory_Product_DuplicateName" xml:space="preserve"><value>একই নামের একটি পণ্য ইতিমধ্যে বিদ্যমান।</value></data>
+  <data name="Inventory_Product_DuplicateCode" xml:space="preserve"><value>একই কোডের একটি পণ্য ইতিমধ্যে বিদ্যমান।</value></data>
+  <data name="Inventory_Product_ContainsStockMovements" xml:space="preserve"><value>পণ্যটির মজুত লেনদেন রয়েছে, তাই এটি মুছে ফেলা যাবে না।</value></data>
+  <data name="Inventory_StockMovement_InvalidQuantity" xml:space="preserve"><value>পরিমাণ শূন্যের চেয়ে বেশি হতে হবে।</value></data>
+  <data name="Inventory_StockMovement_ProductNotFound" xml:space="preserve"><value>পণ্যটি পাওয়া যায়নি।</value></data>
+  <data name="Inventory_StockMovement_InsufficientStock" xml:space="preserve"><value>এই লেনদেনের জন্য পর্যাপ্ত মজুত নেই।</value></data>
+
+  <!--Frontend-->
+  <data name="Footer_Text" xml:space="preserve"><value>কপিরাইট © আপনার প্রতিষ্ঠানের নাম। সর্বস্বত্ব সংরক্ষিত।</value></data>
+  <data name="Home_Title" xml:space="preserve"><value>হোম</value></data>
+  <data name="Home_Message" xml:space="preserve"><value>আপনার নতুন অ্যাপে স্বাগতম!</value></data>
+  <data name="NotAuthorized_Title" xml:space="preserve"><value>অনুমতি নেই</value></data>
+  <data name="NotAuthorized_Message" xml:space="preserve"><value>দুঃখিত, আপনি লগ ইন করেননি।</value></data>
+  <data name="NotFound_Title" xml:space="preserve"><value>পাওয়া যায়নি</value></data>
+  <data name="NotFound_Message" xml:space="preserve"><value>দুঃখিত, এই ঠিকানায় কিছু নেই।</value></data>
+
+  <!--Frontend Login-->
+  <data name="Login_Button_Text" xml:space="preserve"><value>লগ ইন</value></data>
+  <data name="Logout_Button_Text" xml:space="preserve"><value>লগ আউট</value></data>
+
+  <!--Frontend Default Dialogs-->
+  <data name="Dialog_Error_Title" xml:space="preserve"><value>ত্রুটি</value></data>
+  <data name="Dialog_Error_OkButton_Text" xml:space="preserve"><value>ঠিক আছে</value></data>
+  <data name="Dialog_Info_Title" xml:space="preserve"><value>তথ্য</value></data>
+  <data name="Dialog_Info_OkButton_Text" xml:space="preserve"><value>ঠিক আছে</value></data>
+  <data name="Dialog_Confirm_Title" xml:space="preserve"><value>নিশ্চিতকরণ</value></data>
+  <data name="Dialog_Confirm_YesButton_Text" xml:space="preserve"><value>হ্যাঁ</value></data>
+  <data name="Dialog_Confirm_NoButton_Text" xml:space="preserve"><value>না</value></data>
+  <data name="Dialog_Confirm_Delete_Message" xml:space="preserve"><value>আপনি কি এটি মুছে ফেলার বিষয়ে নিশ্চিত?</value></data>
+  <data name="Dialog_Busy_Message" xml:space="preserve"><value>প্রক্রিয়াকরণ চলছে...</value></data>
+
+  <!--Frontend Default Exceptions-->
+  <data name="Exception_AdditionalInfo_Message" xml:space="preserve"><value>অতিরিক্ত বিবরণ: {0}</value></data>
+  <data name="Exception_UnhandledException_Message" xml:space="preserve"><value>একটি অনিয়ন্ত্রিত ব্যতিক্রম ঘটেছে।</value></data>
+
+  <!--Frontend DataGridControl-->
+  <data name="DataGridControl_NewButton_Text" xml:space="preserve"><value>নতুন</value></data>
+  <data name="DataGridControl_AddButton_Text" xml:space="preserve"><value>যোগ করুন</value></data>
+  <data name="DataGridControl_EditButton_Text" xml:space="preserve"><value>সম্পাদনা করুন</value></data>
+  <data name="DataGridControl_OpenButton_Text" xml:space="preserve"><value>খুলুন</value></data>
+  <data name="DataGridControl_DeleteButton_Text" xml:space="preserve"><value>মুছুন</value></data>
+
+  <!--Frontend SearchControl and SearchPage-->
+  <data name="SearchControl_SearchField_Label" xml:space="preserve"><value>অনুসন্ধান</value></data>
+  <data name="SearchControl_SearchButton_Text" xml:space="preserve"><value>অনুসন্ধান</value></data>
+  <data name="SearchControl_TakeField_Label" xml:space="preserve"><value>রেকর্ডের সংখ্যা</value></data>
+  <data name="SearchControl_TakeField_Info_Message" xml:space="preserve"><value>শুধু {0}টি রেকর্ড দেখানো হয়েছে। আরও দেখতে রেকর্ডের সংখ্যা ক্ষেত্রটি পরিবর্তন করুন।</value></data>
+  <data name="SearchControl_AdvancedFiltersButton_Text" xml:space="preserve"><value>উন্নত ফিল্টার</value></data>
+
+  <!--Frontend ModelFormControl-->
+  <data name="ModelFormControl_SaveButton_Text" xml:space="preserve"><value>সংরক্ষণ করুন</value></data>
+  <data name="ModelFormControl_ExecuteButton_Text" xml:space="preserve"><value>কার্যকর করুন</value></data>
+  <data name="ModelFormControl_CancelButton_Text" xml:space="preserve"><value>বাতিল করুন</value></data>
+  <data name="ModelFormControl_CloseButton_Text" xml:space="preserve"><value>বন্ধ করুন</value></data>
+
+  <!--Frontend Radzen-->
+  <data name="RadzenFieldset_Collapse_Title" xml:space="preserve"><value>সংকুচিত করুন</value></data>
+  <data name="RadzenFieldset_Expand_Title" xml:space="preserve"><value>প্রসারিত করুন</value></data>
+  <data name="RadzenDataGrid_Empty_Text" xml:space="preserve"><value>দেখানোর মতো কোনো রেকর্ড নেই।</value></data>
+  <data name="RadzenDataGrid_GroupPanel_Text" xml:space="preserve"><value>এই কলাম অনুযায়ী গ্রুপ করতে কলামের শিরোনাম এখানে টেনে এনে ছেড়ে দিন</value></data>
+  <data name="RadzenDataGrid_PageSize_Text" xml:space="preserve"><value>প্রতি পৃষ্ঠায় আইটেম</value></data>
+  <data name="RadzenDataGrid_Filter_Text" xml:space="preserve"><value>ফিল্টার</value></data>
+  <data name="RadzenDataGrid_Equals_Text" xml:space="preserve"><value>সমান</value></data>
+  <data name="RadzenDataGrid_NotEquals_Text" xml:space="preserve"><value>সমান নয়</value></data>
+  <data name="RadzenDataGrid_Contains_Text" xml:space="preserve"><value>রয়েছে</value></data>
+  <data name="RadzenDataGrid_StartsWith_Text" xml:space="preserve"><value>দিয়ে শুরু</value></data>
+  <data name="RadzenDataGrid_EndsWith_Text" xml:space="preserve"><value>দিয়ে শেষ</value></data>
+  <data name="RadzenDataGrid_DoesNotContain_Text" xml:space="preserve"><value>নেই</value></data>
+  <data name="RadzenDataGrid_IsNull_Text" xml:space="preserve"><value>নাল</value></data>
+  <data name="RadzenDataGrid_IsEmpty_Text" xml:space="preserve"><value>ফাঁকা</value></data>
+  <data name="RadzenDataGrid_IsNotNull_Text" xml:space="preserve"><value>নাল নয়</value></data>
+  <data name="RadzenDataGrid_IsNotEmpty_Text" xml:space="preserve"><value>ফাঁকা নয়</value></data>
+  <data name="RadzenDataGrid_ClearFilter_Text" xml:space="preserve"><value>ফিল্টার সাফ করুন</value></data>
+  <data name="RadzenDataGrid_ApplyFilter_Text" xml:space="preserve"><value>ফিল্টার প্রয়োগ করুন</value></data>
+  <data name="RadzenDataGrid_AndOperator_Text" xml:space="preserve"><value>এবং</value></data>
+  <data name="RadzenDataGrid_OrOperator_Text" xml:space="preserve"><value>অথবা</value></data>
+  <data name="RadzenDataGrid_NextPage_Title" xml:space="preserve"><value>পরবর্তী পৃষ্ঠা</value></data>
+  <data name="RadzenDataGrid_LastPage_Title" xml:space="preserve"><value>শেষ পৃষ্ঠা</value></data>
+  <data name="RadzenDataGrid_PreviousPage_Title" xml:space="preserve"><value>আগের পৃষ্ঠা</value></data>
+  <data name="RadzenDataGrid_FirstPage_Title" xml:space="preserve"><value>প্রথম পৃষ্ঠা</value></data>
+  <data name="RadzenDataGrid_Page_TitleFormat" xml:space="preserve"><value>পৃষ্ঠা {{0}}</value></data>
+  <data name="RadzenDropDownDataGrid_EmptyText" xml:space="preserve"><value>কোনো রেকর্ড পাওয়া যায়নি।</value></data>
+  <data name="RadzenDropDownDataGrid_SearchTextPlaceholder" xml:space="preserve"><value>অনুসন্ধান...</value></data>
+
+  <!--Frontend Menus-->
+  <data name="Menu_Home_Item_Text" xml:space="preserve"><value>হোম</value></data>
+  <data name="Menu_Countries_Item_Text" xml:space="preserve"><value>দেশসমূহ</value></data>
+  <data name="Menu_States_Item_Text" xml:space="preserve"><value>রাজ্য/প্রদেশসমূহ</value></data>
+  <data name="Menu_Cities_Item_Text" xml:space="preserve"><value>শহরসমূহ</value></data>
+  <data name="Menu_Products_Item_Text" xml:space="preserve"><value>পণ্যসমূহ</value></data>
+  <data name="Menu_StockMovements_Item_Text" xml:space="preserve"><value>মজুত লেনদেন</value></data>
+
+  <!--Frontend General/CountrySummaryPage-->
+  <data name="General_CountrySummaryPage_Title" xml:space="preserve"><value>দেশসমূহ</value></data>
+  <data name="General_CountrySummaryPage_NameColumn_Title" xml:space="preserve"><value>নাম</value></data>
+
+  <!--Frontend General/CountryFormPage-->
+  <data name="General_CountryFormPage_Title" xml:space="preserve"><value>দেশ</value></data>
+  <data name="General_CountryFormPage_GeneralFieldset_Title" xml:space="preserve"><value>সাধারণ তথ্য</value></data>
+  <data name="General_CountryFormPage_GeneralFieldset_IdField_Text" xml:space="preserve"><value>আইডি: {0}</value></data>
+  <data name="General_CountryFormPage_GeneralFieldset_NameField_Label" xml:space="preserve"><value>নাম</value></data>
+  <data name="General_CountryFormPage_GeneralFieldset_NameField_Required" xml:space="preserve"><value>নাম আবশ্যক</value></data>
+  <data name="General_CountryFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve"><value>সর্বোচ্চ দৈর্ঘ্য: 200</value></data>
+  <data name="General_CountryFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve"><value>কোড</value></data>
+  <data name="General_CountryFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve"><value>সর্বোচ্চ দৈর্ঘ্য: 200</value></data>
+
+  <!--Frontend General/CountrySummaryDropDownDataGridControl-->
+  <data name="General_CountrySummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve"><value>নাম</value></data>
+
+  <!--Frontend General/StateSummaryPage-->
+  <data name="General_StateSummaryPage_Title" xml:space="preserve"><value>রাজ্য/প্রদেশসমূহ</value></data>
+  <data name="General_StateSummaryPage_FilterContent_CountryField_Label" xml:space="preserve"><value>দেশ</value></data>
+  <data name="General_StateSummaryPage_NameColumn_Title" xml:space="preserve"><value>নাম</value></data>
+  <data name="General_StateSummaryPage_CountryNameColumn_Title" xml:space="preserve"><value>দেশ</value></data>
+
+  <!--Frontend General/StateFormPage-->
+  <data name="General_StateFormPage_Title" xml:space="preserve"><value>রাজ্য/প্রদেশ</value></data>
+  <data name="General_StateFormPage_GeneralFieldset_Title" xml:space="preserve"><value>সাধারণ তথ্য</value></data>
+  <data name="General_StateFormPage_GeneralFieldset_IdField_Text" xml:space="preserve"><value>আইডি: {0}</value></data>
+  <data name="General_StateFormPage_GeneralFieldset_NameField_Label" xml:space="preserve"><value>নাম</value></data>
+  <data name="General_StateFormPage_GeneralFieldset_NameField_Required" xml:space="preserve"><value>নাম আবশ্যক</value></data>
+  <data name="General_StateFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve"><value>সর্বোচ্চ দৈর্ঘ্য: 200</value></data>
+  <data name="General_StateFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve"><value>কোড</value></data>
+  <data name="General_StateFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve"><value>সর্বোচ্চ দৈর্ঘ্য: 200</value></data>
+  <data name="General_StateFormPage_GeneralFieldset_CountryField_Label" xml:space="preserve"><value>দেশ</value></data>
+  <data name="General_StateFormPage_GeneralFieldset_CountryField_Required" xml:space="preserve"><value>দেশ আবশ্যক</value></data>
+
+  <!--Frontend General/StateSummaryDropDownDataGridControl-->
+  <data name="General_StateSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve"><value>নাম</value></data>
+  <data name="General_StateSummaryDropDownDataGridControl_CountryNameColumn_Title" xml:space="preserve"><value>দেশ</value></data>
+
+  <!--Frontend General/CitySummaryPage-->
+  <data name="General_CitySummaryPage_Title" xml:space="preserve"><value>শহরসমূহ</value></data>
+  <data name="General_CitySummaryPage_FilterContent_StateField_Label" xml:space="preserve"><value>রাজ্য/প্রদেশ</value></data>
+  <data name="General_CitySummaryPage_NameColumn_Title" xml:space="preserve"><value>নাম</value></data>
+  <data name="General_CitySummaryPage_StateNameColumn_Title" xml:space="preserve"><value>রাজ্য/প্রদেশ</value></data>
+  <data name="General_CitySummaryPage_CountryNameColumn_Title" xml:space="preserve"><value>দেশ</value></data>
+
+  <!--Frontend General/CityFormPage-->
+  <data name="General_CityFormPage_Title" xml:space="preserve"><value>শহর</value></data>
+  <data name="General_CityFormPage_GeneralFieldset_Title" xml:space="preserve"><value>সাধারণ তথ্য</value></data>
+  <data name="General_CityFormPage_GeneralFieldset_IdField_Text" xml:space="preserve"><value>আইডি: {0}</value></data>
+  <data name="General_CityFormPage_GeneralFieldset_NameField_Label" xml:space="preserve"><value>নাম</value></data>
+  <data name="General_CityFormPage_GeneralFieldset_NameField_Required" xml:space="preserve"><value>নাম আবশ্যক</value></data>
+  <data name="General_CityFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve"><value>সর্বোচ্চ দৈর্ঘ্য: 200</value></data>
+  <data name="General_CityFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve"><value>কোড</value></data>
+  <data name="General_CityFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve"><value>সর্বোচ্চ দৈর্ঘ্য: 200</value></data>
+  <data name="General_CityFormPage_GeneralFieldset_StateField_Label" xml:space="preserve"><value>রাজ্য/প্রদেশ</value></data>
+  <data name="General_CityFormPage_GeneralFieldset_StateField_Required" xml:space="preserve"><value>রাজ্য/প্রদেশ আবশ্যক</value></data>
+  <data name="General_CityFormPage_NeighborhoodFieldset_Title" xml:space="preserve"><value>এলাকাসমূহ</value></data>
+  <data name="General_CityFormPage_NeighborhoodFieldset_NameColumn_Title" xml:space="preserve"><value>নাম</value></data>
+
+  <!--Frontend General/NeighborhoodFormPage-->
+  <data name="General_NeighborhoodFormPage_Title" xml:space="preserve"><value>এলাকা</value></data>
+  <data name="General_NeighborhoodFormPage_GeneralFieldset_Title" xml:space="preserve"><value>সাধারণ তথ্য</value></data>
+  <data name="General_NeighborhoodFormPage_GeneralFieldset_IdField_Text" xml:space="preserve"><value>আইডি: {0}</value></data>
+  <data name="General_NeighborhoodFormPage_GeneralFieldset_NameField_Label" xml:space="preserve"><value>নাম</value></data>
+  <data name="General_NeighborhoodFormPage_GeneralFieldset_NameField_Required" xml:space="preserve"><value>নাম আবশ্যক</value></data>
+  <data name="General_NeighborhoodFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve"><value>সর্বোচ্চ দৈর্ঘ্য: 200</value></data>
+  <data name="General_NeighborhoodFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve"><value>কোড</value></data>
+  <data name="General_NeighborhoodFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve"><value>সর্বোচ্চ দৈর্ঘ্য: 200</value></data>
+
+  <!--Frontend Inventory/ProductSummaryPage-->
+  <data name="Inventory_ProductSummaryPage_Title" xml:space="preserve"><value>পণ্যসমূহ</value></data>
+  <data name="Inventory_ProductSummaryPage_NameColumn_Title" xml:space="preserve"><value>নাম</value></data>
+  <data name="Inventory_ProductSummaryPage_CodeColumn_Title" xml:space="preserve"><value>কোড</value></data>
+  <data name="Inventory_ProductSummaryPage_MinimumQuantityColumn_Title" xml:space="preserve"><value>সর্বনিম্ন মজুত</value></data>
+
+  <!--Frontend Inventory/ProductFormPage-->
+  <data name="Inventory_ProductFormPage_Title" xml:space="preserve"><value>পণ্য</value></data>
+  <data name="Inventory_ProductFormPage_GeneralFieldset_Title" xml:space="preserve"><value>সাধারণ তথ্য</value></data>
+  <data name="Inventory_ProductFormPage_GeneralFieldset_IdField_Text" xml:space="preserve"><value>আইডি: {0}</value></data>
+  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Label" xml:space="preserve"><value>নাম</value></data>
+  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Required" xml:space="preserve"><value>নাম লিখুন।</value></data>
+  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve"><value>নাম সর্বোচ্চ 200 অক্ষরের হতে পারে।</value></data>
+  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve"><value>কোড</value></data>
+  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve"><value>কোড সর্বোচ্চ 200 অক্ষরের হতে পারে।</value></data>
+  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_Label" xml:space="preserve"><value>সর্বনিম্ন মজুত</value></data>
+  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_InvalidValue" xml:space="preserve"><value>সর্বনিম্ন মজুত শূন্য বা তার বেশি হতে হবে।</value></data>
+
+  <!--Frontend Inventory/ProductSummaryDropDownDataGridControl-->
+  <data name="Inventory_ProductSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve"><value>নাম</value></data>
+  <data name="Inventory_ProductSummaryDropDownDataGridControl_CodeColumn_Title" xml:space="preserve"><value>কোড</value></data>
+
+  <!--Frontend Inventory/StockMovementSummaryPage-->
+  <data name="Inventory_StockMovementSummaryPage_Title" xml:space="preserve"><value>মজুত লেনদেন</value></data>
+  <data name="Inventory_StockMovementSummaryPage_FilterContent_ProductField_Label" xml:space="preserve"><value>পণ্য</value></data>
+  <data name="Inventory_StockMovementSummaryPage_ProductColumn_Title" xml:space="preserve"><value>পণ্য</value></data>
+  <data name="Inventory_StockMovementSummaryPage_QuantityColumn_Title" xml:space="preserve"><value>পরিমাণ</value></data>
+  <data name="Inventory_StockMovementSummaryPage_MovementDateColumn_Title" xml:space="preserve"><value>লেনদেনের তারিখ</value></data>
+  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Title" xml:space="preserve"><value>দিক</value></data>
+  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Outbound_Text" xml:space="preserve"><value>বহির্গমন</value></data>
+  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Inbound_Text" xml:space="preserve"><value>আগমন</value></data>
+
+  <!--Frontend Inventory/StockMovementFormPage-->
+  <data name="Inventory_StockMovementFormPage_Title" xml:space="preserve"><value>মজুত লেনদেন</value></data>
+  <data name="Inventory_StockMovementFormPage_GeneralFieldset_Title" xml:space="preserve"><value>সাধারণ তথ্য</value></data>
+  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IdField_Text" xml:space="preserve"><value>আইডি: {0}</value></data>
+  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Label" xml:space="preserve"><value>পণ্য</value></data>
+  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Required" xml:space="preserve"><value>একটি পণ্য নির্বাচন করুন।</value></data>
+  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_Label" xml:space="preserve"><value>পরিমাণ</value></data>
+  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_InvalidValue" xml:space="preserve"><value>পরিমাণ শূন্যের চেয়ে বেশি হতে হবে।</value></data>
+  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Label" xml:space="preserve"><value>লেনদেনের তারিখ</value></data>
+  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Required" xml:space="preserve"><value>লেনদেনের তারিখ নির্বাচন করুন।</value></data>
+  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label" xml:space="preserve"><value>বহির্মুখী লেনদেন</value></data>
+
+  <!--Frontend Inventory/LowStockEmail-->
+  <data name="Inventory_LowStockEmail_Subject" xml:space="preserve"><value>কম মজুতের সতর্কতা</value></data>
+  <data name="Inventory_LowStockEmail_Intro" xml:space="preserve"><value>নিচের পণ্যগুলোর মজুত সর্বনিম্ন মাত্রার নিচে রয়েছে:</value></data>
+  <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve"><value>{0}: মজুত {1}, সর্বনিম্ন {2}</value></data>
+  <data name="Inventory_LowStockEmail_Closing" xml:space="preserve"><value>যত দ্রুত সম্ভব মজুত পুনরায় পূরণ করুন।</value></data>
+</root>

@@ -18,566 +18,566 @@
 
   <!--Sample-->
   <data name="Sample_Message_Text" xml:space="preserve">
-    <value>Exemplo</value>
+    <value>Sample</value>
   </data>
   <data name="SampleEmailTemplate_Introduction_Message" xml:space="preserve">
-    <value>Olá, {0}!</value>
+    <value>Hi, {0}!</value>
   </data>
   <data name="SampleEmailTemplate_Body_Message" xml:space="preserve">
-    <value>Essa é uma mensagem para você.</value>
+    <value>This is a sample message for you.</value>
   </data>
   <data name="SampleEmailTemplate_Date_Message" xml:space="preserve">
-    <value>Enviado em: {0}</value>
+    <value>Sent date: {0}</value>
   </data>
 
-  <!--Validations-->
+   <!--Validations-->
   <data name="General_Country_DuplicateName" xml:space="preserve">
-    <value>Esse nome de país já existe.</value>
+    <value>This country name already exists.</value>
   </data>
   <data name="General_State_DuplicateName" xml:space="preserve">
-    <value>Esse nome do estado já existe para o mesmo país.</value>
+    <value>This state name already exists for the same country.</value>
   </data>
   <data name="General_City_DuplicateName" xml:space="preserve">
-    <value>Esse nome de cidade já existe para o mesmo estado.</value>
+    <value>This city name already exists for the same state.</value>
   </data>
   <data name="General_City_Neighborhood_DuplicateName" xml:space="preserve">
-    <value>Esse nome de bairro já existe para a mesma cidade.</value>
+    <value>This neighborhood name already exists for the same city.</value>
   </data>
   <data name="Inventory_Product_DuplicateName" xml:space="preserve">
-    <value>Já existe um produto com o mesmo nome.</value>
+    <value>A product with the same name already exists.</value>
   </data>
   <data name="Inventory_Product_DuplicateCode" xml:space="preserve">
-    <value>Já existe um produto com o mesmo código.</value>
+    <value>A product with the same code already exists.</value>
   </data>
   <data name="Inventory_Product_ContainsStockMovements" xml:space="preserve">
-    <value>O produto possui movimentos de estoque e não pode ser excluído.</value>
+    <value>The product has stock movements and cannot be deleted.</value>
   </data>
   <data name="Inventory_StockMovement_InvalidQuantity" xml:space="preserve">
-    <value>A quantidade deve ser maior que zero.</value>
+    <value>Quantity must be greater than zero.</value>
   </data>
   <data name="Inventory_StockMovement_ProductNotFound" xml:space="preserve">
-    <value>Produto não encontrado.</value>
+    <value>Product not found.</value>
   </data>
   <data name="Inventory_StockMovement_InsufficientStock" xml:space="preserve">
-    <value>Estoque insuficiente para este movimento.</value>
+    <value>Insufficient stock for this movement.</value>
   </data>
 
   <!--Frontend-->
   <data name="Footer_Text" xml:space="preserve">
-    <value>Copyright © Nome da Sua Empresa. Todos os direitos reservados.</value>
+    <value>Copyright © Your Company Name. All rights reserved.</value>
   </data>
   <data name="Home_Title" xml:space="preserve">
-    <value>Início</value>
+    <value>Home</value>
   </data>
   <data name="Home_Message" xml:space="preserve">
-    <value>Bem-vindo ao seu novo App!</value>
+    <value>Welcome to your new App!</value>
   </data>
   <data name="NotAuthorized_Title" xml:space="preserve">
-    <value>Não autorizado</value>
+    <value>Not authorized</value>
   </data>
   <data name="NotAuthorized_Message" xml:space="preserve">
-    <value>Desculpe, você não está autenticado.</value>
+    <value>Sorry, you are not logged in.</value>
   </data>
   <data name="NotFound_Title" xml:space="preserve">
-    <value>Não encontrado</value>
+    <value>Not found</value>
   </data>
   <data name="NotFound_Message" xml:space="preserve">
-    <value>Desculpe, essa página não existe.</value>
+    <value>Sorry, there's nothing at this address.</value>
   </data>
 
   <!--Frontend Login-->
   <data name="Login_Button_Text" xml:space="preserve">
-    <value>Entrar</value>
+    <value>Login</value>
   </data>
   <data name="Logout_Button_Text" xml:space="preserve">
-    <value>Sair</value>
+    <value>Logout</value>
   </data>
 
   <!--Frontend Default Dialogs-->
   <data name="Dialog_Error_Title" xml:space="preserve">
-    <value>Erro</value>
+    <value>Error</value>
   </data>
   <data name="Dialog_Error_OkButton_Text" xml:space="preserve">
     <value>Ok</value>
   </data>
   <data name="Dialog_Info_Title" xml:space="preserve">
-    <value>Informação</value>
+    <value>Info</value>
   </data>
   <data name="Dialog_Info_OkButton_Text" xml:space="preserve">
     <value>Ok</value>
   </data>
   <data name="Dialog_Confirm_Title" xml:space="preserve">
-    <value>Confirmação</value>
+    <value>Confirmation</value>
   </data>
   <data name="Dialog_Confirm_YesButton_Text" xml:space="preserve">
-    <value>Sim</value>
+    <value>Yes</value>
   </data>
   <data name="Dialog_Confirm_NoButton_Text" xml:space="preserve">
-    <value>Não</value>
+    <value>No</value>
   </data>
   <data name="Dialog_Confirm_Delete_Message" xml:space="preserve">
-    <value>Deseja realmente excluir?</value>
+    <value>Are you sure you want to delete?</value>
   </data>
   <data name="Dialog_Busy_Message" xml:space="preserve">
-    <value>Aguarde...</value>
+    <value>Working on it...</value>
   </data>
 
   <!--Frontend Default Exceptions-->
   <data name="Exception_AdditionalInfo_Message" xml:space="preserve">
-    <value>Detalhes adicionais: {0}</value>
+    <value>Additional details: {0}</value>
   </data>
   <data name="Exception_UnhandledException_Message" xml:space="preserve">
-    <value>Exceção não tratada.</value>
+    <value>Unhandled exception.</value>
   </data>
 
   <!--Frontend DataGridControl-->
   <data name="DataGridControl_NewButton_Text" xml:space="preserve">
-    <value>Novo</value>
+    <value>New</value>
   </data>
   <data name="DataGridControl_AddButton_Text" xml:space="preserve">
-    <value>Adicionar</value>
+    <value>Add</value>
   </data>
   <data name="DataGridControl_EditButton_Text" xml:space="preserve">
-    <value>Editar</value>
+    <value>Edit</value>
   </data>
   <data name="DataGridControl_OpenButton_Text" xml:space="preserve">
-    <value>Abrir</value>
+    <value>Open</value>
   </data>
   <data name="DataGridControl_DeleteButton_Text" xml:space="preserve">
-    <value>Deletar</value>
+    <value>Delete</value>
   </data>
 
   <!--Frontend SearchControl and SearchPage-->
   <data name="SearchControl_SearchField_Label" xml:space="preserve">
-    <value>Pesquisar</value>
+    <value>Search</value>
   </data>
   <data name="SearchControl_SearchButton_Text" xml:space="preserve">
-    <value>Pesquisar</value>
+    <value>Search</value>
   </data>
   <data name="SearchControl_TakeField_Label" xml:space="preserve">
-    <value>Quantidade de registros</value>
+    <value>Number of records</value>
   </data>
   <data name="SearchControl_TakeField_Info_Message" xml:space="preserve">
-    <value>Foram exibidos apenas {0} registros. Para visualizar mais, altere o campo Quantidade de registros.</value>
+    <value>Only {0} records were shown. To see more, change the Number of records field.</value>
   </data>
   <data name="SearchControl_AdvancedFiltersButton_Text" xml:space="preserve">
-    <value>Filtros avançados</value>
+    <value>Advanced filters</value>
   </data>
 
   <!--Frontend ModelFormControl-->
   <data name="ModelFormControl_SaveButton_Text" xml:space="preserve">
-    <value>Salvar</value>
+    <value>Save</value>
   </data>
   <data name="ModelFormControl_ExecuteButton_Text" xml:space="preserve">
-    <value>Executar</value>
+    <value>Execute</value>
   </data>
   <data name="ModelFormControl_CancelButton_Text" xml:space="preserve">
-    <value>Cancelar</value>
+    <value>Cancel</value>
   </data>
   <data name="ModelFormControl_CloseButton_Text" xml:space="preserve">
-    <value>Fechar</value>
+    <value>Close</value>
   </data>
 
   <!--Frontend Radzen-->
   <data name="RadzenFieldset_Collapse_Title" xml:space="preserve">
-    <value>Recolher</value>
+    <value>Collapse</value>
   </data>
   <data name="RadzenFieldset_Expand_Title" xml:space="preserve">
-    <value>Expandir</value>
+    <value>Expand</value>
   </data>
   <data name="RadzenDataGrid_Empty_Text" xml:space="preserve">
-    <value>Sem registros para exibir.</value>
+    <value>No records to display.</value>
   </data>
   <data name="RadzenDataGrid_GroupPanel_Text" xml:space="preserve">
-    <value>Arraste o cabeçalho de uma coluna aqui e solte para agrupar por essa coluna</value>
+    <value>Drag a column header here and drop it to group by that column</value>
   </data>
   <data name="RadzenDataGrid_PageSize_Text" xml:space="preserve">
-    <value>itens por página</value>
+    <value>items per page</value>
   </data>
   <data name="RadzenDataGrid_Filter_Text" xml:space="preserve">
-    <value>Filtro</value>
+    <value>Filter</value>
   </data>
   <data name="RadzenDataGrid_Equals_Text" xml:space="preserve">
-    <value>Igual a</value>
+    <value>Equals</value>
   </data>
   <data name="RadzenDataGrid_NotEquals_Text" xml:space="preserve">
-    <value>Diferente de</value>
+    <value>Not equals</value>
   </data>
   <data name="RadzenDataGrid_Contains_Text" xml:space="preserve">
-    <value>Contém</value>
+    <value>Contains</value>
   </data>
   <data name="RadzenDataGrid_StartsWith_Text" xml:space="preserve">
-    <value>Começa com</value>
+    <value>Starts with</value>
   </data>
   <data name="RadzenDataGrid_EndsWith_Text" xml:space="preserve">
-    <value>Termina com</value>
+    <value>Ends with</value>
   </data>
   <data name="RadzenDataGrid_DoesNotContain_Text" xml:space="preserve">
-    <value>Não contém</value>
+    <value>Does not contain</value>
   </data>
   <data name="RadzenDataGrid_IsNull_Text" xml:space="preserve">
-    <value>É nulo</value>
+    <value>Is null</value>
   </data>
   <data name="RadzenDataGrid_IsEmpty_Text" xml:space="preserve">
-    <value>Está vazio</value>
+    <value>Is empty</value>
   </data>
   <data name="RadzenDataGrid_IsNotNull_Text" xml:space="preserve">
-    <value>Não é nulo</value>
+    <value>Is not null</value>
   </data>
   <data name="RadzenDataGrid_IsNotEmpty_Text" xml:space="preserve">
-    <value>Não está vazio</value>
+    <value>Is not empty</value>
   </data>
   <data name="RadzenDataGrid_ClearFilter_Text" xml:space="preserve">
-    <value>Limpar filtro</value>
+    <value>Clear filter</value>
   </data>
   <data name="RadzenDataGrid_ApplyFilter_Text" xml:space="preserve">
-    <value>Aplicar filtro</value>
+    <value>Apply filter</value>
   </data>
   <data name="RadzenDataGrid_AndOperator_Text" xml:space="preserve">
-    <value>E</value>
+    <value>And</value>
   </data>
   <data name="RadzenDataGrid_OrOperator_Text" xml:space="preserve">
-    <value>Ou</value>
+    <value>Or</value>
   </data>
   <data name="RadzenDataGrid_NextPage_Title" xml:space="preserve">
-    <value>Próxima página</value>
+    <value>Next page</value>
   </data>
   <data name="RadzenDataGrid_LastPage_Title" xml:space="preserve">
-    <value>Última página</value>
+    <value>Last page</value>
   </data>
   <data name="RadzenDataGrid_PreviousPage_Title" xml:space="preserve">
-    <value>Página anterior</value>
+    <value>Previous page</value>
   </data>
   <data name="RadzenDataGrid_FirstPage_Title" xml:space="preserve">
-    <value>Primeira página</value>
+    <value>First page</value>
   </data>
   <data name="RadzenDataGrid_Page_TitleFormat" xml:space="preserve">
-    <value>Página {{0}}</value>
+    <value>Page {{0}}</value>
   </data>
   <data name="RadzenDropDownDataGrid_EmptyText" xml:space="preserve">
-    <value>Nenhum registro encontrado.</value>
+    <value>No records found.</value>
   </data>
   <data name="RadzenDropDownDataGrid_SearchTextPlaceholder" xml:space="preserve">
-      <value>Pesquisar...</value>
+    <value>Search...</value>
   </data>
 
   <!--Frontend Menus-->
   <data name="Menu_Home_Item_Text" xml:space="preserve">
-    <value>Início</value>
+    <value>Home</value>
   </data>
   <data name="Menu_Countries_Item_Text" xml:space="preserve">
-    <value>Países</value>
+    <value>Countries</value>
   </data>
   <data name="Menu_States_Item_Text" xml:space="preserve">
-    <value>Estados</value>
+    <value>States</value>
   </data>
   <data name="Menu_Cities_Item_Text" xml:space="preserve">
-    <value>Cidades</value>
+    <value>Cities</value>
   </data>
   <data name="Menu_Products_Item_Text" xml:space="preserve">
-    <value>Produtos</value>
+    <value>Products</value>
   </data>
   <data name="Menu_StockMovements_Item_Text" xml:space="preserve">
-    <value>Movimentos de estoque</value>
+    <value>Stock movements</value>
   </data>
 
   <!--Frontend General/CountrySummaryPage-->
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">
-    <value>Países</value>
+    <value>Countries</value>
   </data>
   <data name="General_CountrySummaryPage_NameColumn_Title" xml:space="preserve">
-    <value>Nome</value>
+    <value>Name</value>
   </data>
 
   <!--Frontend General/CountryFormPage-->
   <data name="General_CountryFormPage_Title" xml:space="preserve">
-    <value>País</value>
+    <value>Country</value>
   </data>
   <data name="General_CountryFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>Geral</value>
+    <value>General</value>
   </data>
   <data name="General_CountryFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
     <value>Id: {0}</value>
   </data>
   <data name="General_CountryFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
-    <value>Nome</value>
+    <value>Name</value>
   </data>
   <data name="General_CountryFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
-    <value>Nome é obrigatório</value>
+    <value>Name is required</value>
   </data>
   <data name="General_CountryFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
-    <value>Comprimento máximo: 200</value>
+    <value>Max length: 200</value>
   </data>
   <data name="General_CountryFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve">
-    <value>Código</value>
+    <value>Code</value>
   </data>
   <data name="General_CountryFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve">
-    <value>Comprimento máximo: 200</value>
+    <value>Max length: 200</value>
   </data>
 
   <!--Frontend General/CountrySummaryDropDownDataGridControl-->
   <data name="General_CountrySummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
-    <value>Nome</value>
+    <value>Name</value>
   </data>
 
   <!--Frontend General/StateSummaryPage-->
   <data name="General_StateSummaryPage_Title" xml:space="preserve">
-    <value>Estados</value>
+    <value>States</value>
   </data>
   <data name="General_StateSummaryPage_FilterContent_CountryField_Label" xml:space="preserve">
-    <value>País</value>
+    <value>Country</value>
   </data>
   <data name="General_StateSummaryPage_NameColumn_Title" xml:space="preserve">
-    <value>Nome</value>
+    <value>Name</value>
   </data>
   <data name="General_StateSummaryPage_CountryNameColumn_Title" xml:space="preserve">
-    <value>País</value>
+    <value>Country</value>
   </data>
 
   <!--Frontend General/StateFormPage-->
   <data name="General_StateFormPage_Title" xml:space="preserve">
-    <value>Estado</value>
+    <value>State</value>
   </data>
   <data name="General_StateFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>Geral</value>
+    <value>General</value>
   </data>
   <data name="General_StateFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
     <value>Id: {0}</value>
   </data>
   <data name="General_StateFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
-    <value>Nome</value>
+    <value>Name</value>
   </data>
   <data name="General_StateFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
-    <value>Nome é obrigatório</value>
+    <value>Name is required</value>
   </data>
   <data name="General_StateFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
-    <value>Comprimento máximo: 200</value>
+    <value>Max length: 200</value>
   </data>
   <data name="General_StateFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve">
-    <value>Código</value>
+    <value>Code</value>
   </data>
   <data name="General_StateFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve">
-    <value>Comprimento máximo: 200</value>
+    <value>Max length: 200</value>
   </data>
   <data name="General_StateFormPage_GeneralFieldset_CountryField_Label" xml:space="preserve">
-    <value>País</value>
+    <value>Country</value>
   </data>
   <data name="General_StateFormPage_GeneralFieldset_CountryField_Required" xml:space="preserve">
-    <value>País é obrigatório</value>
+    <value>Country is required</value>
   </data>
 
   <!--Frontend General/StateSummaryDropDownDataGridControl-->
   <data name="General_StateSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
-    <value>Nome</value>
+    <value>Name</value>
   </data>
   <data name="General_StateSummaryDropDownDataGridControl_CountryNameColumn_Title" xml:space="preserve">
-    <value>País</value>
+    <value>Country</value>
   </data>
 
   <!--Frontend General/CitySummaryPage-->
   <data name="General_CitySummaryPage_Title" xml:space="preserve">
-    <value>Cidades</value>
+    <value>Cities</value>
   </data>
   <data name="General_CitySummaryPage_FilterContent_StateField_Label" xml:space="preserve">
-    <value>Estado</value>
+    <value>State</value>
   </data>
   <data name="General_CitySummaryPage_NameColumn_Title" xml:space="preserve">
-    <value>Nome</value>
+    <value>Name</value>
   </data>
   <data name="General_CitySummaryPage_StateNameColumn_Title" xml:space="preserve">
-    <value>Estado</value>
+    <value>State</value>
   </data>
   <data name="General_CitySummaryPage_CountryNameColumn_Title" xml:space="preserve">
-    <value>País</value>
+    <value>Country</value>
   </data>
 
-  <!--Frontend General/CityFormPage-->
+   <!--Frontend General/CityFormPage-->
   <data name="General_CityFormPage_Title" xml:space="preserve">
-    <value>Cidade</value>
+    <value>City</value>
   </data>
   <data name="General_CityFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>Geral</value>
+    <value>General</value>
   </data>
   <data name="General_CityFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
     <value>Id: {0}</value>
   </data>
   <data name="General_CityFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
-    <value>Nome</value>
+    <value>Name</value>
   </data>
   <data name="General_CityFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
-    <value>Nome é obrigatório</value>
+    <value>Name is required</value>
   </data>
   <data name="General_CityFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
-    <value>Comprimento máximo: 200</value>
+    <value>Max length: 200</value>
   </data>
   <data name="General_CityFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve">
-    <value>Código</value>
+    <value>Code</value>
   </data>
   <data name="General_CityFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve">
-    <value>Comprimento máximo: 200</value>
+    <value>Max length: 200</value>
   </data>
   <data name="General_CityFormPage_GeneralFieldset_StateField_Label" xml:space="preserve">
-    <value>Estado</value>
+    <value>State</value>
   </data>
   <data name="General_CityFormPage_GeneralFieldset_StateField_Required" xml:space="preserve">
-    <value>Estado é obrigatório</value>
+    <value>State is required</value>
   </data>
   <data name="General_CityFormPage_NeighborhoodFieldset_Title" xml:space="preserve">
-    <value>Bairros</value>
+    <value>Neighborhoods</value>
   </data>
   <data name="General_CityFormPage_NeighborhoodFieldset_NameColumn_Title" xml:space="preserve">
-    <value>Nome</value>
+    <value>Name</value>
   </data>
 
   <!--Frontend General/NeighborhoodFormPage-->
   <data name="General_NeighborhoodFormPage_Title" xml:space="preserve">
-    <value>Bairro</value>
+    <value>Neighborhood</value>
   </data>
   <data name="General_NeighborhoodFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>Geral</value>
+    <value>General</value>
   </data>
   <data name="General_NeighborhoodFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
     <value>Id: {0}</value>
   </data>
   <data name="General_NeighborhoodFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
-    <value>Nome</value>
+    <value>Name</value>
   </data>
   <data name="General_NeighborhoodFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
-    <value>Nome é obrigatório</value>
+    <value>Name is required</value>
   </data>
   <data name="General_NeighborhoodFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
-    <value>Comprimento máximo: 200</value>
+    <value>Max length: 200</value>
   </data>
   <data name="General_NeighborhoodFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve">
-    <value>Código</value>
+    <value>Code</value>
   </data>
   <data name="General_NeighborhoodFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve">
-    <value>Comprimento máximo: 200</value>
+    <value>Max length: 200</value>
   </data>
 
   <!--Frontend Inventory/ProductSummaryPage-->
   <data name="Inventory_ProductSummaryPage_Title" xml:space="preserve">
-    <value>Produtos</value>
+    <value>Products</value>
   </data>
   <data name="Inventory_ProductSummaryPage_NameColumn_Title" xml:space="preserve">
-    <value>Nome</value>
+    <value>Name</value>
   </data>
   <data name="Inventory_ProductSummaryPage_CodeColumn_Title" xml:space="preserve">
-    <value>Código</value>
+    <value>Code</value>
   </data>
   <data name="Inventory_ProductSummaryPage_MinimumQuantityColumn_Title" xml:space="preserve">
-    <value>Estoque mínimo</value>
+    <value>Minimum stock</value>
   </data>
 
   <!--Frontend Inventory/ProductFormPage-->
   <data name="Inventory_ProductFormPage_Title" xml:space="preserve">
-    <value>Produto</value>
+    <value>Product</value>
   </data>
   <data name="Inventory_ProductFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>Geral</value>
+    <value>General</value>
   </data>
   <data name="Inventory_ProductFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
     <value>Id: {0}</value>
   </data>
   <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
-    <value>Nome</value>
+    <value>Name</value>
   </data>
   <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
-    <value>Informe o nome.</value>
+    <value>Name is required.</value>
   </data>
   <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
-    <value>O nome deve ter no máximo 200 caracteres.</value>
+    <value>Name must have at most 200 characters.</value>
   </data>
   <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve">
-    <value>Código</value>
+    <value>Code</value>
   </data>
   <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve">
-    <value>O código deve ter no máximo 200 caracteres.</value>
+    <value>Code must have at most 200 characters.</value>
   </data>
   <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_Label" xml:space="preserve">
-    <value>Estoque mínimo</value>
+    <value>Minimum stock</value>
   </data>
   <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_InvalidValue" xml:space="preserve">
-    <value>O estoque mínimo deve ser maior ou igual a zero.</value>
+    <value>Minimum stock must be zero or greater.</value>
   </data>
 
   <!--Frontend Inventory/ProductSummaryDropDownDataGridControl-->
   <data name="Inventory_ProductSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
-    <value>Nome</value>
+    <value>Name</value>
   </data>
   <data name="Inventory_ProductSummaryDropDownDataGridControl_CodeColumn_Title" xml:space="preserve">
-    <value>Código</value>
+    <value>Code</value>
   </data>
 
   <!--Frontend Inventory/StockMovementSummaryPage-->
   <data name="Inventory_StockMovementSummaryPage_Title" xml:space="preserve">
-    <value>Movimentos de estoque</value>
+    <value>Stock movements</value>
   </data>
   <data name="Inventory_StockMovementSummaryPage_FilterContent_ProductField_Label" xml:space="preserve">
-    <value>Produto</value>
+    <value>Product</value>
   </data>
   <data name="Inventory_StockMovementSummaryPage_ProductColumn_Title" xml:space="preserve">
-    <value>Produto</value>
+    <value>Product</value>
   </data>
   <data name="Inventory_StockMovementSummaryPage_QuantityColumn_Title" xml:space="preserve">
-    <value>Quantidade</value>
+    <value>Quantity</value>
   </data>
   <data name="Inventory_StockMovementSummaryPage_MovementDateColumn_Title" xml:space="preserve">
-    <value>Data do movimento</value>
+    <value>Movement date</value>
   </data>
   <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Title" xml:space="preserve">
-    <value>Direção</value>
+    <value>Direction</value>
   </data>
   <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Outbound_Text" xml:space="preserve">
-    <value>Saída</value>
+    <value>Outbound</value>
   </data>
   <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Inbound_Text" xml:space="preserve">
-    <value>Entrada</value>
+    <value>Inbound</value>
   </data>
 
   <!--Frontend Inventory/StockMovementFormPage-->
   <data name="Inventory_StockMovementFormPage_Title" xml:space="preserve">
-    <value>Movimento de estoque</value>
+    <value>Stock movement</value>
   </data>
   <data name="Inventory_StockMovementFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>Geral</value>
+    <value>General</value>
   </data>
   <data name="Inventory_StockMovementFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
     <value>Id: {0}</value>
   </data>
   <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Label" xml:space="preserve">
-    <value>Produto</value>
+    <value>Product</value>
   </data>
   <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Required" xml:space="preserve">
-    <value>Selecione um produto.</value>
+    <value>Select a product.</value>
   </data>
   <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_Label" xml:space="preserve">
-    <value>Quantidade</value>
+    <value>Quantity</value>
   </data>
   <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_InvalidValue" xml:space="preserve">
-    <value>A quantidade deve ser maior que zero.</value>
+    <value>Quantity must be greater than zero.</value>
   </data>
   <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Label" xml:space="preserve">
-    <value>Data do movimento</value>
+    <value>Movement date</value>
   </data>
   <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Required" xml:space="preserve">
-    <value>Selecione a data do movimento.</value>
+    <value>Select a movement date.</value>
   </data>
   <data name="Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label" xml:space="preserve">
-    <value>É saída</value>
+    <value>Outbound movement</value>
   </data>
 
   <!--Frontend Inventory/LowStockEmail-->
   <data name="Inventory_LowStockEmail_Subject" xml:space="preserve">
-    <value>Alerta de estoque baixo</value>
+    <value>Low stock alert</value>
   </data>
   <data name="Inventory_LowStockEmail_Intro" xml:space="preserve">
-    <value>Os produtos abaixo estão com estoque abaixo do mínimo:</value>
+    <value>The following products are below the minimum stock level:</value>
   </data>
   <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve">
-    <value>{0}: saldo {1}, mínimo {2}</value>
+    <value>{0}: stock {1}, minimum {2}</value>
   </data>
   <data name="Inventory_LowStockEmail_Closing" xml:space="preserve">
-    <value>Reabasteça-os assim que possível.</value>
+    <value>Please restock them as soon as possible.</value>
   </data>
 </root>

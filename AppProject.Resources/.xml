@@ -24,857 +24,857 @@
         </member>
         <member name="P:AppProject.Resources.Resource.DataGridControl_AddButton_Text">
             <summary>
-              Looks up a localized string similar to Add.
+              Looks up a localized string similar to Adicionar.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.DataGridControl_DeleteButton_Text">
             <summary>
-              Looks up a localized string similar to Delete.
+              Looks up a localized string similar to Excluir.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.DataGridControl_EditButton_Text">
             <summary>
-              Looks up a localized string similar to Edit.
+              Looks up a localized string similar to Editar.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.DataGridControl_NewButton_Text">
             <summary>
-              Looks up a localized string similar to New.
+              Looks up a localized string similar to Novo.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.DataGridControl_OpenButton_Text">
             <summary>
-              Looks up a localized string similar to Open.
+              Looks up a localized string similar to Abrir.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Dialog_Busy_Message">
             <summary>
-              Looks up a localized string similar to Working on it....
+              Looks up a localized string similar to Aguarde....
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Dialog_Confirm_Delete_Message">
             <summary>
-              Looks up a localized string similar to Are you sure you want to delete?.
+              Looks up a localized string similar to Deseja realmente excluir?.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Dialog_Confirm_NoButton_Text">
             <summary>
-              Looks up a localized string similar to No.
+              Looks up a localized string similar to Não.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Dialog_Confirm_Title">
             <summary>
-              Looks up a localized string similar to Confirmation.
+              Looks up a localized string similar to Confirmação.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Dialog_Confirm_YesButton_Text">
             <summary>
-              Looks up a localized string similar to Yes.
+              Looks up a localized string similar to Sim.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Dialog_Error_OkButton_Text">
             <summary>
-              Looks up a localized string similar to Ok.
+              Looks up a localized string similar to OK.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Dialog_Error_Title">
             <summary>
-              Looks up a localized string similar to Error.
+              Looks up a localized string similar to Erro.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Dialog_Info_OkButton_Text">
             <summary>
-              Looks up a localized string similar to Ok.
+              Looks up a localized string similar to OK.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Dialog_Info_Title">
             <summary>
-              Looks up a localized string similar to Info.
+              Looks up a localized string similar to Informação.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Exception_AdditionalInfo_Message">
             <summary>
-              Looks up a localized string similar to Additional details: {0}.
+              Looks up a localized string similar to Detalhes adicionais: {0}.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Exception_UnhandledException_Message">
             <summary>
-              Looks up a localized string similar to Unhandled exception..
+              Looks up a localized string similar to Exceção não tratada..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Footer_Text">
             <summary>
-              Looks up a localized string similar to Copyright © Your Company Name. All rights reserved..
+              Looks up a localized string similar to Copyright © Nome da sua empresa. Todos os direitos reservados..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_City_DuplicateName">
             <summary>
-              Looks up a localized string similar to This city name already exists for the same state..
+              Looks up a localized string similar to Esse nome de cidade já existe para o mesmo estado..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_City_Neighborhood_DuplicateName">
             <summary>
-              Looks up a localized string similar to This neighborhood name already exists for the same city..
+              Looks up a localized string similar to Esse nome de bairro já existe para a mesma cidade..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CityFormPage_GeneralFieldset_CodeField_InvalidLength">
             <summary>
-              Looks up a localized string similar to Max length: 200.
+              Looks up a localized string similar to Comprimento máximo: 200.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CityFormPage_GeneralFieldset_CodeField_Label">
             <summary>
-              Looks up a localized string similar to Code.
+              Looks up a localized string similar to Código.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CityFormPage_GeneralFieldset_IdField_Text">
             <summary>
-              Looks up a localized string similar to Id: {0}.
+              Looks up a localized string similar to ID: {0}.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CityFormPage_GeneralFieldset_NameField_InvalidLength">
             <summary>
-              Looks up a localized string similar to Max length: 200.
+              Looks up a localized string similar to Comprimento máximo: 200.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CityFormPage_GeneralFieldset_NameField_Label">
             <summary>
-              Looks up a localized string similar to Name.
+              Looks up a localized string similar to Nome.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CityFormPage_GeneralFieldset_NameField_Required">
             <summary>
-              Looks up a localized string similar to Name is required.
+              Looks up a localized string similar to Nome é obrigatório.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CityFormPage_GeneralFieldset_StateField_Label">
             <summary>
-              Looks up a localized string similar to State.
+              Looks up a localized string similar to Estado.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CityFormPage_GeneralFieldset_StateField_Required">
             <summary>
-              Looks up a localized string similar to State is required.
+              Looks up a localized string similar to Estado é obrigatório.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CityFormPage_GeneralFieldset_Title">
             <summary>
-              Looks up a localized string similar to General.
+              Looks up a localized string similar to Geral.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CityFormPage_NeighborhoodFieldset_NameColumn_Title">
             <summary>
-              Looks up a localized string similar to Name.
+              Looks up a localized string similar to Nome.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CityFormPage_NeighborhoodFieldset_Title">
             <summary>
-              Looks up a localized string similar to Neighborhoods.
+              Looks up a localized string similar to Bairros.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CityFormPage_Title">
             <summary>
-              Looks up a localized string similar to City.
+              Looks up a localized string similar to Cidade.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CitySummaryPage_CountryNameColumn_Title">
             <summary>
-              Looks up a localized string similar to Country.
+              Looks up a localized string similar to País.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CitySummaryPage_FilterContent_StateField_Label">
             <summary>
-              Looks up a localized string similar to State.
+              Looks up a localized string similar to Estado.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CitySummaryPage_NameColumn_Title">
             <summary>
-              Looks up a localized string similar to Name.
+              Looks up a localized string similar to Nome.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CitySummaryPage_StateNameColumn_Title">
             <summary>
-              Looks up a localized string similar to State.
+              Looks up a localized string similar to Estado.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CitySummaryPage_Title">
             <summary>
-              Looks up a localized string similar to Cities.
+              Looks up a localized string similar to Cidades.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_Country_DuplicateName">
             <summary>
-              Looks up a localized string similar to This country name already exists..
+              Looks up a localized string similar to Esse nome de país já existe..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CountryFormPage_GeneralFieldset_CodeField_InvalidLength">
             <summary>
-              Looks up a localized string similar to Max length: 200.
+              Looks up a localized string similar to Comprimento máximo: 200.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CountryFormPage_GeneralFieldset_CodeField_Label">
             <summary>
-              Looks up a localized string similar to Code.
+              Looks up a localized string similar to Código.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CountryFormPage_GeneralFieldset_IdField_Text">
             <summary>
-              Looks up a localized string similar to Id: {0}.
+              Looks up a localized string similar to ID: {0}.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CountryFormPage_GeneralFieldset_NameField_InvalidLength">
             <summary>
-              Looks up a localized string similar to Max length: 200.
+              Looks up a localized string similar to Comprimento máximo: 200.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CountryFormPage_GeneralFieldset_NameField_Label">
             <summary>
-              Looks up a localized string similar to Name.
+              Looks up a localized string similar to Nome.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CountryFormPage_GeneralFieldset_NameField_Required">
             <summary>
-              Looks up a localized string similar to Name is required.
+              Looks up a localized string similar to Nome é obrigatório.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CountryFormPage_GeneralFieldset_Title">
             <summary>
-              Looks up a localized string similar to General.
+              Looks up a localized string similar to Geral.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CountryFormPage_Title">
             <summary>
-              Looks up a localized string similar to Country.
+              Looks up a localized string similar to País.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CountrySummaryDropDownDataGridControl_NameColumn_Title">
             <summary>
-              Looks up a localized string similar to Name.
+              Looks up a localized string similar to Nome.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CountrySummaryPage_NameColumn_Title">
             <summary>
-              Looks up a localized string similar to Name.
+              Looks up a localized string similar to Nome.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_CountrySummaryPage_Title">
             <summary>
-              Looks up a localized string similar to Countries.
+              Looks up a localized string similar to Países.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_NeighborhoodFormPage_GeneralFieldset_CodeField_InvalidLength">
             <summary>
-              Looks up a localized string similar to Max length: 200.
+              Looks up a localized string similar to Comprimento máximo: 200.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_NeighborhoodFormPage_GeneralFieldset_CodeField_Label">
             <summary>
-              Looks up a localized string similar to Code.
+              Looks up a localized string similar to Código.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_NeighborhoodFormPage_GeneralFieldset_IdField_Text">
             <summary>
-              Looks up a localized string similar to Id: {0}.
+              Looks up a localized string similar to ID: {0}.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_NeighborhoodFormPage_GeneralFieldset_NameField_InvalidLength">
             <summary>
-              Looks up a localized string similar to Max length: 200.
+              Looks up a localized string similar to Comprimento máximo: 200.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_NeighborhoodFormPage_GeneralFieldset_NameField_Label">
             <summary>
-              Looks up a localized string similar to Name.
+              Looks up a localized string similar to Nome.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_NeighborhoodFormPage_GeneralFieldset_NameField_Required">
             <summary>
-              Looks up a localized string similar to Name is required.
+              Looks up a localized string similar to Nome é obrigatório.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_NeighborhoodFormPage_GeneralFieldset_Title">
             <summary>
-              Looks up a localized string similar to General.
+              Looks up a localized string similar to Geral.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_NeighborhoodFormPage_Title">
             <summary>
-              Looks up a localized string similar to Neighborhood.
+              Looks up a localized string similar to Bairro.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_State_DuplicateName">
             <summary>
-              Looks up a localized string similar to This state name already exists for the same country..
+              Looks up a localized string similar to Esse nome do estado já existe para o mesmo país..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateFormPage_GeneralFieldset_CodeField_InvalidLength">
             <summary>
-              Looks up a localized string similar to Max length: 200.
+              Looks up a localized string similar to Comprimento máximo: 200.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateFormPage_GeneralFieldset_CodeField_Label">
             <summary>
-              Looks up a localized string similar to Code.
+              Looks up a localized string similar to Código.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateFormPage_GeneralFieldset_CountryField_Label">
             <summary>
-              Looks up a localized string similar to Country.
+              Looks up a localized string similar to País.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateFormPage_GeneralFieldset_CountryField_Required">
             <summary>
-              Looks up a localized string similar to Country is required.
+              Looks up a localized string similar to País é obrigatório.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateFormPage_GeneralFieldset_IdField_Text">
             <summary>
-              Looks up a localized string similar to Id: {0}.
+              Looks up a localized string similar to ID: {0}.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateFormPage_GeneralFieldset_NameField_InvalidLength">
             <summary>
-              Looks up a localized string similar to Max length: 200.
+              Looks up a localized string similar to Comprimento máximo: 200.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateFormPage_GeneralFieldset_NameField_Label">
             <summary>
-              Looks up a localized string similar to Name.
+              Looks up a localized string similar to Nome.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateFormPage_GeneralFieldset_NameField_Required">
             <summary>
-              Looks up a localized string similar to Name is required.
+              Looks up a localized string similar to Nome é obrigatório.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateFormPage_GeneralFieldset_Title">
             <summary>
-              Looks up a localized string similar to General.
+              Looks up a localized string similar to Geral.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateFormPage_Title">
             <summary>
-              Looks up a localized string similar to State.
+              Looks up a localized string similar to Estado.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateSummaryDropDownDataGridControl_CountryNameColumn_Title">
             <summary>
-              Looks up a localized string similar to Country.
+              Looks up a localized string similar to País.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateSummaryDropDownDataGridControl_NameColumn_Title">
             <summary>
-              Looks up a localized string similar to Name.
+              Looks up a localized string similar to Nome.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateSummaryPage_CountryNameColumn_Title">
             <summary>
-              Looks up a localized string similar to Country.
+              Looks up a localized string similar to País.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateSummaryPage_FilterContent_CountryField_Label">
             <summary>
-              Looks up a localized string similar to Country.
+              Looks up a localized string similar to País.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateSummaryPage_NameColumn_Title">
             <summary>
-              Looks up a localized string similar to Name.
+              Looks up a localized string similar to Nome.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.General_StateSummaryPage_Title">
             <summary>
-              Looks up a localized string similar to States.
+              Looks up a localized string similar to Estados.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Home_Message">
             <summary>
-              Looks up a localized string similar to Welcome to your new App!.
+              Looks up a localized string similar to Bem-vindo ao seu novo App!.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Home_Title">
             <summary>
-              Looks up a localized string similar to Home.
+              Looks up a localized string similar to Início.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_LowStockEmail_Closing">
             <summary>
-              Looks up a localized string similar to Please restock them as soon as possible..
+              Looks up a localized string similar to Reabasteça-os assim que possível..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_LowStockEmail_Intro">
             <summary>
-              Looks up a localized string similar to The following products are below the minimum stock level:.
+              Looks up a localized string similar to Os produtos abaixo estão com estoque abaixo do mínimo:.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_LowStockEmail_ItemFormat">
             <summary>
-              Looks up a localized string similar to {0}: balance {1}, minimum {2}.
+              Looks up a localized string similar to {0}: estoque {1}, mínimo {2}.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_LowStockEmail_Subject">
             <summary>
-              Looks up a localized string similar to Low stock alert.
+              Looks up a localized string similar to Alerta de estoque baixo.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_Product_ContainsStockMovements">
             <summary>
-              Looks up a localized string similar to The product has stock movements and cannot be deleted..
+              Looks up a localized string similar to O produto possui movimentos de estoque e não pode ser excluído..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_Product_DuplicateCode">
             <summary>
-              Looks up a localized string similar to A product with the same code already exists..
+              Looks up a localized string similar to Já existe um produto com o mesmo código..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_Product_DuplicateName">
             <summary>
-              Looks up a localized string similar to A product with the same name already exists..
+              Looks up a localized string similar to Já existe um produto com o mesmo nome..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_CodeField_InvalidLength">
             <summary>
-              Looks up a localized string similar to Code must have at most 200 characters..
+              Looks up a localized string similar to O código deve ter no máximo 200 caracteres..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_CodeField_Label">
             <summary>
-              Looks up a localized string similar to Code.
+              Looks up a localized string similar to Código.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_IdField_Text">
             <summary>
-              Looks up a localized string similar to Id: {0}.
+              Looks up a localized string similar to ID: {0}.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_InvalidValue">
             <summary>
-              Looks up a localized string similar to Minimum stock must be zero or greater..
+              Looks up a localized string similar to O estoque mínimo deve ser maior ou igual a zero..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_Label">
             <summary>
-              Looks up a localized string similar to Minimum stock.
+              Looks up a localized string similar to Estoque mínimo.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_NameField_InvalidLength">
             <summary>
-              Looks up a localized string similar to Name must have at most 200 characters..
+              Looks up a localized string similar to O nome deve ter no máximo 200 caracteres..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_NameField_Label">
             <summary>
-              Looks up a localized string similar to Name.
+              Looks up a localized string similar to Nome.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_NameField_Required">
             <summary>
-              Looks up a localized string similar to Name is required..
+              Looks up a localized string similar to Informe o nome..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_Title">
             <summary>
-              Looks up a localized string similar to General.
+              Looks up a localized string similar to Geral.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_Title">
             <summary>
-              Looks up a localized string similar to Product.
+              Looks up a localized string similar to Produto.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductSummaryDropDownDataGridControl_CodeColumn_Title">
             <summary>
-              Looks up a localized string similar to Code.
+              Looks up a localized string similar to Código.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductSummaryDropDownDataGridControl_NameColumn_Title">
             <summary>
-              Looks up a localized string similar to Name.
+              Looks up a localized string similar to Nome.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductSummaryPage_CodeColumn_Title">
             <summary>
-              Looks up a localized string similar to Code.
+              Looks up a localized string similar to Código.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductSummaryPage_MinimumQuantityColumn_Title">
             <summary>
-              Looks up a localized string similar to Minimum stock.
+              Looks up a localized string similar to Estoque mínimo.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductSummaryPage_NameColumn_Title">
             <summary>
-              Looks up a localized string similar to Name.
+              Looks up a localized string similar to Nome.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_ProductSummaryPage_Title">
             <summary>
-              Looks up a localized string similar to Products.
+              Looks up a localized string similar to Produtos.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovement_InsufficientStock">
             <summary>
-              Looks up a localized string similar to Insufficient stock for this movement..
+              Looks up a localized string similar to Estoque insuficiente para este movimento..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovement_InvalidQuantity">
             <summary>
-              Looks up a localized string similar to Quantity must be greater than zero..
+              Looks up a localized string similar to A quantidade deve ser maior que zero..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovement_ProductNotFound">
             <summary>
-              Looks up a localized string similar to Product not found..
+              Looks up a localized string similar to Produto não encontrado..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_IdField_Text">
             <summary>
-              Looks up a localized string similar to Id: {0}.
+              Looks up a localized string similar to ID: {0}.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label">
             <summary>
-              Looks up a localized string similar to Outbound movement.
+              Looks up a localized string similar to Movimento de saída.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Label">
             <summary>
-              Looks up a localized string similar to Movement date.
+              Looks up a localized string similar to Data do movimento.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Required">
             <summary>
-              Looks up a localized string similar to Select a movement date..
+              Looks up a localized string similar to Selecione a data do movimento..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Label">
             <summary>
-              Looks up a localized string similar to Product.
+              Looks up a localized string similar to Produto.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Required">
             <summary>
-              Looks up a localized string similar to Select a product..
+              Looks up a localized string similar to Selecione um produto..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_InvalidValue">
             <summary>
-              Looks up a localized string similar to Quantity must be greater than zero..
+              Looks up a localized string similar to A quantidade deve ser maior que zero..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_Label">
             <summary>
-              Looks up a localized string similar to Quantity.
+              Looks up a localized string similar to Quantidade.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_Title">
             <summary>
-              Looks up a localized string similar to General.
+              Looks up a localized string similar to Geral.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_Title">
             <summary>
-              Looks up a localized string similar to Stock movement.
+              Looks up a localized string similar to Movimento de estoque.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_FilterContent_ProductField_Label">
             <summary>
-              Looks up a localized string similar to Product.
+              Looks up a localized string similar to Produto.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_IsOutboundColumn_Inbound_Text">
             <summary>
-              Looks up a localized string similar to Inbound.
+              Looks up a localized string similar to Entrada.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_IsOutboundColumn_Outbound_Text">
             <summary>
-              Looks up a localized string similar to Outbound.
+              Looks up a localized string similar to Saída.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_IsOutboundColumn_Title">
             <summary>
-              Looks up a localized string similar to Direction.
+              Looks up a localized string similar to Direção.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_MovementDateColumn_Title">
             <summary>
-              Looks up a localized string similar to Movement date.
+              Looks up a localized string similar to Data do movimento.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_ProductColumn_Title">
             <summary>
-              Looks up a localized string similar to Product.
+              Looks up a localized string similar to Produto.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_QuantityColumn_Title">
             <summary>
-              Looks up a localized string similar to Quantity.
+              Looks up a localized string similar to Quantidade.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_Title">
             <summary>
-              Looks up a localized string similar to Stock movements.
+              Looks up a localized string similar to Movimentos de estoque.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Login_Button_Text">
             <summary>
-              Looks up a localized string similar to Login.
+              Looks up a localized string similar to Entrar.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Logout_Button_Text">
             <summary>
-              Looks up a localized string similar to Logout.
+              Looks up a localized string similar to Sair.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Menu_Cities_Item_Text">
             <summary>
-              Looks up a localized string similar to Cities.
+              Looks up a localized string similar to Cidades.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Menu_Countries_Item_Text">
             <summary>
-              Looks up a localized string similar to Countries.
+              Looks up a localized string similar to Países.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Menu_Home_Item_Text">
             <summary>
-              Looks up a localized string similar to Home.
+              Looks up a localized string similar to Início.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Menu_Products_Item_Text">
             <summary>
-              Looks up a localized string similar to Products.
+              Looks up a localized string similar to Produtos.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Menu_States_Item_Text">
             <summary>
-              Looks up a localized string similar to States.
+              Looks up a localized string similar to Estados.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Menu_StockMovements_Item_Text">
             <summary>
-              Looks up a localized string similar to Stock movements.
+              Looks up a localized string similar to Movimentos de estoque.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.ModelFormControl_CancelButton_Text">
             <summary>
-              Looks up a localized string similar to Cancel.
+              Looks up a localized string similar to Cancelar.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.ModelFormControl_CloseButton_Text">
             <summary>
-              Looks up a localized string similar to Close.
+              Looks up a localized string similar to Fechar.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.ModelFormControl_ExecuteButton_Text">
             <summary>
-              Looks up a localized string similar to Execute.
+              Looks up a localized string similar to Executar.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.ModelFormControl_SaveButton_Text">
             <summary>
-              Looks up a localized string similar to Save.
+              Looks up a localized string similar to Salvar.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.NotAuthorized_Message">
             <summary>
-              Looks up a localized string similar to Sorry, you are not logged in..
+              Looks up a localized string similar to Desculpe, você não está autenticado..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.NotAuthorized_Title">
             <summary>
-              Looks up a localized string similar to Not authorized.
+              Looks up a localized string similar to Não autorizado.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.NotFound_Message">
             <summary>
-              Looks up a localized string similar to Sorry, there&apos;s nothing at this address..
+              Looks up a localized string similar to Desculpe, essa página não existe..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.NotFound_Title">
             <summary>
-              Looks up a localized string similar to Not found.
+              Looks up a localized string similar to Não encontrado.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_AndOperator_Text">
             <summary>
-              Looks up a localized string similar to And.
+              Looks up a localized string similar to E.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_ApplyFilter_Text">
             <summary>
-              Looks up a localized string similar to Apply filter.
+              Looks up a localized string similar to Aplicar filtro.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_ClearFilter_Text">
             <summary>
-              Looks up a localized string similar to Clear filter.
+              Looks up a localized string similar to Limpar filtro.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_Contains_Text">
             <summary>
-              Looks up a localized string similar to Contains.
+              Looks up a localized string similar to Contém.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_DoesNotContain_Text">
             <summary>
-              Looks up a localized string similar to Does not contain.
+              Looks up a localized string similar to Não contém.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_Empty_Text">
             <summary>
-              Looks up a localized string similar to No records to display..
+              Looks up a localized string similar to Sem registros para exibir..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_EndsWith_Text">
             <summary>
-              Looks up a localized string similar to Ends with.
+              Looks up a localized string similar to Termina com.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_Equals_Text">
             <summary>
-              Looks up a localized string similar to Equals.
+              Looks up a localized string similar to Igual a.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_Filter_Text">
             <summary>
-              Looks up a localized string similar to Filter.
+              Looks up a localized string similar to Filtro.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_FirstPage_Title">
             <summary>
-              Looks up a localized string similar to First page.
+              Looks up a localized string similar to Primeira página.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_GroupPanel_Text">
             <summary>
-              Looks up a localized string similar to Drag a column header here and drop it to group by that column.
+              Looks up a localized string similar to Arraste o cabeçalho de uma coluna aqui e solte para agrupar por essa coluna.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_IsEmpty_Text">
             <summary>
-              Looks up a localized string similar to Is empty.
+              Looks up a localized string similar to Está vazio.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_IsNotEmpty_Text">
             <summary>
-              Looks up a localized string similar to Is not empty.
+              Looks up a localized string similar to Não está vazio.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_IsNotNull_Text">
             <summary>
-              Looks up a localized string similar to Is not null.
+              Looks up a localized string similar to Não é nulo.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_IsNull_Text">
             <summary>
-              Looks up a localized string similar to Is null.
+              Looks up a localized string similar to É nulo.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_LastPage_Title">
             <summary>
-              Looks up a localized string similar to Last page.
+              Looks up a localized string similar to Última página.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_NextPage_Title">
             <summary>
-              Looks up a localized string similar to Next page.
+              Looks up a localized string similar to Próxima página.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_NotEquals_Text">
             <summary>
-              Looks up a localized string similar to Not equals.
+              Looks up a localized string similar to Diferente de.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_OrOperator_Text">
             <summary>
-              Looks up a localized string similar to Or.
+              Looks up a localized string similar to Ou.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_Page_TitleFormat">
             <summary>
-              Looks up a localized string similar to Page {{0}}.
+              Looks up a localized string similar to Página {{0}}.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_PageSize_Text">
             <summary>
-              Looks up a localized string similar to items per page.
+              Looks up a localized string similar to itens por página.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_PreviousPage_Title">
             <summary>
-              Looks up a localized string similar to Previous page.
+              Looks up a localized string similar to Página anterior.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_StartsWith_Text">
             <summary>
-              Looks up a localized string similar to Starts with.
+              Looks up a localized string similar to Começa com.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDropDownDataGrid_EmptyText">
             <summary>
-              Looks up a localized string similar to No records found..
+              Looks up a localized string similar to Nenhum registro encontrado..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDropDownDataGrid_SearchTextPlaceholder">
             <summary>
-              Looks up a localized string similar to Search....
+              Looks up a localized string similar to Pesquisar....
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenFieldset_Collapse_Title">
             <summary>
-              Looks up a localized string similar to Collapse.
+              Looks up a localized string similar to Recolher.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenFieldset_Expand_Title">
             <summary>
-              Looks up a localized string similar to Expand.
+              Looks up a localized string similar to Expandir.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Sample_Message_Text">
             <summary>
-              Looks up a localized string similar to Sample.
+              Looks up a localized string similar to Exemplo.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.SampleEmailTemplate_Body_Message">
             <summary>
-              Looks up a localized string similar to This is a sample message for you..
+              Looks up a localized string similar to Essa é uma mensagem para você..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.SampleEmailTemplate_Date_Message">
             <summary>
-              Looks up a localized string similar to Sent date: {0}.
+              Looks up a localized string similar to Enviado em: {0}.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.SampleEmailTemplate_Introduction_Message">
             <summary>
-              Looks up a localized string similar to Hi, {0}!.
+              Looks up a localized string similar to Olá, {0}!.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.SearchControl_AdvancedFiltersButton_Text">
             <summary>
-              Looks up a localized string similar to Advanced filters.
+              Looks up a localized string similar to Filtros avançados.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.SearchControl_SearchButton_Text">
             <summary>
-              Looks up a localized string similar to Search.
+              Looks up a localized string similar to Pesquisar.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.SearchControl_SearchField_Label">
             <summary>
-              Looks up a localized string similar to Search.
+              Looks up a localized string similar to Pesquisar.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.SearchControl_TakeField_Info_Message">
             <summary>
-              Looks up a localized string similar to Only {0} results were shown. To see more results, change the Take field..
+              Looks up a localized string similar to Foram exibidos apenas {0} registros. Para visualizar mais, altere o campo Quantidade de registros..
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.SearchControl_TakeField_Label">
             <summary>
-              Looks up a localized string similar to Take.
+              Looks up a localized string similar to Quantidade de registros.
             </summary>
         </member>
     </members>

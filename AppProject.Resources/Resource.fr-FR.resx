@@ -147,10 +147,10 @@
     <value>Rechercher</value>
   </data>
   <data name="SearchControl_TakeField_Label" xml:space="preserve">
-    <value>Quantité</value>
+    <value>Nombre de résultats</value>
   </data>
   <data name="SearchControl_TakeField_Info_Message" xml:space="preserve">
-    <value>Seuls {0} résultats ont été affichés. Pour voir plus de résultats, modifiez le champ Quantité.</value>
+    <value>Seuls {0} résultats ont été affichés. Pour en voir davantage, modifiez le champ Nombre de résultats.</value>
   </data>
   <data name="SearchControl_AdvancedFiltersButton_Text" xml:space="preserve">
     <value>Filtres avancés</value>
@@ -539,7 +539,7 @@
     <value>Sélectionnez la date du mouvement.</value>
   </data>
   <data name="Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label" xml:space="preserve">
-    <value>Est une sortie</value>
+    <value>Mouvement sortant</value>
   </data>
 
   <data name="Inventory_LowStockEmail_Subject" xml:space="preserve">
@@ -549,7 +549,7 @@
     <value>Les produits suivants sont inférieurs au stock minimum :</value>
   </data>
   <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve">
-    <value>{0} : solde {1}, minimum {2}</value>
+    <value>{0} : stock {1}, minimum {2}</value>
   </data>
   <data name="Inventory_LowStockEmail_Closing" xml:space="preserve">
     <value>Veuillez les réapprovisionner dès que possible.</value>

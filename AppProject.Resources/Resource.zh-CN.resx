@@ -539,7 +539,7 @@
     <value>请选择变动日期。</value>
   </data>
   <data name="Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label" xml:space="preserve">
-    <value>为出库</value>
+    <value>出库</value>
   </data>
 
   <data name="Inventory_LowStockEmail_Subject" xml:space="preserve">
@@ -549,7 +549,7 @@
     <value>以下产品低于最小库存量：</value>
   </data>
   <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve">
-    <value>{0}: 余额 {1}, 最小 {2}</value>
+    <value>{0}: 库存量 {1}, 最小库存量 {2}</value>
   </data>
   <data name="Inventory_LowStockEmail_Closing" xml:space="preserve">
     <value>请尽快补充库存。</value>

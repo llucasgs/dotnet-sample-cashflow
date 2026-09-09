@@ -22,7 +22,7 @@ public static class Bootstrap
         {
             ConfigureValidations(options);
         });
-        
+
         return builder;
     }
 
@@ -60,8 +60,8 @@ public static class Bootstrap
 
         builder.Services.Configure<RequestLocalizationOptions>(options =>
         {
-            var supportedCultures = new[] { "ar-SA", "de-DE", "es-ES", "fr-FR", "it-IT", "ja-JP", "ko-KR", "pt-BR", "en-US", "ru-RU", "zh-CN" };
-            options.DefaultRequestCulture = new RequestCulture("en-US");
+            var supportedCultures = new[] { "ar-SA", "bn-BD", "de-DE", "en-US", "es-ES", "fr-FR", "he-IL", "hi-IN", "id-ID", "it-IT", "ja-JP", "ko-KR", "pt-BR", "ru-RU", "zh-CN" };
+            options.DefaultRequestCulture = new RequestCulture("pt-BR");
             options.SupportedCultures = supportedCultures.Select(c => new CultureInfo(c)).ToList();
             options.SupportedUICultures = supportedCultures.Select(c => new CultureInfo(c)).ToList();
             options.RequestCultureProviders = new List<IRequestCultureProvider>
@@ -90,5 +90,4 @@ public static class Bootstrap
         [
             Assembly.Load("AppProject.Core.Controllers.General"),
         ];
-
 }

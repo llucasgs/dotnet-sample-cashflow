@@ -147,10 +147,10 @@
     <value>Cerca</value>
   </data>
   <data name="SearchControl_TakeField_Label" xml:space="preserve">
-    <value>Quantità</value>
+    <value>Numero di record</value>
   </data>
   <data name="SearchControl_TakeField_Info_Message" xml:space="preserve">
-    <value>Sono stati mostrati solo {0} risultati. Per vedere più risultati, modifica il campo Quantità.</value>
+    <value>Sono stati mostrati solo {0} record. Per visualizzarne altri, modifica il campo Numero di record.</value>
   </data>
   <data name="SearchControl_AdvancedFiltersButton_Text" xml:space="preserve">
     <value>Filtri avanzati</value>
@@ -539,7 +539,7 @@
     <value>Seleziona la data del movimento.</value>
   </data>
   <data name="Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label" xml:space="preserve">
-    <value>È in uscita</value>
+    <value>Movimento in uscita</value>
   </data>
 
   <data name="Inventory_LowStockEmail_Subject" xml:space="preserve">
@@ -549,7 +549,7 @@
     <value>I seguenti prodotti sono al di sotto della giacenza minima:</value>
   </data>
   <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve">
-    <value>{0}: saldo {1}, minimo {2}</value>
+    <value>{0}: giacenza {1}, minimo {2}</value>
   </data>
   <data name="Inventory_LowStockEmail_Closing" xml:space="preserve">
     <value>Si prega di rifornirli il prima possibile.</value>

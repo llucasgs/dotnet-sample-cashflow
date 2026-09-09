@@ -549,7 +549,7 @@
     <value>المنتجات التالية أقل من الحد الأدنى للمخزون:</value>
   </data>
   <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve">
-    <value>{0}: الرصيد {1}، الحد الأدنى {2}</value>
+    <value>{0}: المخزون {1}، الحد الأدنى {2}</value>
   </data>
   <data name="Inventory_LowStockEmail_Closing" xml:space="preserve">
     <value>يرجى إعادة تعبئة المخزون في أقرب وقت ممكن.</value>

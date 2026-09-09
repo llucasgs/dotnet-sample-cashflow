@@ -35,10 +35,10 @@
     <value>שם המדינה כבר קיים.</value>
   </data>
   <data name="General_State_DuplicateName" xml:space="preserve">
-    <value>שם המדינה/מחוז כבר קיים עבור אותה מדינה.</value>
+    <value>שם המחוז כבר קיים עבור אותה מדינה.</value>
   </data>
   <data name="General_City_DuplicateName" xml:space="preserve">
-    <value>שם העיר כבר קיים עבור אותה מדינה/מחוז.</value>
+    <value>שם העיר כבר קיים עבור אותו מחוז.</value>
   </data>
   <data name="General_City_Neighborhood_DuplicateName" xml:space="preserve">
     <value>שם השכונה כבר קיים עבור אותה עיר.</value>
@@ -107,7 +107,7 @@
     <value>אישור</value>
   </data>
   <data name="Dialog_Confirm_Title" xml:space="preserve">
-    <value>אישור</value>
+    <value>אימות</value>
   </data>
   <data name="Dialog_Confirm_YesButton_Text" xml:space="preserve">
     <value>כן</value>
@@ -575,9 +575,9 @@
     <value>המוצרים הבאים נמצאים מתחת לרמת המלאי המינימלית:</value>
   </data>
   <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve">
-    <value>{0}: יתרה {1}, מינימום {2}</value>
+    <value>{0}: מלאי {1}, מינימום {2}</value>
   </data>
   <data name="Inventory_LowStockEmail_Closing" xml:space="preserve">
-    <value>אנא חדש את המלאי בהקדם האפשרי.</value>
+    <value>אנא מלא את המלאי מחדש בהקדם האפשרי.</value>
   </data>
 </root>
