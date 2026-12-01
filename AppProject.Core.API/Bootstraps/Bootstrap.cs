@@ -13,8 +13,10 @@ using AppProject.Core.Infrastructure.Database;
 using AppProject.Core.Infrastructure.Database.Entities.Auth;
 using AppProject.Core.Infrastructure.Database.Mapper;
 using AppProject.Core.Infrastructure.Email;
+using AppProject.Core.Infrastructure.Jobs;
 using AppProject.Core.Services;
 using AppProject.Exceptions;
+using Hangfire;
 using Mapster;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Localization;
@@ -68,6 +70,8 @@ public static class Bootstrap
 
         ConfigureAI(builder);
 
+        ConfigureJobs(builder);
+
         return builder;
     }
 
@@ -108,6 +112,8 @@ public static class Bootstrap
                     { "audience", audience }
                 });
             });
+
+            app.UseHangfireDashboard("/hangfire");
         }
         else
         {
@@ -499,6 +505,23 @@ public static class Bootstrap
     {
         builder.Services.Configure<AIOptions>(builder.Configuration.GetSection("AI"));
         builder.Services.AddScoped<IChatClient, ChatClient>();
+    }
+
+    private static void ConfigureJobs(WebApplicationBuilder builder)
+    {
+        builder.Services.AddHangfire(config =>
+        {
+            var hangfireConnection = builder.Configuration.GetConnectionString("HangfireConnection");
+
+            if (string.IsNullOrWhiteSpace(hangfireConnection))
+            {
+                throw new ArgumentException("Hangfire connection string is not configured.");
+            }
+
+            config.UseSqlServerStorage(hangfireConnection);
+        });
+
+        builder.Services.AddHangfireServer();
     }
 
     private static IEnumerable<Assembly> GetControllerAssemblies() =>
