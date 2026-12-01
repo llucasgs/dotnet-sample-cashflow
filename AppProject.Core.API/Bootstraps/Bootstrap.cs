@@ -143,6 +143,8 @@ public static class Bootstrap
 
         app.UseMiddleware<SerilogUserEnricherMiddleware>();
 
+        JobsBootstrap.RegisterRecurringJobs();
+
         app.MapControllers();
 
         return app;
