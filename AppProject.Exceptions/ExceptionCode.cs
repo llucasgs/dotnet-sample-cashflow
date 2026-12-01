@@ -8,4 +8,6 @@ public enum ExceptionCode
     Concurrency,
     EntityNotFound,
 
+    // Pattern: ModuleName_EntityName_ValidationName
+    General_Country_DuplicateName,
 }
