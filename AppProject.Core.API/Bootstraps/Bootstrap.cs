@@ -98,6 +98,10 @@ public static class Bootstrap
                 });
             });
         }
+        else
+        {
+            app.UseHsts();
+        }
 
         app.UseMiddleware<ExceptionMiddleware>();
 
