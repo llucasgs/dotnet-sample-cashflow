@@ -1,5 +1,7 @@
 #if DEBUG
+using AppProject.Core.Models.General;
 using AppProject.Exceptions;
+using AppProject.Models;
 using AppProject.Resources;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
@@ -11,10 +13,9 @@ namespace AppProject.Core.Controllers.General
     public class SampleController : ControllerBase
     {
         [HttpGet]
-
         public IActionResult GetSample()
         {
-            return this.Ok("This is a sample response from GeneralSampleController");
+            return this.Ok("This is a sample response from GeneralSampleController.");
         }
 
         [HttpGet]
@@ -27,6 +28,12 @@ namespace AppProject.Core.Controllers.General
         public IActionResult GetException()
         {
             throw new AppException(ExceptionCode.Generic, "This is a sample exception for testing purposes.");
+        }
+
+        [HttpPost]
+        public IActionResult PostSample([FromBody] CreateOrUpdateRequest<SampleDto> request)
+        {
+            return this.Ok();
         }
     }
 }
