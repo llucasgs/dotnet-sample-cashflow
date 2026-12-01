@@ -522,6 +522,8 @@ public static class Bootstrap
         });
 
         builder.Services.AddHangfireServer();
+
+        builder.Services.AddScoped<IJobDispatcher, JobDispatcher>();
     }
 
     private static IEnumerable<Assembly> GetControllerAssemblies() =>
