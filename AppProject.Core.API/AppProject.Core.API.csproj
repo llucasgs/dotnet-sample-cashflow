@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.3" />
+    <PackageReference Include="Scrutor" Version="7.0.0" />
   </ItemGroup>
 
   <ItemGroup>
@@ -15,11 +16,6 @@
     <ProjectReference Include="..\AppProject.Core.Services\AppProject.Core.Services.csproj" />
     <ProjectReference Include="..\AppProject.Resources\AppProject.Resources.csproj" />
     <ProjectReference Include="..\AppProject.Utils\AppProject.Utils.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="Bootstraps\" />
-    <Folder Include="Middlewares\" />
   </ItemGroup>
 
 </Project>
