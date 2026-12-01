@@ -7,4 +7,7 @@
     <ProjectReference Include="..\AppProject.Resources\AppProject.Resources.csproj" />
     <ProjectReference Include="..\AppProject.Utils\AppProject.Utils.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Hangfire" Version="1.8.22" />
+  </ItemGroup>
 </Project>
