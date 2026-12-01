@@ -16,6 +16,7 @@ using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Localization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Caching.Hybrid;
 using Microsoft.OpenApi;
 
 namespace AppProject.Core.API.Bootstraps;
@@ -156,6 +157,9 @@ public static class Bootstrap
             applicationDbContext.Users.Update(user);
             await applicationDbContext.SaveChangesAsync();
         }
+
+        var hybridCache = scope.ServiceProvider.GetRequiredService<HybridCache>();
+        await hybridCache.RemoveAsync(CacheKeys.SystemAdminUserKey);
     }
 
     private static void ConfigureControllers(IMvcBuilder mvcBuilder)
