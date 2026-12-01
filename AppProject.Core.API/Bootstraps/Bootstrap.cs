@@ -4,8 +4,10 @@ using System.Reflection;
 using AppProject.Core.API.Auth;
 using AppProject.Core.API.Middlewares;
 using AppProject.Core.Contracts;
+using AppProject.Core.Infrastructure.Database.Mapper;
 using AppProject.Core.Services;
 using AppProject.Exceptions;
+using Mapster;
 using Microsoft.AspNetCore.Localization;
 using Microsoft.AspNetCore.Mvc;
 
@@ -29,6 +31,8 @@ public static class Bootstrap
         ConfigureServices(builder);
 
         ConfigureUsers(builder);
+
+        ConfigureMapper(builder);
 
         return builder;
     }
@@ -122,6 +126,29 @@ public static class Bootstrap
         builder.Services.AddScoped<IUserContext, UserContext>();
 
         builder.Services.AddHttpContextAccessor();
+    }
+
+    private static void ConfigureMapper(WebApplicationBuilder builder)
+    {
+        builder.Services.AddMapster();
+
+        builder.Services.Scan(scan => scan
+            .FromAssemblyOf<IRegisterMapsterConfig>()
+            .AddClasses(classes => classes.AssignableTo<IRegisterMapsterConfig>())
+            .As<IRegisterMapsterConfig>()
+            .WithSingletonLifetime());
+
+        var provider = builder.Services.BuildServiceProvider();
+        var configs = provider.GetServices<IRegisterMapsterConfig>();
+
+        var config = TypeAdapterConfig.GlobalSettings;
+
+        foreach (var mapConfig in configs)
+        {
+            mapConfig.Register(config);
+        }
+
+        builder.Services.AddSingleton(config);
     }
 
     private static IEnumerable<Assembly> GetControllerAssemblies() =>
