@@ -18,6 +18,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Caching.Hybrid;
 using Microsoft.OpenApi;
+using Serilog;
 
 namespace AppProject.Core.API.Bootstraps;
 
@@ -49,6 +50,8 @@ public static class Bootstrap
         ConfigureSwagger(builder);
 
         ConfigureCache(builder);
+
+        ConfigureLog(builder);
 
         return builder;
     }
@@ -375,6 +378,18 @@ public static class Bootstrap
         builder.Services.AddHybridCache();
 
         // You can configure IDistributedCache here if needed and connect with Redis or other cache providers
+    }
+
+    private static void ConfigureLog(WebApplicationBuilder builder)
+    {
+        Log.Logger = new LoggerConfiguration()
+            .ReadFrom.Configuration(builder.Configuration)
+            .Enrich.FromLogContext()
+            .CreateLogger();
+
+        builder.Logging.AddSerilog(Log.Logger);
+
+        // You can configure Application Insights or other logging providers here
     }
 
     private static IEnumerable<Assembly> GetControllerAssemblies() =>
