@@ -102,6 +102,8 @@ public static class Bootstrap
         app.UseAuthentication();
         app.UseAuthorization();
 
+        app.UseMiddleware<SerilogUserEnricherMiddleware>();
+
         app.MapControllers();
 
         return app;
