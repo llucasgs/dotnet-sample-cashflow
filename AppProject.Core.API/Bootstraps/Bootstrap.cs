@@ -47,6 +47,8 @@ public static class Bootstrap
 
         ConfigureSwagger(builder);
 
+        ConfigureCache(builder);
+
         return builder;
     }
 
@@ -362,6 +364,13 @@ public static class Bootstrap
                     new List<string> { "openid", "profile", "email", "offline_access" }
             });
         });
+    }
+
+    private static void ConfigureCache(WebApplicationBuilder builder)
+    {
+        builder.Services.AddHybridCache();
+
+        // You can configure IDistributedCache here if needed and connect with Redis or other cache providers
     }
 
     private static IEnumerable<Assembly> GetControllerAssemblies() =>
