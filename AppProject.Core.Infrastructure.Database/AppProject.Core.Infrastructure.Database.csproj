@@ -7,4 +7,7 @@
     <ProjectReference Include="..\AppProject.Resources\AppProject.Resources.csproj" />
     <ProjectReference Include="..\AppProject.Utils\AppProject.Utils.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.3" />
+  </ItemGroup>
 </Project>
