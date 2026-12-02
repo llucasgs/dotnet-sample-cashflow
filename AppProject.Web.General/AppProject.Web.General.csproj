@@ -16,4 +16,8 @@
     <ProjectReference Include="..\AppProject.Web.Shared\AppProject.Web.Shared.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Pages\" />
+  </ItemGroup>
+
 </Project>

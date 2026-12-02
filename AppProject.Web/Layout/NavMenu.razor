@@ -11,6 +11,7 @@
 
             @if(permissions?.Contains(PermissionType.System_ManageSettings) == true)
             {
+                <RadzenPanelMenuItem Text=@StringResource.GetStringByKey("Menu_Countries_Item_Text") Icon="globe" Path="/general/countries" />
             }
 
         </Authorized>
