@@ -1,4 +1,7 @@
-<RadzenTheme Theme="standard" @rendermode="RenderMode.InteractiveAuto" />
+@using AppProject.Web.Constants
+@using Blazored.LocalStorage
+
+<RadzenTheme Theme="@ThemeConstants.DefaultLightTheme" @rendermode="RenderMode.InteractiveAuto" />
 
 <Router AppAssembly=@typeof(App).Assembly>
     <Found Context="routeData">
@@ -11,3 +14,26 @@
         </LayoutView>
     </NotFound>
 </Router>
+
+@code {
+    [Inject]
+    private ILocalStorageService LocalStorageService { get; set; } = default!;
+
+    [Inject]
+    private ThemeService ThemeService { get; set; } = default!;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await base.OnInitializedAsync();
+
+        await SetThemeAsync();
+    }
+
+    private async Task SetThemeAsync()
+    {
+        var theme = await this.LocalStorageService.GetItemAsync<string>(ThemeConstants.ThemeLocalStorageKey)
+            ?? ThemeConstants.DefaultLightTheme;
+
+        ThemeService.SetTheme(theme);
+    }
+}
