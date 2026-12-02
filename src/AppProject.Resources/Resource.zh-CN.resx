@@ -49,12 +49,11 @@
     <value>该财务账户已关联应付或应收账款，无法删除。</value>
   </data>
 
-  <!--Financial Permissions-->
-  <data name="Permission_Financial_ManageFinancialAccounts_Name" xml:space="preserve">
-    <value>管理财务账户</value>
+  <data name="Financial_FinancialCategory_DuplicateName" xml:space="preserve">
+    <value>该财务类别名称已存在。</value>
   </data>
-  <data name="Permission_Financial_ManageFinancialAccounts_Description" xml:space="preserve">
-    <value>创建、查看、编辑和删除财务账户。</value>
+  <data name="Financial_FinancialCategory_InUse" xml:space="preserve">
+    <value>该财务类别已关联应付或应收账款，无法删除。</value>
   </data>
 
   <data name="Footer_Text" xml:space="preserve">
@@ -264,6 +263,9 @@
   <data name="NavMenu_Financial_FinancialAccount_Text" xml:space="preserve">
     <value>财务账户</value>
   </data>
+  <data name="NavMenu_Financial_FinancialCategory_Text" xml:space="preserve">
+    <value>财务类别</value>
+  </data>
   <data name="NavMenu_Financial_Title" xml:space="preserve">
     <value>财务</value>
   </data>
@@ -293,6 +295,34 @@
     <value>名称是必填项</value>
   </data>
   <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
+    <value>最大长度：100</value>
+  </data>
+
+  <!--Frontend Financial/FinancialCategorySummaryPage-->
+  <data name="Financial_FinancialCategorySummaryPage_Title" xml:space="preserve">
+    <value>财务类别</value>
+  </data>
+  <data name="Financial_FinancialCategorySummaryPage_NameColumn_Title" xml:space="preserve">
+    <value>名称</value>
+  </data>
+
+  <!--Frontend Financial/FinancialCategoryFormPage-->
+  <data name="Financial_FinancialCategoryFormPage_Title" xml:space="preserve">
+    <value>财务类别</value>
+  </data>
+  <data name="Financial_FinancialCategoryFormPage_GeneralFieldset_Title" xml:space="preserve">
+    <value>基本信息</value>
+  </data>
+  <data name="Financial_FinancialCategoryFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
+    <value>ID: {0}</value>
+  </data>
+  <data name="Financial_FinancialCategoryFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Financial_FinancialCategoryFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
+    <value>名称是必填项</value>
+  </data>
+  <data name="Financial_FinancialCategoryFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
     <value>最大长度：100</value>
   </data>
 

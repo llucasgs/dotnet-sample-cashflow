@@ -49,12 +49,11 @@
     <value>Этот финансовый счёт связан с кредиторской или дебиторской задолженностью и не может быть удалён.</value>
   </data>
 
-  <!--Financial Permissions-->
-  <data name="Permission_Financial_ManageFinancialAccounts_Name" xml:space="preserve">
-    <value>Управление финансовыми счетами</value>
+  <data name="Financial_FinancialCategory_DuplicateName" xml:space="preserve">
+    <value>Финансовая категория с таким названием уже существует.</value>
   </data>
-  <data name="Permission_Financial_ManageFinancialAccounts_Description" xml:space="preserve">
-    <value>Создавать, просматривать, редактировать и удалять финансовые счета.</value>
+  <data name="Financial_FinancialCategory_InUse" xml:space="preserve">
+    <value>Эта финансовая категория связана с кредиторской или дебиторской задолженностью и не может быть удалена.</value>
   </data>
 
   <data name="Footer_Text" xml:space="preserve">
@@ -264,6 +263,9 @@
   <data name="NavMenu_Financial_FinancialAccount_Text" xml:space="preserve">
     <value>Финансовые счета</value>
   </data>
+  <data name="NavMenu_Financial_FinancialCategory_Text" xml:space="preserve">
+    <value>Финансовые категории</value>
+  </data>
   <data name="NavMenu_Financial_Title" xml:space="preserve">
     <value>Финансы</value>
   </data>
@@ -293,6 +295,34 @@
     <value>Требуется название</value>
   </data>
   <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
+    <value>Максимальная длина: 100</value>
+  </data>
+
+  <!--Frontend Financial/FinancialCategorySummaryPage-->
+  <data name="Financial_FinancialCategorySummaryPage_Title" xml:space="preserve">
+    <value>Финансовые категории</value>
+  </data>
+  <data name="Financial_FinancialCategorySummaryPage_NameColumn_Title" xml:space="preserve">
+    <value>Название</value>
+  </data>
+
+  <!--Frontend Financial/FinancialCategoryFormPage-->
+  <data name="Financial_FinancialCategoryFormPage_Title" xml:space="preserve">
+    <value>Финансовая категория</value>
+  </data>
+  <data name="Financial_FinancialCategoryFormPage_GeneralFieldset_Title" xml:space="preserve">
+    <value>Общие</value>
+  </data>
+  <data name="Financial_FinancialCategoryFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
+    <value>Id: {0}</value>
+  </data>
+  <data name="Financial_FinancialCategoryFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
+    <value>Название</value>
+  </data>
+  <data name="Financial_FinancialCategoryFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
+    <value>Требуется название</value>
+  </data>
+  <data name="Financial_FinancialCategoryFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
     <value>Максимальная длина: 100</value>
   </data>
 
