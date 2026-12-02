@@ -302,6 +302,12 @@
     <value>ערים</value>
   </data>
 
+  <data name="NavMenu_Financial_AccountPayable_Text" xml:space="preserve">
+    <value>חשבונות לתשלום</value>
+  </data>
+  <data name="NavMenu_Financial_AccountReceivable_Text" xml:space="preserve">
+    <value>חשבונות לגבייה</value>
+  </data>
   <data name="NavMenu_Financial_FinancialAccount_Text" xml:space="preserve">
     <value>חשבונות פיננסיים</value>
   </data>
@@ -366,6 +372,216 @@
   </data>
   <data name="Financial_FinancialCategoryFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
     <value>אורך מרבי: 100</value>
+  </data>
+
+  <!--Frontend Financial/AccountPayableSummaryPage-->
+  <data name="Financial_AccountPayableSummaryPage_Title" xml:space="preserve">
+    <value>חשבונות לתשלום</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_DueDateFromField_Label" xml:space="preserve">
+    <value>תאריך פירעון התחלתי</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_DueDateToField_Label" xml:space="preserve">
+    <value>תאריך פירעון סופי</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_DueDateRange_Invalid" xml:space="preserve">
+    <value>תאריך הפירעון ההתחלתי חייב להיות מוקדם או שווה לתאריך הפירעון הסופי.</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_IsPaidField_Label" xml:space="preserve">
+    <value>שולם</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_IsPaidField_Hint" xml:space="preserve">
+    <value>מסומן: שולמו; לא מסומן: ממתינים; לא מוגדר: הכול.</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_FinancialAccountField_Label" xml:space="preserve">
+    <value>חשבון פיננסי</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FinancialCategoryNameColumn_Title" xml:space="preserve">
+    <value>קטגוריה פיננסית</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_DescriptionColumn_Title" xml:space="preserve">
+    <value>תיאור</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_AmountColumn_Title" xml:space="preserve">
+    <value>סכום</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_DueDateColumn_Title" xml:space="preserve">
+    <value>תאריך פירעון</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_IsPaidColumn_Title" xml:space="preserve">
+    <value>שולם</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_PaymentDateColumn_Title" xml:space="preserve">
+    <value>תאריך תשלום</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FinancialAccountNameColumn_Title" xml:space="preserve">
+    <value>חשבון פיננסי</value>
+  </data>
+
+  <!--Frontend Financial/AccountPayableFormPage-->
+  <data name="Financial_AccountPayableFormPage_Title" xml:space="preserve">
+    <value>חשבון לתשלום</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_SettlementHint" xml:space="preserve">
+    <value>כדי לרשום תשלום, סמן את הרשומה כשולמה והזן את תאריך התשלום ואת החשבון הפיננסי.</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_Title" xml:space="preserve">
+    <value>כללי</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
+    <value>מזהה: {0}</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_FinancialCategoryField_Label" xml:space="preserve">
+    <value>קטגוריה פיננסית</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_FinancialCategoryField_Required" xml:space="preserve">
+    <value>קטגוריה פיננסית היא שדה חובה.</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DescriptionField_Label" xml:space="preserve">
+    <value>תיאור</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DescriptionField_Required" xml:space="preserve">
+    <value>התיאור הוא שדה חובה.</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DescriptionField_InvalidLength" xml:space="preserve">
+    <value>אורך מקסימלי: 200</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_AmountField_Label" xml:space="preserve">
+    <value>סכום</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_AmountField_Invalid" xml:space="preserve">
+    <value>הסכום חייב להיות גדול מאפס.</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DueDateField_Label" xml:space="preserve">
+    <value>תאריך פירעון</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DueDateField_Required" xml:space="preserve">
+    <value>תאריך הפירעון הוא שדה חובה.</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_IsPaidField_Label" xml:space="preserve">
+    <value>שולם</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_PaymentDateField_Label" xml:space="preserve">
+    <value>תאריך תשלום</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_PaymentDateField_Required" xml:space="preserve">
+    <value>תאריך תשלום הוא חובה עבור רשומות ששולמו.</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_FinancialAccountField_Label" xml:space="preserve">
+    <value>חשבון פיננסי</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_FinancialAccountField_Required" xml:space="preserve">
+    <value>חשבון פיננסי הוא חובה עבור רשומות ששולמו.</value>
+  </data>
+
+  <!--Frontend Financial/AccountReceivableSummaryPage-->
+  <data name="Financial_AccountReceivableSummaryPage_Title" xml:space="preserve">
+    <value>חשבונות לגבייה</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_DueDateFromField_Label" xml:space="preserve">
+    <value>תאריך פירעון התחלתי</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_DueDateToField_Label" xml:space="preserve">
+    <value>תאריך פירעון סופי</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_DueDateRange_Invalid" xml:space="preserve">
+    <value>תאריך הפירעון ההתחלתי חייב להיות מוקדם או שווה לתאריך הפירעון הסופי.</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_IsReceivedField_Label" xml:space="preserve">
+    <value>התקבל</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_IsReceivedField_Hint" xml:space="preserve">
+    <value>מסומן: התקבלו; לא מסומן: ממתינים; לא מוגדר: הכול.</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_FinancialAccountField_Label" xml:space="preserve">
+    <value>חשבון פיננסי</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FinancialCategoryNameColumn_Title" xml:space="preserve">
+    <value>קטגוריה פיננסית</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_DescriptionColumn_Title" xml:space="preserve">
+    <value>תיאור</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_AmountColumn_Title" xml:space="preserve">
+    <value>סכום</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_DueDateColumn_Title" xml:space="preserve">
+    <value>תאריך פירעון</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_IsReceivedColumn_Title" xml:space="preserve">
+    <value>התקבל</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_ReceiptDateColumn_Title" xml:space="preserve">
+    <value>תאריך קבלה</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FinancialAccountNameColumn_Title" xml:space="preserve">
+    <value>חשבון פיננסי</value>
+  </data>
+
+  <!--Frontend Financial/AccountReceivableFormPage-->
+  <data name="Financial_AccountReceivableFormPage_Title" xml:space="preserve">
+    <value>חשבון לגבייה</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_SettlementHint" xml:space="preserve">
+    <value>כדי לרשום קבלה, סמן את הרשומה כהתקבלה והזן את תאריך הקבלה ואת החשבון הפיננסי.</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_Title" xml:space="preserve">
+    <value>כללי</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
+    <value>מזהה: {0}</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_FinancialCategoryField_Label" xml:space="preserve">
+    <value>קטגוריה פיננסית</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_FinancialCategoryField_Required" xml:space="preserve">
+    <value>קטגוריה פיננסית היא שדה חובה.</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DescriptionField_Label" xml:space="preserve">
+    <value>תיאור</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DescriptionField_Required" xml:space="preserve">
+    <value>התיאור הוא שדה חובה.</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DescriptionField_InvalidLength" xml:space="preserve">
+    <value>אורך מקסימלי: 200</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_AmountField_Label" xml:space="preserve">
+    <value>סכום</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_AmountField_Invalid" xml:space="preserve">
+    <value>הסכום חייב להיות גדול מאפס.</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DueDateField_Label" xml:space="preserve">
+    <value>תאריך פירעון</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DueDateField_Required" xml:space="preserve">
+    <value>תאריך הפירעון הוא שדה חובה.</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_IsReceivedField_Label" xml:space="preserve">
+    <value>התקבל</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_ReceiptDateField_Label" xml:space="preserve">
+    <value>תאריך קבלה</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_ReceiptDateField_Required" xml:space="preserve">
+    <value>תאריך קבלה הוא חובה עבור רשומות שהתקבלו.</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_FinancialAccountField_Label" xml:space="preserve">
+    <value>חשבון פיננסי</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_FinancialAccountField_Required" xml:space="preserve">
+    <value>חשבון פיננסי הוא חובה עבור רשומות שהתקבלו.</value>
+  </data>
+
+  <!--Frontend Financial/FinancialAccountSummaryDropDownDataGridControl-->
+  <data name="Financial_FinancialAccountSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
+    <value>שם</value>
+  </data>
+
+  <!--Frontend Financial/FinancialCategorySummaryDropDownDataGridControl-->
+  <data name="Financial_FinancialCategorySummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
+    <value>שם</value>
   </data>
 
   <!--Frontend General/CountrySummaryPage-->

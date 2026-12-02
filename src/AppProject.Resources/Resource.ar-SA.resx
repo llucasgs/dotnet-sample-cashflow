@@ -291,6 +291,12 @@
     <value>المدن</value>
   </data>
 
+  <data name="NavMenu_Financial_AccountPayable_Text" xml:space="preserve">
+    <value>الحسابات الدائنة</value>
+  </data>
+  <data name="NavMenu_Financial_AccountReceivable_Text" xml:space="preserve">
+    <value>الحسابات المدينة</value>
+  </data>
   <data name="NavMenu_Financial_FinancialAccount_Text" xml:space="preserve">
     <value>الحسابات المالية</value>
   </data>
@@ -355,6 +361,216 @@
   </data>
   <data name="Financial_FinancialCategoryFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
     <value>الحد الأقصى للطول: 100</value>
+  </data>
+
+  <!--Frontend Financial/AccountPayableSummaryPage-->
+  <data name="Financial_AccountPayableSummaryPage_Title" xml:space="preserve">
+    <value>الحسابات الدائنة</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_DueDateFromField_Label" xml:space="preserve">
+    <value>تاريخ الاستحقاق الأولي</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_DueDateToField_Label" xml:space="preserve">
+    <value>تاريخ الاستحقاق النهائي</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_DueDateRange_Invalid" xml:space="preserve">
+    <value>يجب أن يكون تاريخ الاستحقاق الأولي قبل تاريخ الاستحقاق النهائي أو مساويًا له.</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_IsPaidField_Label" xml:space="preserve">
+    <value>مدفوع</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_IsPaidField_Hint" xml:space="preserve">
+    <value>محدد: مدفوعة؛ غير محدد: معلقة؛ غير محسوم: الكل.</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_FinancialAccountField_Label" xml:space="preserve">
+    <value>الحساب المالي</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FinancialCategoryNameColumn_Title" xml:space="preserve">
+    <value>الفئة المالية</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_DescriptionColumn_Title" xml:space="preserve">
+    <value>الوصف</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_AmountColumn_Title" xml:space="preserve">
+    <value>المبلغ</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_DueDateColumn_Title" xml:space="preserve">
+    <value>تاريخ الاستحقاق</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_IsPaidColumn_Title" xml:space="preserve">
+    <value>مدفوع</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_PaymentDateColumn_Title" xml:space="preserve">
+    <value>تاريخ الدفع</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FinancialAccountNameColumn_Title" xml:space="preserve">
+    <value>الحساب المالي</value>
+  </data>
+
+  <!--Frontend Financial/AccountPayableFormPage-->
+  <data name="Financial_AccountPayableFormPage_Title" xml:space="preserve">
+    <value>حساب دائن</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_SettlementHint" xml:space="preserve">
+    <value>لتسجيل دفعة، ضع علامة على القيد كمدفوع وأدخل تاريخ الدفع والحساب المالي.</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_Title" xml:space="preserve">
+    <value>عام</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
+    <value>المعرف: {0}</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_FinancialCategoryField_Label" xml:space="preserve">
+    <value>الفئة المالية</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_FinancialCategoryField_Required" xml:space="preserve">
+    <value>الفئة المالية مطلوبة.</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DescriptionField_Label" xml:space="preserve">
+    <value>الوصف</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DescriptionField_Required" xml:space="preserve">
+    <value>الوصف مطلوب.</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DescriptionField_InvalidLength" xml:space="preserve">
+    <value>أقصى طول: 200</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_AmountField_Label" xml:space="preserve">
+    <value>المبلغ</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_AmountField_Invalid" xml:space="preserve">
+    <value>يجب أن يكون المبلغ أكبر من صفر.</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DueDateField_Label" xml:space="preserve">
+    <value>تاريخ الاستحقاق</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DueDateField_Required" xml:space="preserve">
+    <value>تاريخ الاستحقاق مطلوب.</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_IsPaidField_Label" xml:space="preserve">
+    <value>مدفوع</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_PaymentDateField_Label" xml:space="preserve">
+    <value>تاريخ الدفع</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_PaymentDateField_Required" xml:space="preserve">
+    <value>تاريخ الدفع مطلوب للقيود المدفوعة.</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_FinancialAccountField_Label" xml:space="preserve">
+    <value>الحساب المالي</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_FinancialAccountField_Required" xml:space="preserve">
+    <value>الحساب المالي مطلوب للقيود المدفوعة.</value>
+  </data>
+
+  <!--Frontend Financial/AccountReceivableSummaryPage-->
+  <data name="Financial_AccountReceivableSummaryPage_Title" xml:space="preserve">
+    <value>الحسابات المدينة</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_DueDateFromField_Label" xml:space="preserve">
+    <value>تاريخ الاستحقاق الأولي</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_DueDateToField_Label" xml:space="preserve">
+    <value>تاريخ الاستحقاق النهائي</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_DueDateRange_Invalid" xml:space="preserve">
+    <value>يجب أن يكون تاريخ الاستحقاق الأولي قبل تاريخ الاستحقاق النهائي أو مساويًا له.</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_IsReceivedField_Label" xml:space="preserve">
+    <value>مستلم</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_IsReceivedField_Hint" xml:space="preserve">
+    <value>محدد: مستلمة؛ غير محدد: معلقة؛ غير محسوم: الكل.</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_FinancialAccountField_Label" xml:space="preserve">
+    <value>الحساب المالي</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FinancialCategoryNameColumn_Title" xml:space="preserve">
+    <value>الفئة المالية</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_DescriptionColumn_Title" xml:space="preserve">
+    <value>الوصف</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_AmountColumn_Title" xml:space="preserve">
+    <value>المبلغ</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_DueDateColumn_Title" xml:space="preserve">
+    <value>تاريخ الاستحقاق</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_IsReceivedColumn_Title" xml:space="preserve">
+    <value>مستلم</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_ReceiptDateColumn_Title" xml:space="preserve">
+    <value>تاريخ الاستلام</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FinancialAccountNameColumn_Title" xml:space="preserve">
+    <value>الحساب المالي</value>
+  </data>
+
+  <!--Frontend Financial/AccountReceivableFormPage-->
+  <data name="Financial_AccountReceivableFormPage_Title" xml:space="preserve">
+    <value>حساب مدين</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_SettlementHint" xml:space="preserve">
+    <value>لتسجيل مقبوضات، ضع علامة على القيد كمستلم وأدخل تاريخ الاستلام والحساب المالي.</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_Title" xml:space="preserve">
+    <value>عام</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
+    <value>المعرف: {0}</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_FinancialCategoryField_Label" xml:space="preserve">
+    <value>الفئة المالية</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_FinancialCategoryField_Required" xml:space="preserve">
+    <value>الفئة المالية مطلوبة.</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DescriptionField_Label" xml:space="preserve">
+    <value>الوصف</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DescriptionField_Required" xml:space="preserve">
+    <value>الوصف مطلوب.</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DescriptionField_InvalidLength" xml:space="preserve">
+    <value>أقصى طول: 200</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_AmountField_Label" xml:space="preserve">
+    <value>المبلغ</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_AmountField_Invalid" xml:space="preserve">
+    <value>يجب أن يكون المبلغ أكبر من صفر.</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DueDateField_Label" xml:space="preserve">
+    <value>تاريخ الاستحقاق</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DueDateField_Required" xml:space="preserve">
+    <value>تاريخ الاستحقاق مطلوب.</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_IsReceivedField_Label" xml:space="preserve">
+    <value>مستلم</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_ReceiptDateField_Label" xml:space="preserve">
+    <value>تاريخ الاستلام</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_ReceiptDateField_Required" xml:space="preserve">
+    <value>تاريخ الاستلام مطلوب للقيود المستلمة.</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_FinancialAccountField_Label" xml:space="preserve">
+    <value>الحساب المالي</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_FinancialAccountField_Required" xml:space="preserve">
+    <value>الحساب المالي مطلوب للقيود المستلمة.</value>
+  </data>
+
+  <!--Frontend Financial/FinancialAccountSummaryDropDownDataGridControl-->
+  <data name="Financial_FinancialAccountSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
+    <value>الاسم</value>
+  </data>
+
+  <!--Frontend Financial/FinancialCategorySummaryDropDownDataGridControl-->
+  <data name="Financial_FinancialCategorySummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
+    <value>الاسم</value>
   </data>
 
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">

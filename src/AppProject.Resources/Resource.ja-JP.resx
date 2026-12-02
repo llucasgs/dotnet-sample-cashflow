@@ -291,6 +291,12 @@
     <value>市町村</value>
   </data>
 
+  <data name="NavMenu_Financial_AccountPayable_Text" xml:space="preserve">
+    <value>買掛金</value>
+  </data>
+  <data name="NavMenu_Financial_AccountReceivable_Text" xml:space="preserve">
+    <value>売掛金</value>
+  </data>
   <data name="NavMenu_Financial_FinancialAccount_Text" xml:space="preserve">
     <value>財務口座</value>
   </data>
@@ -355,6 +361,216 @@
   </data>
   <data name="Financial_FinancialCategoryFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
     <value>最大長: 100</value>
+  </data>
+
+  <!--Frontend Financial/AccountPayableSummaryPage-->
+  <data name="Financial_AccountPayableSummaryPage_Title" xml:space="preserve">
+    <value>買掛金</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_DueDateFromField_Label" xml:space="preserve">
+    <value>期日（開始）</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_DueDateToField_Label" xml:space="preserve">
+    <value>期日（終了）</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_DueDateRange_Invalid" xml:space="preserve">
+    <value>開始期日は終了期日以前でなければなりません。</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_IsPaidField_Label" xml:space="preserve">
+    <value>支払済み</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_IsPaidField_Hint" xml:space="preserve">
+    <value>チェックあり: 支払済み、チェックなし: 未払い、未確定: すべて。</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_FinancialAccountField_Label" xml:space="preserve">
+    <value>財務口座</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FinancialCategoryNameColumn_Title" xml:space="preserve">
+    <value>財務カテゴリ</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_DescriptionColumn_Title" xml:space="preserve">
+    <value>説明</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_AmountColumn_Title" xml:space="preserve">
+    <value>金額</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_DueDateColumn_Title" xml:space="preserve">
+    <value>期日</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_IsPaidColumn_Title" xml:space="preserve">
+    <value>支払済み</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_PaymentDateColumn_Title" xml:space="preserve">
+    <value>支払日</value>
+  </data>
+  <data name="Financial_AccountPayableSummaryPage_FinancialAccountNameColumn_Title" xml:space="preserve">
+    <value>財務口座</value>
+  </data>
+
+  <!--Frontend Financial/AccountPayableFormPage-->
+  <data name="Financial_AccountPayableFormPage_Title" xml:space="preserve">
+    <value>買掛金</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_SettlementHint" xml:space="preserve">
+    <value>支払を記録するには、項目を支払済みにして、支払日と財務口座を入力してください。</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_Title" xml:space="preserve">
+    <value>一般</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
+    <value>ID: {0}</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_FinancialCategoryField_Label" xml:space="preserve">
+    <value>財務カテゴリ</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_FinancialCategoryField_Required" xml:space="preserve">
+    <value>財務カテゴリは必須です。</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DescriptionField_Label" xml:space="preserve">
+    <value>説明</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DescriptionField_Required" xml:space="preserve">
+    <value>説明は必須です。</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DescriptionField_InvalidLength" xml:space="preserve">
+    <value>最大長: 200</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_AmountField_Label" xml:space="preserve">
+    <value>金額</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_AmountField_Invalid" xml:space="preserve">
+    <value>金額は0より大きくなければなりません。</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DueDateField_Label" xml:space="preserve">
+    <value>期日</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_DueDateField_Required" xml:space="preserve">
+    <value>期日は必須です。</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_IsPaidField_Label" xml:space="preserve">
+    <value>支払済み</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_PaymentDateField_Label" xml:space="preserve">
+    <value>支払日</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_PaymentDateField_Required" xml:space="preserve">
+    <value>支払済みの項目には支払日が必須です。</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_FinancialAccountField_Label" xml:space="preserve">
+    <value>財務口座</value>
+  </data>
+  <data name="Financial_AccountPayableFormPage_GeneralFieldset_FinancialAccountField_Required" xml:space="preserve">
+    <value>支払済みの項目には財務口座が必須です。</value>
+  </data>
+
+  <!--Frontend Financial/AccountReceivableSummaryPage-->
+  <data name="Financial_AccountReceivableSummaryPage_Title" xml:space="preserve">
+    <value>売掛金</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_DueDateFromField_Label" xml:space="preserve">
+    <value>期日（開始）</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_DueDateToField_Label" xml:space="preserve">
+    <value>期日（終了）</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_DueDateRange_Invalid" xml:space="preserve">
+    <value>開始期日は終了期日以前でなければなりません。</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_IsReceivedField_Label" xml:space="preserve">
+    <value>受領済み</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_IsReceivedField_Hint" xml:space="preserve">
+    <value>チェックあり: 受領済み、チェックなし: 未受領、未確定: すべて。</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_FinancialAccountField_Label" xml:space="preserve">
+    <value>財務口座</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FinancialCategoryNameColumn_Title" xml:space="preserve">
+    <value>財務カテゴリ</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_DescriptionColumn_Title" xml:space="preserve">
+    <value>説明</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_AmountColumn_Title" xml:space="preserve">
+    <value>金額</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_DueDateColumn_Title" xml:space="preserve">
+    <value>期日</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_IsReceivedColumn_Title" xml:space="preserve">
+    <value>受領済み</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_ReceiptDateColumn_Title" xml:space="preserve">
+    <value>受領日</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FinancialAccountNameColumn_Title" xml:space="preserve">
+    <value>財務口座</value>
+  </data>
+
+  <!--Frontend Financial/AccountReceivableFormPage-->
+  <data name="Financial_AccountReceivableFormPage_Title" xml:space="preserve">
+    <value>売掛金</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_SettlementHint" xml:space="preserve">
+    <value>受領を記録するには、項目を受領済みにして、受領日と財務口座を入力してください。</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_Title" xml:space="preserve">
+    <value>一般</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
+    <value>ID: {0}</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_FinancialCategoryField_Label" xml:space="preserve">
+    <value>財務カテゴリ</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_FinancialCategoryField_Required" xml:space="preserve">
+    <value>財務カテゴリは必須です。</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DescriptionField_Label" xml:space="preserve">
+    <value>説明</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DescriptionField_Required" xml:space="preserve">
+    <value>説明は必須です。</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DescriptionField_InvalidLength" xml:space="preserve">
+    <value>最大長: 200</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_AmountField_Label" xml:space="preserve">
+    <value>金額</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_AmountField_Invalid" xml:space="preserve">
+    <value>金額は0より大きくなければなりません。</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DueDateField_Label" xml:space="preserve">
+    <value>期日</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_DueDateField_Required" xml:space="preserve">
+    <value>期日は必須です。</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_IsReceivedField_Label" xml:space="preserve">
+    <value>受領済み</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_ReceiptDateField_Label" xml:space="preserve">
+    <value>受領日</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_ReceiptDateField_Required" xml:space="preserve">
+    <value>受領済みの項目には受領日が必須です。</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_FinancialAccountField_Label" xml:space="preserve">
+    <value>財務口座</value>
+  </data>
+  <data name="Financial_AccountReceivableFormPage_GeneralFieldset_FinancialAccountField_Required" xml:space="preserve">
+    <value>受領済みの項目には財務口座が必須です。</value>
+  </data>
+
+  <!--Frontend Financial/FinancialAccountSummaryDropDownDataGridControl-->
+  <data name="Financial_FinancialAccountSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
+    <value>名前</value>
+  </data>
+
+  <!--Frontend Financial/FinancialCategorySummaryDropDownDataGridControl-->
+  <data name="Financial_FinancialCategorySummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
+    <value>名前</value>
   </data>
 
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">
