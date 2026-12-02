@@ -27,12 +27,6 @@
   <data name="General_State_DuplicateName" xml:space="preserve"><value>একই দেশের জন্য এই রাজ্য/প্রদেশের নামটি ইতিমধ্যে বিদ্যমান।</value></data>
   <data name="General_City_DuplicateName" xml:space="preserve"><value>একই রাজ্য/প্রদেশের জন্য এই শহরের নামটি ইতিমধ্যে বিদ্যমান।</value></data>
   <data name="General_City_Neighborhood_DuplicateName" xml:space="preserve"><value>একই শহরের জন্য এই এলাকার নামটি ইতিমধ্যে বিদ্যমান।</value></data>
-  <data name="Inventory_Product_DuplicateName" xml:space="preserve"><value>একই নামের একটি পণ্য ইতিমধ্যে বিদ্যমান।</value></data>
-  <data name="Inventory_Product_DuplicateCode" xml:space="preserve"><value>একই কোডের একটি পণ্য ইতিমধ্যে বিদ্যমান।</value></data>
-  <data name="Inventory_Product_ContainsStockMovements" xml:space="preserve"><value>পণ্যটির মজুত লেনদেন রয়েছে, তাই এটি মুছে ফেলা যাবে না।</value></data>
-  <data name="Inventory_StockMovement_InvalidQuantity" xml:space="preserve"><value>পরিমাণ শূন্যের চেয়ে বেশি হতে হবে।</value></data>
-  <data name="Inventory_StockMovement_ProductNotFound" xml:space="preserve"><value>পণ্যটি পাওয়া যায়নি।</value></data>
-  <data name="Inventory_StockMovement_InsufficientStock" xml:space="preserve"><value>এই লেনদেনের জন্য পর্যাপ্ত মজুত নেই।</value></data>
 
   <!--Frontend-->
   <data name="Footer_Text" xml:space="preserve"><value>কপিরাইট © আপনার প্রতিষ্ঠানের নাম। সর্বস্বত্ব সংরক্ষিত।</value></data>
@@ -116,8 +110,6 @@
   <data name="Menu_Countries_Item_Text" xml:space="preserve"><value>দেশসমূহ</value></data>
   <data name="Menu_States_Item_Text" xml:space="preserve"><value>রাজ্য/প্রদেশসমূহ</value></data>
   <data name="Menu_Cities_Item_Text" xml:space="preserve"><value>শহরসমূহ</value></data>
-  <data name="Menu_Products_Item_Text" xml:space="preserve"><value>পণ্যসমূহ</value></data>
-  <data name="Menu_StockMovements_Item_Text" xml:space="preserve"><value>মজুত লেনদেন</value></data>
 
   <!--Frontend General/CountrySummaryPage-->
   <data name="General_CountrySummaryPage_Title" xml:space="preserve"><value>দেশসমূহ</value></data>
@@ -188,54 +180,4 @@
   <data name="General_NeighborhoodFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve"><value>সর্বোচ্চ দৈর্ঘ্য: 200</value></data>
   <data name="General_NeighborhoodFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve"><value>কোড</value></data>
   <data name="General_NeighborhoodFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve"><value>সর্বোচ্চ দৈর্ঘ্য: 200</value></data>
-
-  <!--Frontend Inventory/ProductSummaryPage-->
-  <data name="Inventory_ProductSummaryPage_Title" xml:space="preserve"><value>পণ্যসমূহ</value></data>
-  <data name="Inventory_ProductSummaryPage_NameColumn_Title" xml:space="preserve"><value>নাম</value></data>
-  <data name="Inventory_ProductSummaryPage_CodeColumn_Title" xml:space="preserve"><value>কোড</value></data>
-  <data name="Inventory_ProductSummaryPage_MinimumQuantityColumn_Title" xml:space="preserve"><value>সর্বনিম্ন মজুত</value></data>
-
-  <!--Frontend Inventory/ProductFormPage-->
-  <data name="Inventory_ProductFormPage_Title" xml:space="preserve"><value>পণ্য</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_Title" xml:space="preserve"><value>সাধারণ তথ্য</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_IdField_Text" xml:space="preserve"><value>আইডি: {0}</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Label" xml:space="preserve"><value>নাম</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Required" xml:space="preserve"><value>নাম লিখুন।</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve"><value>নাম সর্বোচ্চ 200 অক্ষরের হতে পারে।</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve"><value>কোড</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve"><value>কোড সর্বোচ্চ 200 অক্ষরের হতে পারে।</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_Label" xml:space="preserve"><value>সর্বনিম্ন মজুত</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_InvalidValue" xml:space="preserve"><value>সর্বনিম্ন মজুত শূন্য বা তার বেশি হতে হবে।</value></data>
-
-  <!--Frontend Inventory/ProductSummaryDropDownDataGridControl-->
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve"><value>নাম</value></data>
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_CodeColumn_Title" xml:space="preserve"><value>কোড</value></data>
-
-  <!--Frontend Inventory/StockMovementSummaryPage-->
-  <data name="Inventory_StockMovementSummaryPage_Title" xml:space="preserve"><value>মজুত লেনদেন</value></data>
-  <data name="Inventory_StockMovementSummaryPage_FilterContent_ProductField_Label" xml:space="preserve"><value>পণ্য</value></data>
-  <data name="Inventory_StockMovementSummaryPage_ProductColumn_Title" xml:space="preserve"><value>পণ্য</value></data>
-  <data name="Inventory_StockMovementSummaryPage_QuantityColumn_Title" xml:space="preserve"><value>পরিমাণ</value></data>
-  <data name="Inventory_StockMovementSummaryPage_MovementDateColumn_Title" xml:space="preserve"><value>লেনদেনের তারিখ</value></data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Title" xml:space="preserve"><value>দিক</value></data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Outbound_Text" xml:space="preserve"><value>বহির্গমন</value></data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Inbound_Text" xml:space="preserve"><value>আগমন</value></data>
-
-  <!--Frontend Inventory/StockMovementFormPage-->
-  <data name="Inventory_StockMovementFormPage_Title" xml:space="preserve"><value>মজুত লেনদেন</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_Title" xml:space="preserve"><value>সাধারণ তথ্য</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IdField_Text" xml:space="preserve"><value>আইডি: {0}</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Label" xml:space="preserve"><value>পণ্য</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Required" xml:space="preserve"><value>একটি পণ্য নির্বাচন করুন।</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_Label" xml:space="preserve"><value>পরিমাণ</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_InvalidValue" xml:space="preserve"><value>পরিমাণ শূন্যের চেয়ে বেশি হতে হবে।</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Label" xml:space="preserve"><value>লেনদেনের তারিখ</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Required" xml:space="preserve"><value>লেনদেনের তারিখ নির্বাচন করুন।</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label" xml:space="preserve"><value>বহির্মুখী লেনদেন</value></data>
-
-  <!--Frontend Inventory/LowStockEmail-->
-  <data name="Inventory_LowStockEmail_Subject" xml:space="preserve"><value>কম মজুতের সতর্কতা</value></data>
-  <data name="Inventory_LowStockEmail_Intro" xml:space="preserve"><value>নিচের পণ্যগুলোর মজুত সর্বনিম্ন মাত্রার নিচে রয়েছে:</value></data>
-  <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve"><value>{0}: মজুত {1}, সর্বনিম্ন {2}</value></data>
-  <data name="Inventory_LowStockEmail_Closing" xml:space="preserve"><value>যত দ্রুত সম্ভব মজুত পুনরায় পূরণ করুন।</value></data>
 </root>

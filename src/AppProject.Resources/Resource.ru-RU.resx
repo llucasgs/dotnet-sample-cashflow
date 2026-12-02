@@ -41,24 +41,6 @@
   <data name="General_City_Neighborhood_DuplicateName" xml:space="preserve">
     <value>Название этого района уже существует для того же города.</value>
   </data>
-  <data name="Inventory_Product_DuplicateName" xml:space="preserve">
-    <value>Продукт с таким же названием уже существует.</value>
-  </data>
-  <data name="Inventory_Product_DuplicateCode" xml:space="preserve">
-    <value>Продукт с таким же кодом уже существует.</value>
-  </data>
-  <data name="Inventory_Product_ContainsStockMovements" xml:space="preserve">
-    <value>У этого продукта есть движения запасов, и его нельзя удалить.</value>
-  </data>
-  <data name="Inventory_StockMovement_InvalidQuantity" xml:space="preserve">
-    <value>Количество должно быть больше нуля.</value>
-  </data>
-  <data name="Inventory_StockMovement_ProductNotFound" xml:space="preserve">
-    <value>Продукт не найден.</value>
-  </data>
-  <data name="Inventory_StockMovement_InsufficientStock" xml:space="preserve">
-    <value>Недостаточно запасов для этого движения.</value>
-  </data>
 
   <data name="Footer_Text" xml:space="preserve">
     <value>Copyright © Название вашей компании. Все права защищены.</value>
@@ -263,12 +245,6 @@
   <data name="Menu_Cities_Item_Text" xml:space="preserve">
     <value>Города</value>
   </data>
-  <data name="Menu_Products_Item_Text" xml:space="preserve">
-    <value>Продукты</value>
-  </data>
-  <data name="Menu_StockMovements_Item_Text" xml:space="preserve">
-    <value>Движения запасов</value>
-  </data>
 
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">
     <value>Страны</value>
@@ -435,123 +411,9 @@
     <value>Макс. длина: 200</value>
   </data>
 
-  <data name="Inventory_ProductSummaryPage_Title" xml:space="preserve">
-    <value>Продукты</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_NameColumn_Title" xml:space="preserve">
-    <value>Название</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_CodeColumn_Title" xml:space="preserve">
-    <value>Код</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_MinimumQuantityColumn_Title" xml:space="preserve">
-    <value>Мин. запас</value>
-  </data>
 
-  <data name="Inventory_ProductFormPage_Title" xml:space="preserve">
-    <value>Продукт</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>Общие</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
-    <value>Id: {0}</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
-    <value>Название</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
-    <value>Введите название.</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
-    <value>Название должно содержать не более 200 символов.</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve">
-    <value>Код</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve">
-    <value>Код должен содержать не более 200 символов.</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_Label" xml:space="preserve">
-    <value>Мин. запас</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_InvalidValue" xml:space="preserve">
-    <value>Минимальный запас должен быть больше или равен нулю.</value>
-  </data>
 
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
-    <value>Название</value>
-  </data>
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_CodeColumn_Title" xml:space="preserve">
-    <value>Код</value>
-  </data>
 
-  <data name="Inventory_StockMovementSummaryPage_Title" xml:space="preserve">
-    <value>Движения запасов</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_FilterContent_ProductField_Label" xml:space="preserve">
-    <value>Продукт</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_ProductColumn_Title" xml:space="preserve">
-    <value>Продукт</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_QuantityColumn_Title" xml:space="preserve">
-    <value>Количество</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_MovementDateColumn_Title" xml:space="preserve">
-    <value>Дата движения</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Title" xml:space="preserve">
-    <value>Направление</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Outbound_Text" xml:space="preserve">
-    <value>Расход</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Inbound_Text" xml:space="preserve">
-    <value>Приход</value>
-  </data>
 
-  <data name="Inventory_StockMovementFormPage_Title" xml:space="preserve">
-    <value>Движение запасов</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>Общие</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
-    <value>Id: {0}</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Label" xml:space="preserve">
-    <value>Продукт</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Required" xml:space="preserve">
-    <value>Выберите продукт.</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_Label" xml:space="preserve">
-    <value>Количество</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_InvalidValue" xml:space="preserve">
-    <value>Количество должно быть больше нуля.</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Label" xml:space="preserve">
-    <value>Дата движения</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Required" xml:space="preserve">
-    <value>Выберите дату движения.</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label" xml:space="preserve">
-    <value>Является расходом</value>
-  </data>
 
-  <data name="Inventory_LowStockEmail_Subject" xml:space="preserve">
-    <value>Оповещение о низком запасе</value>
-  </data>
-  <data name="Inventory_LowStockEmail_Intro" xml:space="preserve">
-    <value>Следующие продукты находятся ниже минимального запаса:</value>
-  </data>
-  <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve">
-    <value>{0}: остаток {1}, минимум {2}</value>
-  </data>
-  <data name="Inventory_LowStockEmail_Closing" xml:space="preserve">
-    <value>Пожалуйста, пополните их как можно скорее.</value>
-  </data>
 </root>

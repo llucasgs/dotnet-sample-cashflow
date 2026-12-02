@@ -43,24 +43,6 @@
   <data name="General_City_Neighborhood_DuplicateName" xml:space="preserve">
     <value>इस शहर के लिए यह मोहल्ले का नाम पहले से मौजूद है।</value>
   </data>
-  <data name="Inventory_Product_DuplicateName" xml:space="preserve">
-    <value>इसी नाम का एक उत्पाद पहले से मौजूद है।</value>
-  </data>
-  <data name="Inventory_Product_DuplicateCode" xml:space="preserve">
-    <value>इसी कोड का एक उत्पाद पहले से मौजूद है।</value>
-  </data>
-  <data name="Inventory_Product_ContainsStockMovements" xml:space="preserve">
-    <value>उत्पाद में स्टॉक मूवमेंट हैं और इसे हटाया नहीं जा सकता।</value>
-  </data>
-  <data name="Inventory_StockMovement_InvalidQuantity" xml:space="preserve">
-    <value>मात्रा शून्य से अधिक होनी चाहिए।</value>
-  </data>
-  <data name="Inventory_StockMovement_ProductNotFound" xml:space="preserve">
-    <value>उत्पाद नहीं मिला।</value>
-  </data>
-  <data name="Inventory_StockMovement_InsufficientStock" xml:space="preserve">
-    <value>इस मूवमेंट के लिए पर्याप्त स्टॉक नहीं है।</value>
-  </data>
 
   <!--Frontend-->
   <data name="Footer_Text" xml:space="preserve">
@@ -274,12 +256,6 @@
   <data name="Menu_Cities_Item_Text" xml:space="preserve">
     <value>शहर</value>
   </data>
-  <data name="Menu_Products_Item_Text" xml:space="preserve">
-    <value>उत्पाद</value>
-  </data>
-  <data name="Menu_StockMovements_Item_Text" xml:space="preserve">
-    <value>स्टॉक मूवमेंट</value>
-  </data>
 
   <!--Frontend General/CountrySummaryPage-->
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">
@@ -453,131 +429,5 @@
   </data>
   <data name="General_NeighborhoodFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve">
     <value>अधिकतम लंबाई: 200</value>
-  </data>
-
-  <!--Frontend Inventory/ProductSummaryPage-->
-  <data name="Inventory_ProductSummaryPage_Title" xml:space="preserve">
-    <value>उत्पाद</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_NameColumn_Title" xml:space="preserve">
-    <value>नाम</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_CodeColumn_Title" xml:space="preserve">
-    <value>कोड</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_MinimumQuantityColumn_Title" xml:space="preserve">
-    <value>न्यूनतम स्टॉक</value>
-  </data>
-
-  <!--Frontend Inventory/ProductFormPage-->
-  <data name="Inventory_ProductFormPage_Title" xml:space="preserve">
-    <value>उत्पाद</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>सामान्य</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
-    <value>आईडी: {0}</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
-    <value>नाम</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
-    <value>नाम आवश्यक है।</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
-    <value>नाम में अधिकतम 200 अक्षर हो सकते हैं।</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve">
-    <value>कोड</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve">
-    <value>कोड में अधिकतम 200 अक्षर हो सकते हैं।</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_Label" xml:space="preserve">
-    <value>न्यूनतम स्टॉक</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_InvalidValue" xml:space="preserve">
-    <value>न्यूनतम स्टॉक शून्य या उससे अधिक होना चाहिए।</value>
-  </data>
-
-  <!--Frontend Inventory/ProductSummaryDropDownDataGridControl-->
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
-    <value>नाम</value>
-  </data>
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_CodeColumn_Title" xml:space="preserve">
-    <value>कोड</value>
-  </data>
-
-  <!--Frontend Inventory/StockMovementSummaryPage-->
-  <data name="Inventory_StockMovementSummaryPage_Title" xml:space="preserve">
-    <value>स्टॉक मूवमेंट</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_FilterContent_ProductField_Label" xml:space="preserve">
-    <value>उत्पाद</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_ProductColumn_Title" xml:space="preserve">
-    <value>उत्पाद</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_QuantityColumn_Title" xml:space="preserve">
-    <value>मात्रा</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_MovementDateColumn_Title" xml:space="preserve">
-    <value>मूवमेंट की तारीख</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Title" xml:space="preserve">
-    <value>दिशा</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Outbound_Text" xml:space="preserve">
-    <value>निर्गम</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Inbound_Text" xml:space="preserve">
-    <value>आगम</value>
-  </data>
-
-  <!--Frontend Inventory/StockMovementFormPage-->
-  <data name="Inventory_StockMovementFormPage_Title" xml:space="preserve">
-    <value>स्टॉक मूवमेंट</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>सामान्य</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
-    <value>आईडी: {0}</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Label" xml:space="preserve">
-    <value>उत्पाद</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Required" xml:space="preserve">
-    <value>कोई उत्पाद चुनें।</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_Label" xml:space="preserve">
-    <value>मात्रा</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_InvalidValue" xml:space="preserve">
-    <value>मात्रा शून्य से अधिक होनी चाहिए।</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Label" xml:space="preserve">
-    <value>मूवमेंट की तारीख</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Required" xml:space="preserve">
-    <value>मूवमेंट की तारीख चुनें।</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label" xml:space="preserve">
-    <value>निर्गम मूवमेंट</value>
-  </data>
-
-  <!--Frontend Inventory/LowStockEmail-->
-  <data name="Inventory_LowStockEmail_Subject" xml:space="preserve">
-    <value>कम स्टॉक की चेतावनी</value>
-  </data>
-  <data name="Inventory_LowStockEmail_Intro" xml:space="preserve">
-    <value>निम्नलिखित उत्पाद न्यूनतम स्टॉक स्तर से नीचे हैं:</value>
-  </data>
-  <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve">
-    <value>{0}: शेष {1}, न्यूनतम {2}</value>
-  </data>
-  <data name="Inventory_LowStockEmail_Closing" xml:space="preserve">
-    <value>कृपया जल्द से जल्द स्टॉक फिर से भरें।</value>
   </data>
 </root>

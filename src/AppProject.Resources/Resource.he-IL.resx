@@ -43,24 +43,6 @@
   <data name="General_City_Neighborhood_DuplicateName" xml:space="preserve">
     <value>שם השכונה כבר קיים עבור אותה עיר.</value>
   </data>
-  <data name="Inventory_Product_DuplicateName" xml:space="preserve">
-    <value>מוצר עם אותו שם כבר קיים.</value>
-  </data>
-  <data name="Inventory_Product_DuplicateCode" xml:space="preserve">
-    <value>מוצר עם אותו קוד כבר קיים.</value>
-  </data>
-  <data name="Inventory_Product_ContainsStockMovements" xml:space="preserve">
-    <value>למוצר יש תנועות מלאי ולא ניתן למחוק אותו.</value>
-  </data>
-  <data name="Inventory_StockMovement_InvalidQuantity" xml:space="preserve">
-    <value>הכמות חייבת להיות גדולה מאפס.</value>
-  </data>
-  <data name="Inventory_StockMovement_ProductNotFound" xml:space="preserve">
-    <value>המוצר לא נמצא.</value>
-  </data>
-  <data name="Inventory_StockMovement_InsufficientStock" xml:space="preserve">
-    <value>מלאי לא מספיק עבור תנועה זו.</value>
-  </data>
 
   <!--Frontend-->
   <data name="Footer_Text" xml:space="preserve">
@@ -274,12 +256,6 @@
   <data name="Menu_Cities_Item_Text" xml:space="preserve">
     <value>ערים</value>
   </data>
-  <data name="Menu_Products_Item_Text" xml:space="preserve">
-    <value>מוצרים</value>
-  </data>
-  <data name="Menu_StockMovements_Item_Text" xml:space="preserve">
-    <value>תנועות מלאי</value>
-  </data>
 
   <!--Frontend General/CountrySummaryPage-->
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">
@@ -453,131 +429,5 @@
   </data>
   <data name="General_NeighborhoodFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve">
     <value>אורך מקסימלי: 200</value>
-  </data>
-
-  <!--Frontend Inventory/ProductSummaryPage-->
-  <data name="Inventory_ProductSummaryPage_Title" xml:space="preserve">
-    <value>מוצרים</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_NameColumn_Title" xml:space="preserve">
-    <value>שם</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_CodeColumn_Title" xml:space="preserve">
-    <value>קוד</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_MinimumQuantityColumn_Title" xml:space="preserve">
-    <value>מלאי מינימלי</value>
-  </data>
-
-  <!--Frontend Inventory/ProductFormPage-->
-  <data name="Inventory_ProductFormPage_Title" xml:space="preserve">
-    <value>מוצר</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>כללי</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
-    <value>מזהה: {0}</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
-    <value>שם</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
-    <value>שם הוא שדה חובה.</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
-    <value>השם יכול להכיל לכל היותר 200 תווים.</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve">
-    <value>קוד</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve">
-    <value>הקוד יכול להכיל לכל היותר 200 תווים.</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_Label" xml:space="preserve">
-    <value>מלאי מינימלי</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_InvalidValue" xml:space="preserve">
-    <value>המלאי המינימלי חייב להיות אפס או יותר.</value>
-  </data>
-
-  <!--Frontend Inventory/ProductSummaryDropDownDataGridControl-->
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
-    <value>שם</value>
-  </data>
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_CodeColumn_Title" xml:space="preserve">
-    <value>קוד</value>
-  </data>
-
-  <!--Frontend Inventory/StockMovementSummaryPage-->
-  <data name="Inventory_StockMovementSummaryPage_Title" xml:space="preserve">
-    <value>תנועות מלאי</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_FilterContent_ProductField_Label" xml:space="preserve">
-    <value>מוצר</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_ProductColumn_Title" xml:space="preserve">
-    <value>מוצר</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_QuantityColumn_Title" xml:space="preserve">
-    <value>כמות</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_MovementDateColumn_Title" xml:space="preserve">
-    <value>תאריך תנועה</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Title" xml:space="preserve">
-    <value>כיוון</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Outbound_Text" xml:space="preserve">
-    <value>יציאה</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Inbound_Text" xml:space="preserve">
-    <value>כניסה</value>
-  </data>
-
-  <!--Frontend Inventory/StockMovementFormPage-->
-  <data name="Inventory_StockMovementFormPage_Title" xml:space="preserve">
-    <value>תנועת מלאי</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>כללי</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
-    <value>מזהה: {0}</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Label" xml:space="preserve">
-    <value>מוצר</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Required" xml:space="preserve">
-    <value>בחר מוצר.</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_Label" xml:space="preserve">
-    <value>כמות</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_InvalidValue" xml:space="preserve">
-    <value>הכמות חייבת להיות גדולה מאפס.</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Label" xml:space="preserve">
-    <value>תאריך תנועה</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Required" xml:space="preserve">
-    <value>בחר תאריך תנועה.</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label" xml:space="preserve">
-    <value>תנועת יציאה</value>
-  </data>
-
-  <!--Frontend Inventory/LowStockEmail-->
-  <data name="Inventory_LowStockEmail_Subject" xml:space="preserve">
-    <value>התראת מלאי נמוך</value>
-  </data>
-  <data name="Inventory_LowStockEmail_Intro" xml:space="preserve">
-    <value>המוצרים הבאים נמצאים מתחת לרמת המלאי המינימלית:</value>
-  </data>
-  <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve">
-    <value>{0}: מלאי {1}, מינימום {2}</value>
-  </data>
-  <data name="Inventory_LowStockEmail_Closing" xml:space="preserve">
-    <value>אנא מלא את המלאי מחדש בהקדם האפשרי.</value>
   </data>
 </root>

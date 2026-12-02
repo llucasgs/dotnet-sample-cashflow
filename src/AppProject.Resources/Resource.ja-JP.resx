@@ -41,24 +41,6 @@
   <data name="General_City_Neighborhood_DuplicateName" xml:space="preserve">
     <value>同じ市にこの地域名はすでに存在します。</value>
   </data>
-  <data name="Inventory_Product_DuplicateName" xml:space="preserve">
-    <value>同じ名前の製品がすでに存在します。</value>
-  </data>
-  <data name="Inventory_Product_DuplicateCode" xml:space="preserve">
-    <value>同じコードの製品がすでに存在します。</value>
-  </data>
-  <data name="Inventory_Product_ContainsStockMovements" xml:space="preserve">
-    <value>この製品には在庫移動の記録があるため、削除できません。</value>
-  </data>
-  <data name="Inventory_StockMovement_InvalidQuantity" xml:space="preserve">
-    <value>数量はゼロより大きくなければなりません。</value>
-  </data>
-  <data name="Inventory_StockMovement_ProductNotFound" xml:space="preserve">
-    <value>製品が見つかりません。</value>
-  </data>
-  <data name="Inventory_StockMovement_InsufficientStock" xml:space="preserve">
-    <value>この移動に対する在庫が不足しています。</value>
-  </data>
 
   <data name="Footer_Text" xml:space="preserve">
     <value>Copyright © 貴社名。すべての権利を保有します。</value>
@@ -263,12 +245,6 @@
   <data name="Menu_Cities_Item_Text" xml:space="preserve">
     <value>市町村</value>
   </data>
-  <data name="Menu_Products_Item_Text" xml:space="preserve">
-    <value>製品</value>
-  </data>
-  <data name="Menu_StockMovements_Item_Text" xml:space="preserve">
-    <value>在庫移動</value>
-  </data>
 
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">
     <value>国</value>
@@ -435,123 +411,9 @@
     <value>最大長: 200</value>
   </data>
 
-  <data name="Inventory_ProductSummaryPage_Title" xml:space="preserve">
-    <value>製品</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_NameColumn_Title" xml:space="preserve">
-    <value>名前</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_CodeColumn_Title" xml:space="preserve">
-    <value>コード</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_MinimumQuantityColumn_Title" xml:space="preserve">
-    <value>最小在庫</value>
-  </data>
 
-  <data name="Inventory_ProductFormPage_Title" xml:space="preserve">
-    <value>製品</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>一般</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
-    <value>ID: {0}</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
-    <value>名前</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
-    <value>名前を入力してください。</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
-    <value>名前は最大200文字である必要があります。</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve">
-    <value>コード</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve">
-    <value>コードは最大200文字である必要があります。</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_Label" xml:space="preserve">
-    <value>最小在庫</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_InvalidValue" xml:space="preserve">
-    <value>最小在庫はゼロ以上である必要があります。</value>
-  </data>
 
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
-    <value>名前</value>
-  </data>
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_CodeColumn_Title" xml:space="preserve">
-    <value>コード</value>
-  </data>
 
-  <data name="Inventory_StockMovementSummaryPage_Title" xml:space="preserve">
-    <value>在庫移動</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_FilterContent_ProductField_Label" xml:space="preserve">
-    <value>製品</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_ProductColumn_Title" xml:space="preserve">
-    <value>製品</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_QuantityColumn_Title" xml:space="preserve">
-    <value>数量</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_MovementDateColumn_Title" xml:space="preserve">
-    <value>移動日</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Title" xml:space="preserve">
-    <value>方向</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Outbound_Text" xml:space="preserve">
-    <value>出庫</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Inbound_Text" xml:space="preserve">
-    <value>入庫</value>
-  </data>
 
-  <data name="Inventory_StockMovementFormPage_Title" xml:space="preserve">
-    <value>在庫移動</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>一般</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
-    <value>ID: {0}</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Label" xml:space="preserve">
-    <value>製品</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Required" xml:space="preserve">
-    <value>製品を選択してください。</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_Label" xml:space="preserve">
-    <value>数量</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_InvalidValue" xml:space="preserve">
-    <value>数量はゼロより大きくなければなりません。</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Label" xml:space="preserve">
-    <value>移動日</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Required" xml:space="preserve">
-    <value>移動日を選択してください。</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label" xml:space="preserve">
-    <value>出庫</value>
-  </data>
 
-  <data name="Inventory_LowStockEmail_Subject" xml:space="preserve">
-    <value>在庫低下アラート</value>
-  </data>
-  <data name="Inventory_LowStockEmail_Intro" xml:space="preserve">
-    <value>以下の製品が最小在庫を下回っています：</value>
-  </data>
-  <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve">
-    <value>{0}: 在庫数 {1}、最小在庫数 {2}</value>
-  </data>
-  <data name="Inventory_LowStockEmail_Closing" xml:space="preserve">
-    <value>できるだけ早く補充してください。</value>
-  </data>
 </root>

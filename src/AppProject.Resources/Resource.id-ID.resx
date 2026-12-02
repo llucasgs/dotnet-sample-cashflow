@@ -27,12 +27,6 @@
   <data name="General_State_DuplicateName" xml:space="preserve"><value>Nama negara bagian/provinsi ini sudah ada untuk negara yang sama.</value></data>
   <data name="General_City_DuplicateName" xml:space="preserve"><value>Nama kota ini sudah ada untuk negara bagian/provinsi yang sama.</value></data>
   <data name="General_City_Neighborhood_DuplicateName" xml:space="preserve"><value>Nama lingkungan ini sudah ada untuk kota yang sama.</value></data>
-  <data name="Inventory_Product_DuplicateName" xml:space="preserve"><value>Produk dengan nama yang sama sudah ada.</value></data>
-  <data name="Inventory_Product_DuplicateCode" xml:space="preserve"><value>Produk dengan kode yang sama sudah ada.</value></data>
-  <data name="Inventory_Product_ContainsStockMovements" xml:space="preserve"><value>Produk memiliki pergerakan stok dan tidak dapat dihapus.</value></data>
-  <data name="Inventory_StockMovement_InvalidQuantity" xml:space="preserve"><value>Jumlah harus lebih besar dari nol.</value></data>
-  <data name="Inventory_StockMovement_ProductNotFound" xml:space="preserve"><value>Produk tidak ditemukan.</value></data>
-  <data name="Inventory_StockMovement_InsufficientStock" xml:space="preserve"><value>Stok tidak mencukupi untuk pergerakan ini.</value></data>
 
   <!--Frontend-->
   <data name="Footer_Text" xml:space="preserve"><value>Hak Cipta © Nama Perusahaan Anda. Seluruh hak cipta dilindungi.</value></data>
@@ -116,8 +110,6 @@
   <data name="Menu_Countries_Item_Text" xml:space="preserve"><value>Negara</value></data>
   <data name="Menu_States_Item_Text" xml:space="preserve"><value>Negara bagian/provinsi</value></data>
   <data name="Menu_Cities_Item_Text" xml:space="preserve"><value>Kota</value></data>
-  <data name="Menu_Products_Item_Text" xml:space="preserve"><value>Produk</value></data>
-  <data name="Menu_StockMovements_Item_Text" xml:space="preserve"><value>Pergerakan stok</value></data>
 
   <!--Frontend General/CountrySummaryPage-->
   <data name="General_CountrySummaryPage_Title" xml:space="preserve"><value>Negara</value></data>
@@ -188,54 +180,4 @@
   <data name="General_NeighborhoodFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve"><value>Panjang maksimum: 200</value></data>
   <data name="General_NeighborhoodFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve"><value>Kode</value></data>
   <data name="General_NeighborhoodFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve"><value>Panjang maksimum: 200</value></data>
-
-  <!--Frontend Inventory/ProductSummaryPage-->
-  <data name="Inventory_ProductSummaryPage_Title" xml:space="preserve"><value>Produk</value></data>
-  <data name="Inventory_ProductSummaryPage_NameColumn_Title" xml:space="preserve"><value>Nama</value></data>
-  <data name="Inventory_ProductSummaryPage_CodeColumn_Title" xml:space="preserve"><value>Kode</value></data>
-  <data name="Inventory_ProductSummaryPage_MinimumQuantityColumn_Title" xml:space="preserve"><value>Stok minimum</value></data>
-
-  <!--Frontend Inventory/ProductFormPage-->
-  <data name="Inventory_ProductFormPage_Title" xml:space="preserve"><value>Produk</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_Title" xml:space="preserve"><value>Umum</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_IdField_Text" xml:space="preserve"><value>ID: {0}</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Label" xml:space="preserve"><value>Nama</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Required" xml:space="preserve"><value>Masukkan nama.</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve"><value>Nama tidak boleh lebih dari 200 karakter.</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve"><value>Kode</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve"><value>Kode tidak boleh lebih dari 200 karakter.</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_Label" xml:space="preserve"><value>Stok minimum</value></data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_InvalidValue" xml:space="preserve"><value>Stok minimum harus lebih besar dari atau sama dengan nol.</value></data>
-
-  <!--Frontend Inventory/ProductSummaryDropDownDataGridControl-->
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve"><value>Nama</value></data>
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_CodeColumn_Title" xml:space="preserve"><value>Kode</value></data>
-
-  <!--Frontend Inventory/StockMovementSummaryPage-->
-  <data name="Inventory_StockMovementSummaryPage_Title" xml:space="preserve"><value>Pergerakan stok</value></data>
-  <data name="Inventory_StockMovementSummaryPage_FilterContent_ProductField_Label" xml:space="preserve"><value>Produk</value></data>
-  <data name="Inventory_StockMovementSummaryPage_ProductColumn_Title" xml:space="preserve"><value>Produk</value></data>
-  <data name="Inventory_StockMovementSummaryPage_QuantityColumn_Title" xml:space="preserve"><value>Jumlah</value></data>
-  <data name="Inventory_StockMovementSummaryPage_MovementDateColumn_Title" xml:space="preserve"><value>Tanggal pergerakan</value></data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Title" xml:space="preserve"><value>Arah</value></data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Outbound_Text" xml:space="preserve"><value>Keluar</value></data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Inbound_Text" xml:space="preserve"><value>Masuk</value></data>
-
-  <!--Frontend Inventory/StockMovementFormPage-->
-  <data name="Inventory_StockMovementFormPage_Title" xml:space="preserve"><value>Pergerakan stok</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_Title" xml:space="preserve"><value>Umum</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IdField_Text" xml:space="preserve"><value>ID: {0}</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Label" xml:space="preserve"><value>Produk</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Required" xml:space="preserve"><value>Pilih produk.</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_Label" xml:space="preserve"><value>Jumlah</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_InvalidValue" xml:space="preserve"><value>Jumlah harus lebih besar dari nol.</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Label" xml:space="preserve"><value>Tanggal pergerakan</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Required" xml:space="preserve"><value>Pilih tanggal pergerakan.</value></data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label" xml:space="preserve"><value>Pergerakan keluar</value></data>
-
-  <!--Frontend Inventory/LowStockEmail-->
-  <data name="Inventory_LowStockEmail_Subject" xml:space="preserve"><value>Peringatan stok menipis</value></data>
-  <data name="Inventory_LowStockEmail_Intro" xml:space="preserve"><value>Produk berikut berada di bawah stok minimum:</value></data>
-  <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve"><value>{0}: stok {1}, minimum {2}</value></data>
-  <data name="Inventory_LowStockEmail_Closing" xml:space="preserve"><value>Harap isi kembali stok sesegera mungkin.</value></data>
 </root>

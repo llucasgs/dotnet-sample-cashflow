@@ -41,24 +41,6 @@
   <data name="General_City_Neighborhood_DuplicateName" xml:space="preserve">
     <value>Questo nome di quartiere esiste già per la stessa città.</value>
   </data>
-  <data name="Inventory_Product_DuplicateName" xml:space="preserve">
-    <value>Esiste già un prodotto con lo stesso nome.</value>
-  </data>
-  <data name="Inventory_Product_DuplicateCode" xml:space="preserve">
-    <value>Esiste già un prodotto con lo stesso codice.</value>
-  </data>
-  <data name="Inventory_Product_ContainsStockMovements" xml:space="preserve">
-    <value>Il prodotto ha movimenti di magazzino e non può essere eliminato.</value>
-  </data>
-  <data name="Inventory_StockMovement_InvalidQuantity" xml:space="preserve">
-    <value>La quantità deve essere maggiore di zero.</value>
-  </data>
-  <data name="Inventory_StockMovement_ProductNotFound" xml:space="preserve">
-    <value>Prodotto non trovato.</value>
-  </data>
-  <data name="Inventory_StockMovement_InsufficientStock" xml:space="preserve">
-    <value>Giacenza insufficiente per questo movimento.</value>
-  </data>
 
   <data name="Footer_Text" xml:space="preserve">
     <value>Copyright © Nome della tua azienda. Tutti i diritti riservati.</value>
@@ -263,12 +245,6 @@
   <data name="Menu_Cities_Item_Text" xml:space="preserve">
     <value>Città</value>
   </data>
-  <data name="Menu_Products_Item_Text" xml:space="preserve">
-    <value>Prodotti</value>
-  </data>
-  <data name="Menu_StockMovements_Item_Text" xml:space="preserve">
-    <value>Movimenti di magazzino</value>
-  </data>
 
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">
     <value>Paesi</value>
@@ -435,123 +411,9 @@
     <value>Lunghezza max: 200</value>
   </data>
 
-  <data name="Inventory_ProductSummaryPage_Title" xml:space="preserve">
-    <value>Prodotti</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_NameColumn_Title" xml:space="preserve">
-    <value>Nome</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_CodeColumn_Title" xml:space="preserve">
-    <value>Codice</value>
-  </data>
-  <data name="Inventory_ProductSummaryPage_MinimumQuantityColumn_Title" xml:space="preserve">
-    <value>Giacenza minima</value>
-  </data>
 
-  <data name="Inventory_ProductFormPage_Title" xml:space="preserve">
-    <value>Prodotto</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>Generale</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
-    <value>Id: {0}</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
-    <value>Nome</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
-    <value>Inserisci il nome.</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
-    <value>Il nome deve avere al massimo 200 caratteri.</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_Label" xml:space="preserve">
-    <value>Codice</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_CodeField_InvalidLength" xml:space="preserve">
-    <value>Il codice deve avere al massimo 200 caratteri.</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_Label" xml:space="preserve">
-    <value>Giacenza minima</value>
-  </data>
-  <data name="Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_InvalidValue" xml:space="preserve">
-    <value>La giacenza minima deve essere maggiore o uguale a zero.</value>
-  </data>
 
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_NameColumn_Title" xml:space="preserve">
-    <value>Nome</value>
-  </data>
-  <data name="Inventory_ProductSummaryDropDownDataGridControl_CodeColumn_Title" xml:space="preserve">
-    <value>Codice</value>
-  </data>
 
-  <data name="Inventory_StockMovementSummaryPage_Title" xml:space="preserve">
-    <value>Movimenti di magazzino</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_FilterContent_ProductField_Label" xml:space="preserve">
-    <value>Prodotto</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_ProductColumn_Title" xml:space="preserve">
-    <value>Prodotto</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_QuantityColumn_Title" xml:space="preserve">
-    <value>Quantità</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_MovementDateColumn_Title" xml:space="preserve">
-    <value>Data del movimento</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Title" xml:space="preserve">
-    <value>Direzione</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Outbound_Text" xml:space="preserve">
-    <value>Uscita</value>
-  </data>
-  <data name="Inventory_StockMovementSummaryPage_IsOutboundColumn_Inbound_Text" xml:space="preserve">
-    <value>Entrata</value>
-  </data>
 
-  <data name="Inventory_StockMovementFormPage_Title" xml:space="preserve">
-    <value>Movimento di magazzino</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_Title" xml:space="preserve">
-    <value>Generale</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
-    <value>Id: {0}</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Label" xml:space="preserve">
-    <value>Prodotto</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Required" xml:space="preserve">
-    <value>Seleziona un prodotto.</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_Label" xml:space="preserve">
-    <value>Quantità</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_InvalidValue" xml:space="preserve">
-    <value>La quantità deve essere maggiore di zero.</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Label" xml:space="preserve">
-    <value>Data del movimento</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Required" xml:space="preserve">
-    <value>Seleziona la data del movimento.</value>
-  </data>
-  <data name="Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label" xml:space="preserve">
-    <value>Movimento in uscita</value>
-  </data>
 
-  <data name="Inventory_LowStockEmail_Subject" xml:space="preserve">
-    <value>Avviso giacenza minima</value>
-  </data>
-  <data name="Inventory_LowStockEmail_Intro" xml:space="preserve">
-    <value>I seguenti prodotti sono al di sotto della giacenza minima:</value>
-  </data>
-  <data name="Inventory_LowStockEmail_ItemFormat" xml:space="preserve">
-    <value>{0}: giacenza {1}, minimo {2}</value>
-  </data>
-  <data name="Inventory_LowStockEmail_Closing" xml:space="preserve">
-    <value>Si prega di rifornirli il prima possibile.</value>
-  </data>
 </root>
