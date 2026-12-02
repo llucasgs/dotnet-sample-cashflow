@@ -42,6 +42,21 @@
     <value>اسم الحي موجود بالفعل لنفس المدينة.</value>
   </data>
 
+  <data name="Financial_FinancialAccount_DuplicateName" xml:space="preserve">
+    <value>يوجد حساب مالي بهذا الاسم بالفعل.</value>
+  </data>
+  <data name="Financial_FinancialAccount_InUse" xml:space="preserve">
+    <value>هذا الحساب المالي مرتبط بحسابات دائنة أو مدينة ولا يمكن حذفه.</value>
+  </data>
+
+  <!--Financial Permissions-->
+  <data name="Permission_Financial_ManageFinancialAccounts_Name" xml:space="preserve">
+    <value>إدارة الحسابات المالية</value>
+  </data>
+  <data name="Permission_Financial_ManageFinancialAccounts_Description" xml:space="preserve">
+    <value>إنشاء الحسابات المالية وعرضها وتعديلها وحذفها.</value>
+  </data>
+
   <data name="Footer_Text" xml:space="preserve">
     <value>حقوق النشر © اسم شركتك. جميع الحقوق محفوظة.</value>
   </data>
@@ -246,13 +261,39 @@
     <value>المدن</value>
   </data>
 
+  <data name="NavMenu_Financial_FinancialAccount_Text" xml:space="preserve">
+    <value>الحسابات المالية</value>
+  </data>
   <data name="NavMenu_Financial_Title" xml:space="preserve">
     <value>المالية</value>
   </data>
 
-  <!--Frontend Financial/HomePage-->
-  <data name="Financial_HomePage_Title" xml:space="preserve">
-    <value>المالية</value>
+  <!--Frontend Financial/FinancialAccountSummaryPage-->
+  <data name="Financial_FinancialAccountSummaryPage_Title" xml:space="preserve">
+    <value>الحسابات المالية</value>
+  </data>
+  <data name="Financial_FinancialAccountSummaryPage_NameColumn_Title" xml:space="preserve">
+    <value>الاسم</value>
+  </data>
+
+  <!--Frontend Financial/FinancialAccountFormPage-->
+  <data name="Financial_FinancialAccountFormPage_Title" xml:space="preserve">
+    <value>الحساب المالي</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_Title" xml:space="preserve">
+    <value>عام</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
+    <value>المعرف: {0}</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
+    <value>الاسم</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
+    <value>الاسم مطلوب</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
+    <value>الحد الأقصى للطول: 100</value>
   </data>
 
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">

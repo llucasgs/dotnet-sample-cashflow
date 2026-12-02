@@ -42,6 +42,21 @@
     <value>Название этого района уже существует для того же города.</value>
   </data>
 
+  <data name="Financial_FinancialAccount_DuplicateName" xml:space="preserve">
+    <value>Финансовый счёт с таким названием уже существует.</value>
+  </data>
+  <data name="Financial_FinancialAccount_InUse" xml:space="preserve">
+    <value>Этот финансовый счёт связан с кредиторской или дебиторской задолженностью и не может быть удалён.</value>
+  </data>
+
+  <!--Financial Permissions-->
+  <data name="Permission_Financial_ManageFinancialAccounts_Name" xml:space="preserve">
+    <value>Управление финансовыми счетами</value>
+  </data>
+  <data name="Permission_Financial_ManageFinancialAccounts_Description" xml:space="preserve">
+    <value>Создавать, просматривать, редактировать и удалять финансовые счета.</value>
+  </data>
+
   <data name="Footer_Text" xml:space="preserve">
     <value>Copyright © Название вашей компании. Все права защищены.</value>
   </data>
@@ -246,13 +261,39 @@
     <value>Города</value>
   </data>
 
+  <data name="NavMenu_Financial_FinancialAccount_Text" xml:space="preserve">
+    <value>Финансовые счета</value>
+  </data>
   <data name="NavMenu_Financial_Title" xml:space="preserve">
     <value>Финансы</value>
   </data>
 
-  <!--Frontend Financial/HomePage-->
-  <data name="Financial_HomePage_Title" xml:space="preserve">
-    <value>Финансы</value>
+  <!--Frontend Financial/FinancialAccountSummaryPage-->
+  <data name="Financial_FinancialAccountSummaryPage_Title" xml:space="preserve">
+    <value>Финансовые счета</value>
+  </data>
+  <data name="Financial_FinancialAccountSummaryPage_NameColumn_Title" xml:space="preserve">
+    <value>Название</value>
+  </data>
+
+  <!--Frontend Financial/FinancialAccountFormPage-->
+  <data name="Financial_FinancialAccountFormPage_Title" xml:space="preserve">
+    <value>Финансовый счёт</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_Title" xml:space="preserve">
+    <value>Общие</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
+    <value>Id: {0}</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
+    <value>Название</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
+    <value>Требуется название</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
+    <value>Максимальная длина: 100</value>
   </data>
 
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">

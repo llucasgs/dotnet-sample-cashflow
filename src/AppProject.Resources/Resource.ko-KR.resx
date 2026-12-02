@@ -42,6 +42,21 @@
     <value>동일한 도시에 이 동네 이름이 이미 존재합니다.</value>
   </data>
 
+  <data name="Financial_FinancialAccount_DuplicateName" xml:space="preserve">
+    <value>이 이름의 금융 계좌가 이미 존재합니다.</value>
+  </data>
+  <data name="Financial_FinancialAccount_InUse" xml:space="preserve">
+    <value>이 금융 계좌는 미지급금 또는 미수금과 연결되어 있어 삭제할 수 없습니다.</value>
+  </data>
+
+  <!--Financial Permissions-->
+  <data name="Permission_Financial_ManageFinancialAccounts_Name" xml:space="preserve">
+    <value>금융 계좌 관리</value>
+  </data>
+  <data name="Permission_Financial_ManageFinancialAccounts_Description" xml:space="preserve">
+    <value>금융 계좌를 생성, 조회, 수정 및 삭제합니다.</value>
+  </data>
+
   <data name="Footer_Text" xml:space="preserve">
     <value>Copyright © 귀사 이름. 모든 권리를 보유합니다.</value>
   </data>
@@ -246,13 +261,39 @@
     <value>도시</value>
   </data>
 
+  <data name="NavMenu_Financial_FinancialAccount_Text" xml:space="preserve">
+    <value>금융 계좌</value>
+  </data>
   <data name="NavMenu_Financial_Title" xml:space="preserve">
     <value>재무</value>
   </data>
 
-  <!--Frontend Financial/HomePage-->
-  <data name="Financial_HomePage_Title" xml:space="preserve">
-    <value>재무</value>
+  <!--Frontend Financial/FinancialAccountSummaryPage-->
+  <data name="Financial_FinancialAccountSummaryPage_Title" xml:space="preserve">
+    <value>금융 계좌</value>
+  </data>
+  <data name="Financial_FinancialAccountSummaryPage_NameColumn_Title" xml:space="preserve">
+    <value>이름</value>
+  </data>
+
+  <!--Frontend Financial/FinancialAccountFormPage-->
+  <data name="Financial_FinancialAccountFormPage_Title" xml:space="preserve">
+    <value>금융 계좌</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_Title" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
+    <value>ID: {0}</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
+    <value>이름</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
+    <value>이름은 필수입니다.</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
+    <value>최대 길이: 100</value>
   </data>
 
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">

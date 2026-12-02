@@ -13,4 +13,6 @@ public enum ExceptionCode
     General_State_DuplicateName,
     General_City_DuplicateName,
     General_City_Neighborhood_DuplicateName,
+    Financial_FinancialAccount_DuplicateName,
+    Financial_FinancialAccount_InUse
 }

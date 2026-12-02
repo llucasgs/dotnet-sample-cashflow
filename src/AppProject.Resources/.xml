@@ -102,9 +102,54 @@
               Looks up a localized string similar to Exceção não tratada..
             </summary>
         </member>
-        <member name="P:AppProject.Resources.Resource.Financial_HomePage_Title">
+        <member name="P:AppProject.Resources.Resource.Financial_FinancialAccount_DuplicateName">
             <summary>
-              Looks up a localized string similar to Financeiro.
+              Looks up a localized string similar to Já existe uma conta financeira com esse nome..
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_FinancialAccount_InUse">
+            <summary>
+              Looks up a localized string similar to Esta conta financeira está vinculada a contas a pagar ou receber e não pode ser excluída..
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_FinancialAccountFormPage_GeneralFieldset_IdField_Text">
+            <summary>
+              Looks up a localized string similar to Id: {0}.
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_FinancialAccountFormPage_GeneralFieldset_NameField_InvalidLength">
+            <summary>
+              Looks up a localized string similar to Tamanho máximo: 100.
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_FinancialAccountFormPage_GeneralFieldset_NameField_Label">
+            <summary>
+              Looks up a localized string similar to Nome.
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_FinancialAccountFormPage_GeneralFieldset_NameField_Required">
+            <summary>
+              Looks up a localized string similar to Nome é obrigatório.
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_FinancialAccountFormPage_GeneralFieldset_Title">
+            <summary>
+              Looks up a localized string similar to Geral.
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_FinancialAccountFormPage_Title">
+            <summary>
+              Looks up a localized string similar to Conta financeira.
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_FinancialAccountSummaryPage_NameColumn_Title">
+            <summary>
+              Looks up a localized string similar to Nome.
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_FinancialAccountSummaryPage_Title">
+            <summary>
+              Looks up a localized string similar to Contas financeiras.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.Footer_Text">
@@ -452,6 +497,11 @@
               Looks up a localized string similar to Salvar.
             </summary>
         </member>
+        <member name="P:AppProject.Resources.Resource.NavMenu_Financial_FinancialAccount_Text">
+            <summary>
+              Looks up a localized string similar to Contas financeiras.
+            </summary>
+        </member>
         <member name="P:AppProject.Resources.Resource.NavMenu_Financial_Title">
             <summary>
               Looks up a localized string similar to Financeiro.
@@ -475,6 +525,16 @@
         <member name="P:AppProject.Resources.Resource.NotFound_Title">
             <summary>
               Looks up a localized string similar to Não encontrado.
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Permission_Financial_ManageFinancialAccounts_Description">
+            <summary>
+              Looks up a localized string similar to Criar, consultar, editar e excluir contas financeiras..
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Permission_Financial_ManageFinancialAccounts_Name">
+            <summary>
+              Looks up a localized string similar to Gerenciar contas financeiras.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.RadzenDataGrid_AndOperator_Text">

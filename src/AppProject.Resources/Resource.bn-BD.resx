@@ -28,6 +28,21 @@
   <data name="General_City_DuplicateName" xml:space="preserve"><value>একই রাজ্য/প্রদেশের জন্য এই শহরের নামটি ইতিমধ্যে বিদ্যমান।</value></data>
   <data name="General_City_Neighborhood_DuplicateName" xml:space="preserve"><value>একই শহরের জন্য এই এলাকার নামটি ইতিমধ্যে বিদ্যমান।</value></data>
 
+  <data name="Financial_FinancialAccount_DuplicateName" xml:space="preserve">
+    <value>এই নামের আর্থিক হিসাব ইতিমধ্যে বিদ্যমান।</value>
+  </data>
+  <data name="Financial_FinancialAccount_InUse" xml:space="preserve">
+    <value>এই আর্থিক হিসাবটি প্রদেয় বা প্রাপ্য হিসাবের সাথে যুক্ত এবং মুছে ফেলা যাবে না।</value>
+  </data>
+
+  <!--Financial Permissions-->
+  <data name="Permission_Financial_ManageFinancialAccounts_Name" xml:space="preserve">
+    <value>আর্থিক হিসাব পরিচালনা</value>
+  </data>
+  <data name="Permission_Financial_ManageFinancialAccounts_Description" xml:space="preserve">
+    <value>আর্থিক হিসাব তৈরি, দেখা, সম্পাদনা ও মুছে ফেলা।</value>
+  </data>
+
   <!--Frontend-->
   <data name="Footer_Text" xml:space="preserve"><value>কপিরাইট © আপনার প্রতিষ্ঠানের নাম। সর্বস্বত্ব সংরক্ষিত।</value></data>
   <data name="Home_Title" xml:space="preserve"><value>হোম</value></data>
@@ -111,13 +126,39 @@
   <data name="Menu_States_Item_Text" xml:space="preserve"><value>রাজ্য/প্রদেশসমূহ</value></data>
   <data name="Menu_Cities_Item_Text" xml:space="preserve"><value>শহরসমূহ</value></data>
 
+  <data name="NavMenu_Financial_FinancialAccount_Text" xml:space="preserve">
+    <value>আর্থিক হিসাবসমূহ</value>
+  </data>
   <data name="NavMenu_Financial_Title" xml:space="preserve">
     <value>আর্থিক</value>
   </data>
 
-  <!--Frontend Financial/HomePage-->
-  <data name="Financial_HomePage_Title" xml:space="preserve">
-    <value>আর্থিক</value>
+  <!--Frontend Financial/FinancialAccountSummaryPage-->
+  <data name="Financial_FinancialAccountSummaryPage_Title" xml:space="preserve">
+    <value>আর্থিক হিসাবসমূহ</value>
+  </data>
+  <data name="Financial_FinancialAccountSummaryPage_NameColumn_Title" xml:space="preserve">
+    <value>নাম</value>
+  </data>
+
+  <!--Frontend Financial/FinancialAccountFormPage-->
+  <data name="Financial_FinancialAccountFormPage_Title" xml:space="preserve">
+    <value>আর্থিক হিসাব</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_Title" xml:space="preserve">
+    <value>সাধারণ তথ্য</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
+    <value>আইডি: {0}</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
+    <value>নাম</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
+    <value>নাম আবশ্যক</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
+    <value>সর্বোচ্চ দৈর্ঘ্য: 100</value>
   </data>
 
   <!--Frontend General/CountrySummaryPage-->

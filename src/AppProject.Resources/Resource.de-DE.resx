@@ -42,6 +42,21 @@
     <value>Dieser Stadtteilname existiert bereits für dieselbe Stadt.</value>
   </data>
 
+  <data name="Financial_FinancialAccount_DuplicateName" xml:space="preserve">
+    <value>Ein Finanzkonto mit diesem Namen existiert bereits.</value>
+  </data>
+  <data name="Financial_FinancialAccount_InUse" xml:space="preserve">
+    <value>Dieses Finanzkonto ist mit Verbindlichkeiten oder Forderungen verknüpft und kann nicht gelöscht werden.</value>
+  </data>
+
+  <!--Financial Permissions-->
+  <data name="Permission_Financial_ManageFinancialAccounts_Name" xml:space="preserve">
+    <value>Finanzkonten verwalten</value>
+  </data>
+  <data name="Permission_Financial_ManageFinancialAccounts_Description" xml:space="preserve">
+    <value>Finanzkonten erstellen, anzeigen, bearbeiten und löschen.</value>
+  </data>
+
   <data name="Footer_Text" xml:space="preserve">
     <value>Copyright © Ihr Firmenname. Alle Rechte vorbehalten.</value>
   </data>
@@ -246,13 +261,39 @@
     <value>Städte</value>
   </data>
 
+  <data name="NavMenu_Financial_FinancialAccount_Text" xml:space="preserve">
+    <value>Finanzkonten</value>
+  </data>
   <data name="NavMenu_Financial_Title" xml:space="preserve">
     <value>Finanzen</value>
   </data>
 
-  <!--Frontend Financial/HomePage-->
-  <data name="Financial_HomePage_Title" xml:space="preserve">
-    <value>Finanzen</value>
+  <!--Frontend Financial/FinancialAccountSummaryPage-->
+  <data name="Financial_FinancialAccountSummaryPage_Title" xml:space="preserve">
+    <value>Finanzkonten</value>
+  </data>
+  <data name="Financial_FinancialAccountSummaryPage_NameColumn_Title" xml:space="preserve">
+    <value>Name</value>
+  </data>
+
+  <!--Frontend Financial/FinancialAccountFormPage-->
+  <data name="Financial_FinancialAccountFormPage_Title" xml:space="preserve">
+    <value>Finanzkonto</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_Title" xml:space="preserve">
+    <value>Allgemein</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_IdField_Text" xml:space="preserve">
+    <value>Id: {0}</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_Label" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_Required" xml:space="preserve">
+    <value>Name ist erforderlich</value>
+  </data>
+  <data name="Financial_FinancialAccountFormPage_GeneralFieldset_NameField_InvalidLength" xml:space="preserve">
+    <value>Maximale Länge: 100</value>
   </data>
 
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">
