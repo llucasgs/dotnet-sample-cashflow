@@ -367,6 +367,9 @@
   <data name="Financial_AccountPayableSummaryPage_Title" xml:space="preserve">
     <value>買掛金</value>
   </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_FinancialCategoryField_Label" xml:space="preserve">
+    <value>カテゴリ</value>
+  </data>
   <data name="Financial_AccountPayableSummaryPage_FilterContent_DueDateFromField_Label" xml:space="preserve">
     <value>期日（開始）</value>
   </data>
@@ -466,6 +469,9 @@
   <!--Frontend Financial/AccountReceivableSummaryPage-->
   <data name="Financial_AccountReceivableSummaryPage_Title" xml:space="preserve">
     <value>売掛金</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_FinancialCategoryField_Label" xml:space="preserve">
+    <value>カテゴリ</value>
   </data>
   <data name="Financial_AccountReceivableSummaryPage_FilterContent_DueDateFromField_Label" xml:space="preserve">
     <value>期日（開始）</value>

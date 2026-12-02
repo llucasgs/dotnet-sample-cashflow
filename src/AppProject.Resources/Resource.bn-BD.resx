@@ -232,6 +232,9 @@
   <data name="Financial_AccountPayableSummaryPage_Title" xml:space="preserve">
     <value>প্রদেয় হিসাবসমূহ</value>
   </data>
+  <data name="Financial_AccountPayableSummaryPage_FilterContent_FinancialCategoryField_Label" xml:space="preserve">
+    <value>বিভাগ</value>
+  </data>
   <data name="Financial_AccountPayableSummaryPage_FilterContent_DueDateFromField_Label" xml:space="preserve">
     <value>প্রাথমিক নির্ধারিত তারিখ</value>
   </data>
@@ -331,6 +334,9 @@
   <!--Frontend Financial/AccountReceivableSummaryPage-->
   <data name="Financial_AccountReceivableSummaryPage_Title" xml:space="preserve">
     <value>প্রাপ্য হিসাবসমূহ</value>
+  </data>
+  <data name="Financial_AccountReceivableSummaryPage_FilterContent_FinancialCategoryField_Label" xml:space="preserve">
+    <value>বিভাগ</value>
   </data>
   <data name="Financial_AccountReceivableSummaryPage_FilterContent_DueDateFromField_Label" xml:space="preserve">
     <value>প্রাথমিক নির্ধারিত তারিখ</value>
