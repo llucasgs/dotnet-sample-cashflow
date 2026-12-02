@@ -1,6 +1,7 @@
 using System;
 using System.Globalization;
 using AppProject.Web.Constants;
+using Blazored.LocalStorage;
 using Microsoft.AspNetCore.Components.Web;
 using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
 
@@ -18,6 +19,8 @@ public static class WebBootstrap
 
         ConfigureLocalization(builder);
 
+        ConfigureLocalStorage(builder);
+
         var host = builder.Build();
 
         await SetLanguageAsync(host);
@@ -30,13 +33,21 @@ public static class WebBootstrap
         builder.Services.AddLocalization();
     }
 
-    private static Task SetLanguageAsync(WebAssemblyHost host)
+    private static void ConfigureLocalStorage(WebAssemblyHostBuilder builder)
     {
-        var culture = new CultureInfo(AppProjectConstants.DefaultLanguage);
+        builder.Services.AddBlazoredLocalStorage();
+    }
+
+    private static async Task SetLanguageAsync(WebAssemblyHost host)
+    {
+        var storagedLanguage = await host.Services.GetRequiredService<ILocalStorageService>()
+            .GetItemAsync<string>(AppProjectConstants.LanguageLocalStorageKey);
+
+        var culture = string.IsNullOrEmpty(storagedLanguage)
+            ? new CultureInfo(AppProjectConstants.DefaultLanguage)
+            : new CultureInfo(storagedLanguage);
 
         CultureInfo.DefaultThreadCurrentCulture = culture;
         CultureInfo.DefaultThreadCurrentUICulture = culture;
-
-        return Task.CompletedTask;
     }
 }
