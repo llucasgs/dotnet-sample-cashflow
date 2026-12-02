@@ -1,4 +1,5 @@
 using System;
+using AppProject.Resources;
 using Microsoft.AspNetCore.Components;
 using Radzen;
 
@@ -26,6 +27,40 @@ public abstract class AppProjectComponentBase : ComponentBase
 
     protected Task NotifyInfoAsync(string message, string? title = null, double duration = 10000, Action<object>? notificationClick = null, object? payload = null) =>
         this.NotifyAsync(NotificationSeverity.Info, message, title, duration, notificationClick, payload);
+
+    protected async Task ShowErrorMessageAsync(string message, string? title = null)
+    {
+        await this.DialogService.Alert(
+            message,
+            title ?? StringResource.GetStringByKey("Dialog_Error_Title"),
+            new AlertOptions()
+            {
+                OkButtonText = StringResource.GetStringByKey("Dialog_Error_OkButton_Text")
+            });
+    }
+
+    protected async Task ShowInfoMessageAsync(string message, string? title = null)
+    {
+        await this.DialogService.Alert(
+            message,
+            title ?? StringResource.GetStringByKey("Dialog_Info_Title"),
+            new AlertOptions()
+            {
+                OkButtonText = StringResource.GetStringByKey("Dialog_Info_OkButton_Text")
+            });
+    }
+
+    protected async Task<bool> ConfirmAsync(string message, string? title = null)
+    {
+        return (await this.DialogService.Confirm(
+            message,
+            title ?? StringResource.GetStringByKey("Dialog_Confirm_Title"),
+            new ConfirmOptions()
+            {
+                OkButtonText = StringResource.GetStringByKey("Dialog_Confirm_YesButton_Text"),
+                CancelButtonText = StringResource.GetStringByKey("Dialog_Confirm_NoButton_Text")
+            })) ?? false;
+    }
 
     private Task NotifyAsync(NotificationSeverity severity, string message, string? title = null, double duration = 10000, Action<object>? notificationClick = null, object? payload = null)
     {
