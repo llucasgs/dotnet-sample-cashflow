@@ -4,6 +4,7 @@ using AppProject.Web.Constants;
 using Blazored.LocalStorage;
 using Microsoft.AspNetCore.Components.Web;
 using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
+using Radzen;
 
 namespace AppProject.Web.Bootstraps;
 
@@ -21,6 +22,8 @@ public static class WebBootstrap
 
         ConfigureLocalStorage(builder);
 
+        ConfigureRadzen(builder);
+
         var host = builder.Build();
 
         await SetLanguageAsync(host);
@@ -36,6 +39,11 @@ public static class WebBootstrap
     private static void ConfigureLocalStorage(WebAssemblyHostBuilder builder)
     {
         builder.Services.AddBlazoredLocalStorage();
+    }
+
+    private static void ConfigureRadzen(WebAssemblyHostBuilder builder)
+    {
+        builder.Services.AddRadzenComponents();
     }
 
     private static async Task SetLanguageAsync(WebAssemblyHost host)
