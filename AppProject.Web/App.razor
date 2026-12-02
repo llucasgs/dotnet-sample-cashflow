@@ -1,11 +1,13 @@
 @using AppProject.Web.Constants
 @using Blazored.LocalStorage
 @using Microsoft.AspNetCore.Components.Authorization
+@using System.Reflection
+@using Microsoft.AspNetCore.Components.WebAssembly.Services
 
 <RadzenTheme Theme="@ThemeConstants.DefaultLightTheme" @rendermode="RenderMode.InteractiveAuto" />
 
 <CascadingAuthenticationState>
-    <Router AppAssembly=@typeof(App).Assembly>
+    <Router AppAssembly=@typeof(App).Assembly OnNavigateAsync="this.OnNavigateAsync" AdditionalAssemblies=@this.lazyAssemblies>
         <Found Context="routeData">
             <AuthorizeRouteView RouteData="@routeData" DefaultLayout="@typeof(MainLayout)">
                 <NotAuthorized>
@@ -24,11 +26,16 @@
 </CascadingAuthenticationState>
 
 @code {
+    private List<Assembly> lazyAssemblies = new List<Assembly>();
+
     [Inject]
     private ILocalStorageService LocalStorageService { get; set; } = default!;
 
     [Inject]
     private ThemeService ThemeService { get; set; } = default!;
+
+    [Inject]
+    private LazyAssemblyLoader AssemblyLoader { get; set; } = default!;
 
     protected override async Task OnInitializedAsync()
     {
@@ -43,5 +50,18 @@
             ?? ThemeConstants.DefaultLightTheme;
 
         ThemeService.SetTheme(theme);
+    }
+
+    private async Task OnNavigateAsync(NavigationContext args)
+    {
+        if (args.Path.StartsWith("general", StringComparison.OrdinalIgnoreCase))
+        {
+            if (!lazyAssemblies.Any(a => a.GetName().Name == "AppProject.Web.General"))
+            {
+                var assemblies = await AssemblyLoader.LoadAssembliesAsync(
+                    new[] { "AppProject.Web.General.dll" });
+                lazyAssemblies.AddRange(assemblies);
+            }
+        }
     }
 }
