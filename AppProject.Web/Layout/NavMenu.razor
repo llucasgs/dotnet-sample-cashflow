@@ -2,6 +2,8 @@
 @using AppProject.Web.ApiClient.Auth
 @using Microsoft.AspNetCore.Components.Authorization
 
+@inherits AppProjectComponentBase
+
 <RadzenPanelMenu>
     <RadzenPanelMenuItem Text=@StringResource.GetStringByKey("Menu_Home_Item_Text") Icon="home" Path="/" />
     <AuthorizeView>

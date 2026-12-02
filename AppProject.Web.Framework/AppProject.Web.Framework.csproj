@@ -19,4 +19,9 @@
     <ProjectReference Include="..\AppProject.Web.Models\AppProject.Web.Models.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Components\" />
+    <Folder Include="Pages\" />
+  </ItemGroup>
+
 </Project>
