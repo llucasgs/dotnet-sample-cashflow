@@ -1,9 +1,11 @@
 using System;
+using System.Text.Json;
 using AppProject.Exceptions;
 using AppProject.Resources;
 using AppProject.Web.Framework.Pages;
 using Microsoft.AspNetCore.Components;
 using Radzen;
+using Refit;
 
 namespace AppProject.Web.Framework.Components;
 
@@ -218,6 +220,11 @@ public abstract class AppProjectComponentBase : ComponentBase
     private async Task HandleExceptionAsync(Func<Exception, Task<bool>>? exceptionHandler, bool showMessage, Exception exception)
     {
         var appException = exception as AppException;
+
+        if (exception is ApiException apiException && !string.IsNullOrEmpty(apiException.Content))
+        {
+            appException = JsonSerializer.Deserialize<AppException>(apiException.Content);
+        }
 
         var wasHandled = exceptionHandler is not null
             ? await exceptionHandler.Invoke(appException ?? exception)
