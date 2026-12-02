@@ -1,19 +1,27 @@
 @using AppProject.Web.Constants
 @using Blazored.LocalStorage
+@using Microsoft.AspNetCore.Components.Authorization
 
 <RadzenTheme Theme="@ThemeConstants.DefaultLightTheme" @rendermode="RenderMode.InteractiveAuto" />
 
-<Router AppAssembly=@typeof(App).Assembly>
-    <Found Context="routeData">
-        <RouteView RouteData="@routeData" DefaultLayout="@typeof(MainLayout)" />
-    </Found>
-    <NotFound>
-        <PageTitle>@StringResource.GetStringByKey("NotFound_Title")</PageTitle>
-        <LayoutView Layout="@typeof(MainLayout)">
-            <RadzenText TextStyle="TextStyle.DisplayH3" Text=@StringResource.GetStringByKey("NotFound_Message") />
-        </LayoutView>
-    </NotFound>
-</Router>
+<CascadingAuthenticationState>
+    <Router AppAssembly=@typeof(App).Assembly>
+        <Found Context="routeData">
+            <AuthorizeRouteView RouteData="@routeData" DefaultLayout="@typeof(MainLayout)">
+                <NotAuthorized>
+                    <PageTitle>@StringResource.GetStringByKey("NotAuthorized_Title")</PageTitle>
+                    <RadzenText TextStyle="TextStyle.DisplayH3" Text=@StringResource.GetStringByKey("NotAuthorized_Message") />
+                </NotAuthorized>
+            </AuthorizeRouteView>
+        </Found>
+        <NotFound>
+            <PageTitle>@StringResource.GetStringByKey("NotFound_Title")</PageTitle>
+            <LayoutView Layout="@typeof(MainLayout)">
+                <RadzenText TextStyle="TextStyle.DisplayH3" Text=@StringResource.GetStringByKey("NotFound_Message") />
+            </LayoutView>
+        </NotFound>
+    </Router>
+</CascadingAuthenticationState>
 
 @code {
     [Inject]
