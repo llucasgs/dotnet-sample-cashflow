@@ -246,6 +246,15 @@
     <value>城市</value>
   </data>
 
+  <data name="NavMenu_Financial_Title" xml:space="preserve">
+    <value>财务</value>
+  </data>
+
+  <!--Frontend Financial/HomePage-->
+  <data name="Financial_HomePage_Title" xml:space="preserve">
+    <value>财务</value>
+  </data>
+
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">
     <value>国家</value>
   </data>

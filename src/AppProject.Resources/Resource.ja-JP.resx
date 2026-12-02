@@ -246,6 +246,15 @@
     <value>市町村</value>
   </data>
 
+  <data name="NavMenu_Financial_Title" xml:space="preserve">
+    <value>財務</value>
+  </data>
+
+  <!--Frontend Financial/HomePage-->
+  <data name="Financial_HomePage_Title" xml:space="preserve">
+    <value>財務</value>
+  </data>
+
   <data name="General_CountrySummaryPage_Title" xml:space="preserve">
     <value>国</value>
   </data>

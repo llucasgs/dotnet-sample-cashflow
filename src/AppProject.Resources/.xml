@@ -102,6 +102,11 @@
               Looks up a localized string similar to Exceção não tratada..
             </summary>
         </member>
+        <member name="P:AppProject.Resources.Resource.Financial_HomePage_Title">
+            <summary>
+              Looks up a localized string similar to Financeiro.
+            </summary>
+        </member>
         <member name="P:AppProject.Resources.Resource.Footer_Text">
             <summary>
               Looks up a localized string similar to Copyright © Nome da sua empresa. Todos os direitos reservados..
@@ -397,226 +402,6 @@
               Looks up a localized string similar to Início.
             </summary>
         </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_LowStockEmail_Closing">
-            <summary>
-              Looks up a localized string similar to Reabasteça-os assim que possível..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_LowStockEmail_Intro">
-            <summary>
-              Looks up a localized string similar to Os produtos abaixo estão com estoque abaixo do mínimo:.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_LowStockEmail_ItemFormat">
-            <summary>
-              Looks up a localized string similar to {0}: estoque {1}, mínimo {2}.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_LowStockEmail_Subject">
-            <summary>
-              Looks up a localized string similar to Alerta de estoque baixo.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_Product_ContainsStockMovements">
-            <summary>
-              Looks up a localized string similar to O produto possui movimentos de estoque e não pode ser excluído..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_Product_DuplicateCode">
-            <summary>
-              Looks up a localized string similar to Já existe um produto com o mesmo código..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_Product_DuplicateName">
-            <summary>
-              Looks up a localized string similar to Já existe um produto com o mesmo nome..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_CodeField_InvalidLength">
-            <summary>
-              Looks up a localized string similar to O código deve ter no máximo 200 caracteres..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_CodeField_Label">
-            <summary>
-              Looks up a localized string similar to Código.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_IdField_Text">
-            <summary>
-              Looks up a localized string similar to ID: {0}.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_InvalidValue">
-            <summary>
-              Looks up a localized string similar to O estoque mínimo deve ser maior ou igual a zero..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_MinimumQuantityField_Label">
-            <summary>
-              Looks up a localized string similar to Estoque mínimo.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_NameField_InvalidLength">
-            <summary>
-              Looks up a localized string similar to O nome deve ter no máximo 200 caracteres..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_NameField_Label">
-            <summary>
-              Looks up a localized string similar to Nome.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_NameField_Required">
-            <summary>
-              Looks up a localized string similar to Informe o nome..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_GeneralFieldset_Title">
-            <summary>
-              Looks up a localized string similar to Geral.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductFormPage_Title">
-            <summary>
-              Looks up a localized string similar to Produto.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductSummaryDropDownDataGridControl_CodeColumn_Title">
-            <summary>
-              Looks up a localized string similar to Código.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductSummaryDropDownDataGridControl_NameColumn_Title">
-            <summary>
-              Looks up a localized string similar to Nome.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductSummaryPage_CodeColumn_Title">
-            <summary>
-              Looks up a localized string similar to Código.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductSummaryPage_MinimumQuantityColumn_Title">
-            <summary>
-              Looks up a localized string similar to Estoque mínimo.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductSummaryPage_NameColumn_Title">
-            <summary>
-              Looks up a localized string similar to Nome.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_ProductSummaryPage_Title">
-            <summary>
-              Looks up a localized string similar to Produtos.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovement_InsufficientStock">
-            <summary>
-              Looks up a localized string similar to Estoque insuficiente para este movimento..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovement_InvalidQuantity">
-            <summary>
-              Looks up a localized string similar to A quantidade deve ser maior que zero..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovement_ProductNotFound">
-            <summary>
-              Looks up a localized string similar to Produto não encontrado..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_IdField_Text">
-            <summary>
-              Looks up a localized string similar to ID: {0}.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_IsOutboundField_Label">
-            <summary>
-              Looks up a localized string similar to Movimento de saída.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Label">
-            <summary>
-              Looks up a localized string similar to Data do movimento.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_MovementDateField_Required">
-            <summary>
-              Looks up a localized string similar to Selecione a data do movimento..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Label">
-            <summary>
-              Looks up a localized string similar to Produto.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_ProductField_Required">
-            <summary>
-              Looks up a localized string similar to Selecione um produto..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_InvalidValue">
-            <summary>
-              Looks up a localized string similar to A quantidade deve ser maior que zero..
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_QuantityField_Label">
-            <summary>
-              Looks up a localized string similar to Quantidade.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_GeneralFieldset_Title">
-            <summary>
-              Looks up a localized string similar to Geral.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementFormPage_Title">
-            <summary>
-              Looks up a localized string similar to Movimento de estoque.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_FilterContent_ProductField_Label">
-            <summary>
-              Looks up a localized string similar to Produto.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_IsOutboundColumn_Inbound_Text">
-            <summary>
-              Looks up a localized string similar to Entrada.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_IsOutboundColumn_Outbound_Text">
-            <summary>
-              Looks up a localized string similar to Saída.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_IsOutboundColumn_Title">
-            <summary>
-              Looks up a localized string similar to Direção.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_MovementDateColumn_Title">
-            <summary>
-              Looks up a localized string similar to Data do movimento.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_ProductColumn_Title">
-            <summary>
-              Looks up a localized string similar to Produto.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_QuantityColumn_Title">
-            <summary>
-              Looks up a localized string similar to Quantidade.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Inventory_StockMovementSummaryPage_Title">
-            <summary>
-              Looks up a localized string similar to Movimentos de estoque.
-            </summary>
-        </member>
         <member name="P:AppProject.Resources.Resource.Login_Button_Text">
             <summary>
               Looks up a localized string similar to Entrar.
@@ -642,19 +427,9 @@
               Looks up a localized string similar to Início.
             </summary>
         </member>
-        <member name="P:AppProject.Resources.Resource.Menu_Products_Item_Text">
-            <summary>
-              Looks up a localized string similar to Produtos.
-            </summary>
-        </member>
         <member name="P:AppProject.Resources.Resource.Menu_States_Item_Text">
             <summary>
               Looks up a localized string similar to Estados.
-            </summary>
-        </member>
-        <member name="P:AppProject.Resources.Resource.Menu_StockMovements_Item_Text">
-            <summary>
-              Looks up a localized string similar to Movimentos de estoque.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.ModelFormControl_CancelButton_Text">
@@ -675,6 +450,11 @@
         <member name="P:AppProject.Resources.Resource.ModelFormControl_SaveButton_Text">
             <summary>
               Looks up a localized string similar to Salvar.
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.NavMenu_Financial_Title">
+            <summary>
+              Looks up a localized string similar to Financeiro.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.NotAuthorized_Message">
