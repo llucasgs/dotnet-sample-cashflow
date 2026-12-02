@@ -168,8 +168,22 @@
   <data name="NavMenu_Financial_FinancialCategory_Text" xml:space="preserve">
     <value>আর্থিক বিভাগসমূহ</value>
   </data>
+  <data name="NavMenu_Financial_FinancialAccountBalance_Text" xml:space="preserve">
+    <value>হিসাবের ব্যালেন্স</value>
+  </data>
   <data name="NavMenu_Financial_Title" xml:space="preserve">
     <value>আর্থিক</value>
+  </data>
+
+  <!--Frontend Financial/FinancialAccountBalanceSummaryPage-->
+  <data name="Financial_FinancialAccountBalanceSummaryPage_Title" xml:space="preserve">
+    <value>হিসাবের ব্যালেন্স</value>
+  </data>
+  <data name="Financial_FinancialAccountBalanceSummaryPage_NameColumn_Title" xml:space="preserve">
+    <value>আর্থিক হিসাব</value>
+  </data>
+  <data name="Financial_FinancialAccountBalanceSummaryPage_BalanceColumn_Title" xml:space="preserve">
+    <value>ব্যালেন্স</value>
   </data>
 
   <!--Frontend Financial/FinancialAccountSummaryPage-->

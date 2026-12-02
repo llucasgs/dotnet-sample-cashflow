@@ -492,6 +492,21 @@
               Looks up a localized string similar to Esta conta financeira está vinculada a contas a pagar ou receber e não pode ser excluída..
             </summary>
         </member>
+        <member name="P:AppProject.Resources.Resource.Financial_FinancialAccountBalanceSummaryPage_BalanceColumn_Title">
+            <summary>
+              Looks up a localized string similar to Saldo.
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_FinancialAccountBalanceSummaryPage_NameColumn_Title">
+            <summary>
+              Looks up a localized string similar to Conta financeira.
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_FinancialAccountBalanceSummaryPage_Title">
+            <summary>
+              Looks up a localized string similar to Saldos das contas.
+            </summary>
+        </member>
         <member name="P:AppProject.Resources.Resource.Financial_FinancialAccountFormPage_GeneralFieldset_IdField_Text">
             <summary>
               Looks up a localized string similar to Id: {0}.
@@ -950,6 +965,11 @@
         <member name="P:AppProject.Resources.Resource.NavMenu_Financial_FinancialAccount_Text">
             <summary>
               Looks up a localized string similar to Contas financeiras.
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.NavMenu_Financial_FinancialAccountBalance_Text">
+            <summary>
+              Looks up a localized string similar to Saldos das contas.
             </summary>
         </member>
         <member name="P:AppProject.Resources.Resource.NavMenu_Financial_FinancialCategory_Text">

@@ -303,8 +303,22 @@
   <data name="NavMenu_Financial_FinancialCategory_Text" xml:space="preserve">
     <value>재무 카테고리</value>
   </data>
+  <data name="NavMenu_Financial_FinancialAccountBalance_Text" xml:space="preserve">
+    <value>계좌 잔액</value>
+  </data>
   <data name="NavMenu_Financial_Title" xml:space="preserve">
     <value>재무</value>
+  </data>
+
+  <!--Frontend Financial/FinancialAccountBalanceSummaryPage-->
+  <data name="Financial_FinancialAccountBalanceSummaryPage_Title" xml:space="preserve">
+    <value>계좌 잔액</value>
+  </data>
+  <data name="Financial_FinancialAccountBalanceSummaryPage_NameColumn_Title" xml:space="preserve">
+    <value>금융 계좌</value>
+  </data>
+  <data name="Financial_FinancialAccountBalanceSummaryPage_BalanceColumn_Title" xml:space="preserve">
+    <value>잔액</value>
   </data>
 
   <!--Frontend Financial/FinancialAccountSummaryPage-->

@@ -303,8 +303,22 @@
   <data name="NavMenu_Financial_FinancialCategory_Text" xml:space="preserve">
     <value>Catégories financières</value>
   </data>
+  <data name="NavMenu_Financial_FinancialAccountBalance_Text" xml:space="preserve">
+    <value>Soldes des comptes</value>
+  </data>
   <data name="NavMenu_Financial_Title" xml:space="preserve">
     <value>Finances</value>
+  </data>
+
+  <!--Frontend Financial/FinancialAccountBalanceSummaryPage-->
+  <data name="Financial_FinancialAccountBalanceSummaryPage_Title" xml:space="preserve">
+    <value>Soldes des comptes</value>
+  </data>
+  <data name="Financial_FinancialAccountBalanceSummaryPage_NameColumn_Title" xml:space="preserve">
+    <value>Compte financier</value>
+  </data>
+  <data name="Financial_FinancialAccountBalanceSummaryPage_BalanceColumn_Title" xml:space="preserve">
+    <value>Solde</value>
   </data>
 
   <!--Frontend Financial/FinancialAccountSummaryPage-->

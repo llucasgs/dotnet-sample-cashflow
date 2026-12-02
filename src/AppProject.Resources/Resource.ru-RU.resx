@@ -303,8 +303,22 @@
   <data name="NavMenu_Financial_FinancialCategory_Text" xml:space="preserve">
     <value>Финансовые категории</value>
   </data>
+  <data name="NavMenu_Financial_FinancialAccountBalance_Text" xml:space="preserve">
+    <value>Остатки по счетам</value>
+  </data>
   <data name="NavMenu_Financial_Title" xml:space="preserve">
     <value>Финансы</value>
+  </data>
+
+  <!--Frontend Financial/FinancialAccountBalanceSummaryPage-->
+  <data name="Financial_FinancialAccountBalanceSummaryPage_Title" xml:space="preserve">
+    <value>Остатки по счетам</value>
+  </data>
+  <data name="Financial_FinancialAccountBalanceSummaryPage_NameColumn_Title" xml:space="preserve">
+    <value>Финансовый счёт</value>
+  </data>
+  <data name="Financial_FinancialAccountBalanceSummaryPage_BalanceColumn_Title" xml:space="preserve">
+    <value>Остаток</value>
   </data>
 
   <!--Frontend Financial/FinancialAccountSummaryPage-->
