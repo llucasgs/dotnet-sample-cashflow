@@ -58,6 +58,37 @@
     <value>קטגוריה פיננסית זו מקושרת לחשבונות לתשלום או לגבייה ולא ניתן למחוק אותה.</value>
   </data>
 
+  <data name="Financial_AccountPayable_FinancialAccountNotFound" xml:space="preserve">
+    <value>החשבון הפיננסי שנבחר אינו קיים.</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialAccountRequired" xml:space="preserve">
+    <value>חשבון פיננסי הוא חובה כאשר הרשומה שולמה או התקבלה.</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>הקטגוריה הפיננסית שנבחרה אינה קיימת.</value>
+  </data>
+  <data name="Financial_AccountPayable_InvalidDueDateRange" xml:space="preserve">
+    <value>תאריך הפירעון ההתחלתי חייב להיות מוקדם או שווה לתאריך הפירעון הסופי.</value>
+  </data>
+  <data name="Financial_AccountPayable_PaymentDateRequired" xml:space="preserve">
+    <value>תאריך תשלום הוא חובה כאשר הרשומה שולמה.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountNotFound" xml:space="preserve">
+    <value>החשבון הפיננסי שנבחר אינו קיים.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountRequired" xml:space="preserve">
+    <value>חשבון פיננסי הוא חובה כאשר הרשומה שולמה או התקבלה.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>הקטגוריה הפיננסית שנבחרה אינה קיימת.</value>
+  </data>
+  <data name="Financial_AccountReceivable_InvalidDueDateRange" xml:space="preserve">
+    <value>תאריך הפירעון ההתחלתי חייב להיות מוקדם או שווה לתאריך הפירעון הסופי.</value>
+  </data>
+  <data name="Financial_AccountReceivable_ReceiptDateRequired" xml:space="preserve">
+    <value>תאריך קבלה הוא חובה כאשר הרשומה התקבלה.</value>
+  </data>
+
   <!--Frontend-->
   <data name="Footer_Text" xml:space="preserve">
     <value>זכויות יוצרים © שם החברה שלך. כל הזכויות שמורות.</value>

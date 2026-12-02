@@ -102,6 +102,56 @@
               Looks up a localized string similar to Exceção não tratada..
             </summary>
         </member>
+        <member name="P:AppProject.Resources.Resource.Financial_AccountPayable_FinancialAccountNotFound">
+            <summary>
+              Looks up a localized string similar to A conta financeira selecionada não existe..
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_AccountPayable_FinancialAccountRequired">
+            <summary>
+              Looks up a localized string similar to A conta financeira é obrigatória ao marcar o lançamento como pago ou recebido..
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_AccountPayable_FinancialCategoryNotFound">
+            <summary>
+              Looks up a localized string similar to A categoria financeira selecionada não existe..
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_AccountPayable_InvalidDueDateRange">
+            <summary>
+              Looks up a localized string similar to A data de vencimento inicial deve ser anterior ou igual à data final..
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_AccountPayable_PaymentDateRequired">
+            <summary>
+              Looks up a localized string similar to A data do pagamento é obrigatória ao marcar a conta como paga..
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_AccountReceivable_FinancialAccountNotFound">
+            <summary>
+              Looks up a localized string similar to A conta financeira selecionada não existe..
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_AccountReceivable_FinancialAccountRequired">
+            <summary>
+              Looks up a localized string similar to A conta financeira é obrigatória ao marcar o lançamento como pago ou recebido..
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_AccountReceivable_FinancialCategoryNotFound">
+            <summary>
+              Looks up a localized string similar to A categoria financeira selecionada não existe..
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_AccountReceivable_InvalidDueDateRange">
+            <summary>
+              Looks up a localized string similar to A data de vencimento inicial deve ser anterior ou igual à data final..
+            </summary>
+        </member>
+        <member name="P:AppProject.Resources.Resource.Financial_AccountReceivable_ReceiptDateRequired">
+            <summary>
+              Looks up a localized string similar to A data do recebimento é obrigatória ao marcar a conta como recebida..
+            </summary>
+        </member>
         <member name="P:AppProject.Resources.Resource.Financial_FinancialAccount_DuplicateName">
             <summary>
               Looks up a localized string similar to Já existe uma conta financeira com esse nome..

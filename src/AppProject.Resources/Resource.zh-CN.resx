@@ -56,6 +56,37 @@
     <value>该财务类别已关联应付或应收账款，无法删除。</value>
   </data>
 
+  <data name="Financial_AccountPayable_FinancialAccountNotFound" xml:space="preserve">
+    <value>所选财务账户不存在。</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialAccountRequired" xml:space="preserve">
+    <value>记录已付款或已收款时必须填写财务账户。</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>所选财务类别不存在。</value>
+  </data>
+  <data name="Financial_AccountPayable_InvalidDueDateRange" xml:space="preserve">
+    <value>起始到期日必须早于或等于截止到期日。</value>
+  </data>
+  <data name="Financial_AccountPayable_PaymentDateRequired" xml:space="preserve">
+    <value>记录已付款时必须填写付款日期。</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountNotFound" xml:space="preserve">
+    <value>所选财务账户不存在。</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountRequired" xml:space="preserve">
+    <value>记录已付款或已收款时必须填写财务账户。</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>所选财务类别不存在。</value>
+  </data>
+  <data name="Financial_AccountReceivable_InvalidDueDateRange" xml:space="preserve">
+    <value>起始到期日必须早于或等于截止到期日。</value>
+  </data>
+  <data name="Financial_AccountReceivable_ReceiptDateRequired" xml:space="preserve">
+    <value>记录已收款时必须填写收款日期。</value>
+  </data>
+
   <data name="Footer_Text" xml:space="preserve">
     <value>版权所有 © 您的公司名称。保留所有权利。</value>
   </data>

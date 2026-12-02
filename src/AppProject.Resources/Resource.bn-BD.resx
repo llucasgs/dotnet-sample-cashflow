@@ -42,6 +42,37 @@
     <value>এই আর্থিক বিভাগটি প্রদেয় বা প্রাপ্য হিসাবের সাথে যুক্ত এবং মুছে ফেলা যাবে না।</value>
   </data>
 
+  <data name="Financial_AccountPayable_FinancialAccountNotFound" xml:space="preserve">
+    <value>নির্বাচিত আর্থিক হিসাবটি বিদ্যমান নেই।</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialAccountRequired" xml:space="preserve">
+    <value>এন্ট্রি পরিশোধিত বা প্রাপ্ত হলে আর্থিক হিসাব আবশ্যক।</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>নির্বাচিত আর্থিক বিভাগটি বিদ্যমান নেই।</value>
+  </data>
+  <data name="Financial_AccountPayable_InvalidDueDateRange" xml:space="preserve">
+    <value>প্রাথমিক নির্ধারিত তারিখ শেষ নির্ধারিত তারিখের আগে বা সমান হতে হবে।</value>
+  </data>
+  <data name="Financial_AccountPayable_PaymentDateRequired" xml:space="preserve">
+    <value>এন্ট্রি পরিশোধিত হলে পরিশোধের তারিখ আবশ্যক।</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountNotFound" xml:space="preserve">
+    <value>নির্বাচিত আর্থিক হিসাবটি বিদ্যমান নেই।</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountRequired" xml:space="preserve">
+    <value>এন্ট্রি পরিশোধিত বা প্রাপ্ত হলে আর্থিক হিসাব আবশ্যক।</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>নির্বাচিত আর্থিক বিভাগটি বিদ্যমান নেই।</value>
+  </data>
+  <data name="Financial_AccountReceivable_InvalidDueDateRange" xml:space="preserve">
+    <value>প্রাথমিক নির্ধারিত তারিখ শেষ নির্ধারিত তারিখের আগে বা সমান হতে হবে।</value>
+  </data>
+  <data name="Financial_AccountReceivable_ReceiptDateRequired" xml:space="preserve">
+    <value>এন্ট্রি প্রাপ্ত হলে প্রাপ্তির তারিখ আবশ্যক।</value>
+  </data>
+
   <!--Frontend-->
   <data name="Footer_Text" xml:space="preserve"><value>কপিরাইট © আপনার প্রতিষ্ঠানের নাম। সর্বস্বত্ব সংরক্ষিত।</value></data>
   <data name="Home_Title" xml:space="preserve"><value>হোম</value></data>

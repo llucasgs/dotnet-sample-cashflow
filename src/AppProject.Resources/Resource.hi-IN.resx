@@ -58,6 +58,37 @@
     <value>यह वित्तीय श्रेणी देय या प्राप्य खातों से जुड़ी है और इसे हटाया नहीं जा सकता।</value>
   </data>
 
+  <data name="Financial_AccountPayable_FinancialAccountNotFound" xml:space="preserve">
+    <value>चयनित वित्तीय खाता मौजूद नहीं है।</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialAccountRequired" xml:space="preserve">
+    <value>प्रविष्टि भुगतान या प्राप्त होने पर वित्तीय खाता आवश्यक है।</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>चयनित वित्तीय श्रेणी मौजूद नहीं है।</value>
+  </data>
+  <data name="Financial_AccountPayable_InvalidDueDateRange" xml:space="preserve">
+    <value>प्रारंभिक देय तिथि अंतिम देय तिथि से पहले या उसके बराबर होनी चाहिए।</value>
+  </data>
+  <data name="Financial_AccountPayable_PaymentDateRequired" xml:space="preserve">
+    <value>प्रविष्टि का भुगतान होने पर भुगतान तिथि आवश्यक है।</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountNotFound" xml:space="preserve">
+    <value>चयनित वित्तीय खाता मौजूद नहीं है।</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountRequired" xml:space="preserve">
+    <value>प्रविष्टि भुगतान या प्राप्त होने पर वित्तीय खाता आवश्यक है।</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>चयनित वित्तीय श्रेणी मौजूद नहीं है।</value>
+  </data>
+  <data name="Financial_AccountReceivable_InvalidDueDateRange" xml:space="preserve">
+    <value>प्रारंभिक देय तिथि अंतिम देय तिथि से पहले या उसके बराबर होनी चाहिए।</value>
+  </data>
+  <data name="Financial_AccountReceivable_ReceiptDateRequired" xml:space="preserve">
+    <value>प्रविष्टि प्राप्त होने पर प्राप्ति तिथि आवश्यक है।</value>
+  </data>
+
   <!--Frontend-->
   <data name="Footer_Text" xml:space="preserve">
     <value>कॉपीराइट © आपकी कंपनी का नाम। सर्वाधिकार सुरक्षित।</value>

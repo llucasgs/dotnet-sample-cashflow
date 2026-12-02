@@ -56,6 +56,37 @@
     <value>Diese Finanzkategorie ist mit Verbindlichkeiten oder Forderungen verknüpft und kann nicht gelöscht werden.</value>
   </data>
 
+  <data name="Financial_AccountPayable_FinancialAccountNotFound" xml:space="preserve">
+    <value>Das ausgewählte Finanzkonto existiert nicht.</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialAccountRequired" xml:space="preserve">
+    <value>Das Finanzkonto ist erforderlich, wenn der Eintrag bezahlt oder erhalten wurde.</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>Die ausgewählte Finanzkategorie existiert nicht.</value>
+  </data>
+  <data name="Financial_AccountPayable_InvalidDueDateRange" xml:space="preserve">
+    <value>Das Anfangsfälligkeitsdatum muss vor oder gleich dem Endfälligkeitsdatum liegen.</value>
+  </data>
+  <data name="Financial_AccountPayable_PaymentDateRequired" xml:space="preserve">
+    <value>Das Zahlungsdatum ist erforderlich, wenn der Eintrag bezahlt wurde.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountNotFound" xml:space="preserve">
+    <value>Das ausgewählte Finanzkonto existiert nicht.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountRequired" xml:space="preserve">
+    <value>Das Finanzkonto ist erforderlich, wenn der Eintrag bezahlt oder erhalten wurde.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>Die ausgewählte Finanzkategorie existiert nicht.</value>
+  </data>
+  <data name="Financial_AccountReceivable_InvalidDueDateRange" xml:space="preserve">
+    <value>Das Anfangsfälligkeitsdatum muss vor oder gleich dem Endfälligkeitsdatum liegen.</value>
+  </data>
+  <data name="Financial_AccountReceivable_ReceiptDateRequired" xml:space="preserve">
+    <value>Das Eingangsdatum ist erforderlich, wenn der Eintrag erhalten wurde.</value>
+  </data>
+
   <data name="Footer_Text" xml:space="preserve">
     <value>Copyright © Ihr Firmenname. Alle Rechte vorbehalten.</value>
   </data>

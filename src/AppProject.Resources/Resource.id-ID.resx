@@ -42,6 +42,37 @@
     <value>Kategori keuangan ini terhubung ke utang atau piutang dan tidak dapat dihapus.</value>
   </data>
 
+  <data name="Financial_AccountPayable_FinancialAccountNotFound" xml:space="preserve">
+    <value>Rekening keuangan yang dipilih tidak ada.</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialAccountRequired" xml:space="preserve">
+    <value>Rekening keuangan wajib diisi jika entri sudah dibayar atau diterima.</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>Kategori keuangan yang dipilih tidak ada.</value>
+  </data>
+  <data name="Financial_AccountPayable_InvalidDueDateRange" xml:space="preserve">
+    <value>Tanggal jatuh tempo awal harus lebih awal dari atau sama dengan tanggal jatuh tempo akhir.</value>
+  </data>
+  <data name="Financial_AccountPayable_PaymentDateRequired" xml:space="preserve">
+    <value>Tanggal pembayaran wajib diisi jika entri sudah dibayar.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountNotFound" xml:space="preserve">
+    <value>Rekening keuangan yang dipilih tidak ada.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountRequired" xml:space="preserve">
+    <value>Rekening keuangan wajib diisi jika entri sudah dibayar atau diterima.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>Kategori keuangan yang dipilih tidak ada.</value>
+  </data>
+  <data name="Financial_AccountReceivable_InvalidDueDateRange" xml:space="preserve">
+    <value>Tanggal jatuh tempo awal harus lebih awal dari atau sama dengan tanggal jatuh tempo akhir.</value>
+  </data>
+  <data name="Financial_AccountReceivable_ReceiptDateRequired" xml:space="preserve">
+    <value>Tanggal penerimaan wajib diisi jika entri sudah diterima.</value>
+  </data>
+
   <!--Frontend-->
   <data name="Footer_Text" xml:space="preserve"><value>Hak Cipta © Nama Perusahaan Anda. Seluruh hak cipta dilindungi.</value></data>
   <data name="Home_Title" xml:space="preserve"><value>Beranda</value></data>

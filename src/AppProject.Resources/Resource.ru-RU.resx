@@ -56,6 +56,37 @@
     <value>Эта финансовая категория связана с кредиторской или дебиторской задолженностью и не может быть удалена.</value>
   </data>
 
+  <data name="Financial_AccountPayable_FinancialAccountNotFound" xml:space="preserve">
+    <value>Выбранный финансовый счёт не существует.</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialAccountRequired" xml:space="preserve">
+    <value>Финансовый счёт обязателен, если запись оплачена или получена.</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>Выбранная финансовая категория не существует.</value>
+  </data>
+  <data name="Financial_AccountPayable_InvalidDueDateRange" xml:space="preserve">
+    <value>Начальный срок оплаты должен быть раньше конечного или совпадать с ним.</value>
+  </data>
+  <data name="Financial_AccountPayable_PaymentDateRequired" xml:space="preserve">
+    <value>Дата оплаты обязательна, если запись оплачена.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountNotFound" xml:space="preserve">
+    <value>Выбранный финансовый счёт не существует.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountRequired" xml:space="preserve">
+    <value>Финансовый счёт обязателен, если запись оплачена или получена.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>Выбранная финансовая категория не существует.</value>
+  </data>
+  <data name="Financial_AccountReceivable_InvalidDueDateRange" xml:space="preserve">
+    <value>Начальный срок оплаты должен быть раньше конечного или совпадать с ним.</value>
+  </data>
+  <data name="Financial_AccountReceivable_ReceiptDateRequired" xml:space="preserve">
+    <value>Дата получения обязательна, если запись получена.</value>
+  </data>
+
   <data name="Footer_Text" xml:space="preserve">
     <value>Copyright © Название вашей компании. Все права защищены.</value>
   </data>

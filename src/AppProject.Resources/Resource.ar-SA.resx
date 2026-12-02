@@ -56,6 +56,37 @@
     <value>هذه الفئة المالية مرتبطة بحسابات دائنة أو مدينة ولا يمكن حذفها.</value>
   </data>
 
+  <data name="Financial_AccountPayable_FinancialAccountNotFound" xml:space="preserve">
+    <value>الحساب المالي المحدد غير موجود.</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialAccountRequired" xml:space="preserve">
+    <value>الحساب المالي مطلوب عندما يكون القيد مدفوعًا أو مستلمًا.</value>
+  </data>
+  <data name="Financial_AccountPayable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>الفئة المالية المحددة غير موجودة.</value>
+  </data>
+  <data name="Financial_AccountPayable_InvalidDueDateRange" xml:space="preserve">
+    <value>يجب أن يكون تاريخ الاستحقاق الأولي قبل تاريخ الاستحقاق النهائي أو مساويًا له.</value>
+  </data>
+  <data name="Financial_AccountPayable_PaymentDateRequired" xml:space="preserve">
+    <value>تاريخ الدفع مطلوب عندما يكون القيد مدفوعًا.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountNotFound" xml:space="preserve">
+    <value>الحساب المالي المحدد غير موجود.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialAccountRequired" xml:space="preserve">
+    <value>الحساب المالي مطلوب عندما يكون القيد مدفوعًا أو مستلمًا.</value>
+  </data>
+  <data name="Financial_AccountReceivable_FinancialCategoryNotFound" xml:space="preserve">
+    <value>الفئة المالية المحددة غير موجودة.</value>
+  </data>
+  <data name="Financial_AccountReceivable_InvalidDueDateRange" xml:space="preserve">
+    <value>يجب أن يكون تاريخ الاستحقاق الأولي قبل تاريخ الاستحقاق النهائي أو مساويًا له.</value>
+  </data>
+  <data name="Financial_AccountReceivable_ReceiptDateRequired" xml:space="preserve">
+    <value>تاريخ الاستلام مطلوب عندما يكون القيد مستلمًا.</value>
+  </data>
+
   <data name="Footer_Text" xml:space="preserve">
     <value>حقوق النشر © اسم شركتك. جميع الحقوق محفوظة.</value>
   </data>
